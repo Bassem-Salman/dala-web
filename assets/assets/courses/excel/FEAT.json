@@ -1,0 +1,119 @@
+[
+ [
+  "سحب المعادلة",
+  [
+   "سحب المعادلة",
+   "Fill down"
+  ],
+  [
+   "اكتب المعادلة مرة واحدة واسحبها على كل الصفوف",
+   "Write a formula once and drag it over all rows"
+  ],
+  "مراجع نسبية",
+  "سحب تعبئة نسخ مقبض"
+ ],
+ [
+  "Pivot Table",
+  [
+   "Pivot Table",
+   "Pivot Table"
+  ],
+  [
+   "ملخص ديناميكي لبياناتك بضغطتين",
+   "A dynamic summary of your data in two clicks"
+  ],
+  "Pivot",
+  "بيفوت محوري تلخيص"
+ ],
+ [
+  "الفرز والفلتر",
+  [
+   "الفرز والفلتر",
+   "Sort & Filter"
+  ],
+  [
+   "ترتيب الصفوف وإخفاء ما لا تحتاجه",
+   "Order rows and hide unwanted ones"
+  ],
+  "الفلتر",
+  "فرز ترتيب فلتر تصفيه"
+ ],
+ [
+  "التنسيق",
+  [
+   "تنسيق الخلايا",
+   "Cell formatting"
+  ],
+  [
+   "خط ولون وعملة ونسبة مئوية",
+   "Font, color, currency and percent"
+  ],
+  "Format Cells",
+  "تنسيق لون خط عمله نسبه"
+ ],
+ [
+  "التنسيق الشرطي",
+  [
+   "التنسيق الشرطي",
+   "Conditional Formatting"
+  ],
+  [
+   "يلوّن الخلايا تلقائيًا حسب قيمتها",
+   "Colors cells automatically by value"
+  ],
+  "Conditional Formatting",
+  "تنسيق شرطي تلوين"
+ ],
+ [
+  "التحقق من البيانات",
+  [
+   "التحقق من البيانات",
+   "Data Validation"
+  ],
+  [
+   "يمنع القيم الخاطئة وينشئ قوائم منسدلة",
+   "Blocks wrong values and builds dropdown lists"
+  ],
+  "Data Validation",
+  "تحقق قائمه منسدله"
+ ],
+ [
+  "الشارتات",
+  [
+   "الشارتات",
+   "Charts"
+  ],
+  [
+   "رسوم بيانية تحوّل الأرقام إلى صورة",
+   "Charts that turn numbers into a picture"
+  ],
+  "Charts",
+  "شارت رسم بياني مخطط"
+ ],
+ [
+  "شريط المعادلات",
+  [
+   "شريط المعادلات",
+   "Formula Bar"
+  ],
+  [
+   "يعرض ما في الخلية فعلًا",
+   "Shows what a cell really contains"
+  ],
+  "Formula Bar",
+  "fx شريط"
+ ],
+ [
+  "المرجع المطلق $",
+  [
+   "المرجع المطلق $",
+   "Absolute reference $"
+  ],
+  [
+   "تثبيت الخلية لما تنسخ المعادلة",
+   "Pins a cell when a formula is copied"
+  ],
+  "$D$2",
+  "دولار تثبيت مرجع f4"
+ ]
+]

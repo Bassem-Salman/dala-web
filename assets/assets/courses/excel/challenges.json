@@ -1,0 +1,5800 @@
+[
+ {
+  "l": 0,
+  "q": [
+   "ما عنوان الخلية الأولى في أعلى يسار الورقة؟",
+   "What is the address of the first cell at the top-left of the sheet?"
+  ],
+  "o": [
+   [
+    "A1",
+    "A1"
+   ],
+   [
+    "1A",
+    "1A"
+   ],
+   [
+    "AA",
+    "AA"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "العمود A والصف 1، أي A1",
+   "Column A and row 1, so A1"
+  ]
+ },
+ {
+  "l": 0,
+  "q": [
+   "ما عنوان الخلية الواقعة في العمود D والصف 7؟",
+   "What is the address of the cell in column D, row 7?"
+  ],
+  "o": [
+   [
+    "7D",
+    "7D"
+   ],
+   [
+    "D7",
+    "D7"
+   ],
+   [
+    "D-7",
+    "D-7"
+   ]
+  ],
+  "a": 1,
+  "x": [
+   "حرف العمود أولًا ثم رقم الصف: D7",
+   "Column letter first, then the row number: D7"
+  ]
+ },
+ {
+  "l": 1,
+  "q": [
+   "أين تُكتب المعادلة قبل تنفيذها في الخلية؟",
+   "Where is a formula typed before it runs in the cell?"
+  ],
+  "o": [
+   [
+    "شريط المعادلات",
+    "The Formula Bar"
+   ],
+   [
+    "شريط الحالة",
+    "The status bar"
+   ],
+   [
+    "اسم الورقة",
+    "The sheet tab"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "تُكتب في الخلية أو في شريط المعادلات أعلى الشبكة",
+   "Type it in the cell or in the Formula Bar above the grid"
+  ]
+ },
+ {
+  "l": 1,
+  "q": [
+   "الورقة (Sheet) تكون داخل…",
+   "A worksheet (Sheet) lives inside…"
+  ],
+  "o": [
+   [
+    "ملف (Workbook)",
+    "a workbook"
+   ],
+   [
+    "مجلد على الجهاز",
+    "a folder on the device"
+   ],
+   [
+    "تطبيق منفصل",
+    "a separate app"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "الملف (Workbook) يحتوي ورقة أو أكثر",
+   "A workbook holds one or more worksheets"
+  ]
+ },
+ {
+  "l": 2,
+  "q": [
+   "أي كتابة صحيحة لدالة الجمع؟",
+   "Which way of writing the sum function is correct?"
+  ],
+  "o": [
+   [
+    "SUM=(A1:A3)",
+    "SUM=(A1:A3)"
+   ],
+   [
+    "=SUM(A1:A3)",
+    "=SUM(A1:A3)"
+   ],
+   [
+    "=SUM[A1:A3]",
+    "=SUM[A1:A3]"
+   ]
+  ],
+  "a": 1,
+  "x": [
+   "تبدأ بعلامة = ثم اسم الدالة ثم الأقواس",
+   "Start with = then the function name then the brackets"
+  ]
+ },
+ {
+  "l": 2,
+  "q": [
+   "ماذا يحدث إذا كتبت SUM(A1:A3) بدون علامة =؟",
+   "What happens if you type SUM(A1:A3) without the = sign?"
+  ],
+  "o": [
+   [
+    "تُحسب عاديًا",
+    "It calculates normally"
+   ],
+   [
+    "تظهر كنص ولا تُحسب",
+    "It shows as text and does not calculate"
+   ]
+  ],
+  "a": 1,
+  "x": [
+   "علامة = هي التي تخبر إكسل أن المدخل معادلة",
+   "The = sign is what tells Excel the entry is a formula"
+  ]
+ },
+ {
+  "l": 3,
+  "q": [
+   "ماذا تعني A1:A5؟",
+   "What does A1:A5 mean?"
+  ],
+  "o": [
+   [
+    "A1 وA5 فقط",
+    "Only A1 and A5"
+   ],
+   [
+    "من A1 إلى A5 بخمس خلايا متصلة",
+    "From A1 to A5, five connected cells"
+   ],
+   [
+    "ضرب A1 في A5",
+    "A1 multiplied by A5"
+   ]
+  ],
+  "a": 1,
+  "x": [
+   "النقطتان تعنيان مدى متصلًا من أول خانة لآخر خانة",
+   "The colon means a continuous range from the first cell to the last"
+  ]
+ },
+ {
+  "l": 3,
+  "q": [
+   "أي علامة تُستخدم للقسمة في إكسل؟",
+   "Which symbol is used for division in Excel?"
+  ],
+  "o": [
+   [
+    "÷",
+    "÷"
+   ],
+   [
+    "/",
+    "/"
+   ],
+   [
+    "\\",
+    "\\"
+   ]
+  ],
+  "a": 1,
+  "x": [
+   "القسمة بعلامة / والضرب بعلامة *",
+   "Division uses / and multiplication uses *"
+  ]
+ },
+ {
+  "l": 4,
+  "q": [
+   "=SUM(B2:B6) كم خانة تجمع؟",
+   "How many cells does =SUM(B2:B6) add?"
+  ],
+  "o": [
+   [
+    "4",
+    "4"
+   ],
+   [
+    "5",
+    "5"
+   ],
+   [
+    "6",
+    "6"
+   ]
+  ],
+  "a": 1,
+  "x": [
+   "من B2 إلى B6 خمس خلايا",
+   "B2 through B6 is five cells"
+  ]
+ },
+ {
+  "l": 4,
+  "q": [
+   "إذا كان داخل المدى خلية نص، ماذا تفعل SUM؟",
+   "If the range contains a text cell, what does SUM do?"
+  ],
+  "o": [
+   [
+    "تتجاهله وتجمع الأرقام",
+    "Ignores it and adds the numbers"
+   ],
+   [
+    "تعطي خطأ #VALUE!",
+    "Returns #VALUE!"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "SUM تتخطى النصوص وتجمع الأرقام فقط",
+   "SUM skips text and adds numbers only"
+  ]
+ },
+ {
+  "l": 5,
+  "q": [
+   "ثلاثة أرقام مجموعها 90، فما متوسطها؟",
+   "Three numbers total 90. What is their average?"
+  ],
+  "o": [
+   [
+    "30",
+    "30"
+   ],
+   [
+    "45",
+    "45"
+   ],
+   [
+    "90",
+    "90"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "المتوسط = المجموع على العدد، و90 / 3 = 30",
+   "Average = total ÷ count = 90 ÷ 3 = 30"
+  ]
+ },
+ {
+  "l": 5,
+  "q": [
+   "مدى فيه خلية فارغة، هل يحسبها AVERAGE؟",
+   "The range has an empty cell. Does AVERAGE count it?"
+  ],
+  "o": [
+   [
+    "نعم يحسبها صفرًا",
+    "Yes, counts it as zero"
+   ],
+   [
+    "لا، يتجاهلها",
+    "No, it ignores it"
+   ],
+   [
+    "يعطي خطأ",
+    "Returns an error"
+   ]
+  ],
+  "a": 1,
+  "x": [
+   "AVERAGE يقسم على عدد الخلايا التي فيها أرقام فقط",
+   "AVERAGE divides by the number of cells that hold numbers only"
+  ]
+ },
+ {
+  "l": 6,
+  "q": [
+   "ما نتيجة =MIN(10,4,7)؟",
+   "What does =MIN(10,4,7) return?"
+  ],
+  "o": [
+   "4",
+   "10",
+   "7",
+   "21"
+  ],
+  "a": 0,
+  "x": [
+   "MIN تبحث عن أصغر رقم بين الأرقام المعطاة، وهو 4",
+   "MIN looks for the smallest of the given numbers, which is 4"
+  ]
+ },
+ {
+  "l": 6,
+  "q": [
+   "ما نتيجة =MIN(3,9,5)؟",
+   "What does =MIN(3,9,5) return?"
+  ],
+  "o": [
+   [
+    "3",
+    "3"
+   ],
+   [
+    "5",
+    "5"
+   ],
+   [
+    "9",
+    "9"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "الأصغر بين الثلاثة هو 3",
+   "The smallest of the three is 3"
+  ]
+ },
+ {
+  "l": 7,
+  "q": [
+   "ما نتيجة =MAX(3,9,5)؟",
+   "What does =MAX(3,9,5) return?"
+  ],
+  "o": [
+   [
+    "3",
+    "3"
+   ],
+   [
+    "9",
+    "9"
+   ],
+   [
+    "5",
+    "5"
+   ]
+  ],
+  "a": 1,
+  "x": [
+   "الأكبر بين الثلاثة هو 9",
+   "The largest of the three is 9"
+  ]
+ },
+ {
+  "l": 7,
+  "q": [
+   "ما نتيجة =MAX(12,5,9)؟",
+   "What does =MAX(12,5,9) return?"
+  ],
+  "o": [
+   "12",
+   "5",
+   "9",
+   "26"
+  ],
+  "a": 0,
+  "x": [
+   "MAX ترجع أكبر رقم بين الأرقام المعطاة، وهو 12",
+   "MAX returns the largest of the given numbers, which is 12"
+  ]
+ },
+ {
+  "l": 8,
+  "q": [
+   "مدى فيه 4 أرقام ونصان وخلية فارغة، كم تعدّ COUNT؟",
+   "A range has 4 numbers, 2 texts and 1 empty cell. How many does COUNT return?"
+  ],
+  "o": [
+   [
+    "7",
+    "7"
+   ],
+   [
+    "4",
+    "4"
+   ],
+   [
+    "6",
+    "6"
+   ]
+  ],
+  "a": 1,
+  "x": [
+   "COUNT تعدّ الخلايا التي فيها أرقام فقط",
+   "COUNT counts only cells that hold numbers"
+  ]
+ },
+ {
+  "l": 8,
+  "q": [
+   "مدى فيه 5 خلايا: ثلاثة أرقام ونص وخلية فارغة. كم تعدّ COUNT؟",
+   "A range has 5 cells: three numbers, one text and one blank. How many does COUNT count?"
+  ],
+  "o": [
+   "3",
+   "5",
+   "4",
+   "1"
+  ],
+  "a": 0,
+  "x": [
+   "COUNT تعدّ الأرقام فقط، فتترك النص والخلية الفارغة",
+   "COUNT counts numbers only, so it leaves out the text and the blank cell"
+  ]
+ },
+ {
+  "l": 9,
+  "q": [
+   "مدى فيه 4 أرقام ونصان وخلية فارغة. كم تعدّ COUNTA؟",
+   "A range has 4 numbers, 2 texts and 1 blank. How many does COUNTA count?"
+  ],
+  "o": [
+   [
+    "6",
+    "6"
+   ],
+   [
+    "4",
+    "4"
+   ],
+   [
+    "7",
+    "7"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "COUNTA تعدّ كل خلية فيها محتوى: الأرقام والنصوص، أما الفارغة فلا",
+   "COUNTA counts every cell with content: numbers and text, not blanks"
+  ]
+ },
+ {
+  "l": 9,
+  "q": [
+   "مدى فيه خليتان فيهما نص وثلاثة أرقام وخلية فارغة. كم تعدّ COUNTA؟",
+   "A range has two text cells, three numbers and one blank. How many does COUNTA count?"
+  ],
+  "o": [
+   "5",
+   "4",
+   "3",
+   "1"
+  ],
+  "a": 0,
+  "x": [
+   "COUNTA تعدّ كل خلية غير فارغة: النصان والأرقام الثلاثة",
+   "COUNTA counts every non-empty cell: the two texts and the three numbers"
+  ]
+ },
+ {
+  "l": 10,
+  "q": [
+   "ما نتيجة =COUNTBLANK(A1:A5) إذا كانت خليتان فيه فارغتين؟",
+   "What does =COUNTBLANK(A1:A5) return when two cells in it are empty?"
+  ],
+  "o": [
+   "2",
+   "0",
+   "3",
+   "5"
+  ],
+  "a": 0,
+  "x": [
+   "COUNTBLANK تعدّ الخلايا الفارغة فقط، وهما خليتان",
+   "COUNTBLANK counts only the empty cells, and there are two"
+  ]
+ },
+ {
+  "l": 10,
+  "q": [
+   "خلية فيها 0. هل تعدّها COUNTBLANK فارغة؟",
+   "A cell holds 0. Does COUNTBLANK count it as empty?"
+  ],
+  "o": [
+   [
+    "لا، 0 قيمة وليست فراغًا",
+    "No, 0 is a value, not a blank"
+   ],
+   [
+    "نعم، لأنها صفر",
+    "Yes, because it is zero"
+   ],
+   [
+    "نعم، إذا كان العمود رقميًا",
+    "Yes, if the column is numeric"
+   ],
+   [
+    "لا تعمل COUNTBLANK مع 0",
+    "COUNTBLANK cannot handle 0"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "COUNTBLANK تفرّق بين الفراغ وبين الصفر، فالصفر محتوى",
+   "COUNTBLANK tells a blank from a zero, and zero is content"
+  ]
+ },
+ {
+  "l": 11,
+  "q": [
+   "ما نتيجة =ROUND(8.547,2)؟",
+   "What does =ROUND(8.547,2) return?"
+  ],
+  "o": [
+   [
+    "8.54",
+    "8.54"
+   ],
+   [
+    "8.55",
+    "8.55"
+   ],
+   [
+    "8.5",
+    "8.5"
+   ]
+  ],
+  "a": 1,
+  "x": [
+   "التقريب لخانتين: الرقم الثالث 7 يرفع الثانية",
+   "Rounding to two decimals: the third digit 7 rounds the second up"
+  ]
+ },
+ {
+  "l": 11,
+  "q": [
+   "ما نتيجة =ROUND(3.14159,2)؟",
+   "What does =ROUND(3.14159,2) return?"
+  ],
+  "o": [
+   "3.14",
+   "3.15",
+   "3.1",
+   "3"
+  ],
+  "a": 0,
+  "x": [
+   "ROUND تركت خانتين بعد العلامة العشرية فصار الناتج 3.14",
+   "ROUND kept two digits after the decimal point, so the result is 3.14"
+  ]
+ },
+ {
+  "l": 12,
+  "q": [
+   "ما نتيجة =ROUNDUP(5.21,1)؟",
+   "What does =ROUNDUP(5.21,1) return?"
+  ],
+  "o": [
+   "5.3",
+   "5.2",
+   "5",
+   "5.21"
+  ],
+  "a": 0,
+  "x": [
+   "ROUNDUP تقرّب إلى أعلى حتى لو كان الباقي صغيرًا، فتصبح 5.3",
+   "ROUNDUP rounds up even when the remainder is small, so it becomes 5.3"
+  ]
+ },
+ {
+  "l": 12,
+  "q": [
+   "ما نتيجة =ROUNDDOWN(9.99,0)؟",
+   "What does =ROUNDDOWN(9.99,0) return?"
+  ],
+  "o": [
+   "9",
+   "10",
+   "9.9",
+   "9.99"
+  ],
+  "a": 0,
+  "x": [
+   "ROUNDDOWN بدون كسور تترك الجزء الصحيح فقط، فتصبح 9",
+   "ROUNDDOWN with no decimals keeps only the whole part, so it becomes 9"
+  ]
+ },
+ {
+  "l": 13,
+  "q": [
+   "ما نتيجة =ABS(-12.5)؟",
+   "What does =ABS(-12.5) return?"
+  ],
+  "o": [
+   [
+    "-12.5",
+    "-12.5"
+   ],
+   [
+    "12.5",
+    "12.5"
+   ],
+   [
+    "0",
+    "0"
+   ]
+  ],
+  "a": 1,
+  "x": [
+   "ABS تُزيل إشارة السالب فقط",
+   "ABS removes only the minus sign"
+  ]
+ },
+ {
+  "l": 13,
+  "q": [
+   "ما نتيجة =ABS(7)؟",
+   "What does =ABS(7) return?"
+  ],
+  "o": [
+   "7",
+   "-7",
+   "0",
+   "14"
+  ],
+  "a": 0,
+  "x": [
+   "ABS تُرجع القيمة المطلقة، والرقم الموجب يبقى كما هو",
+   "ABS returns the absolute value, and a positive number stays as it is"
+  ]
+ },
+ {
+  "l": 14,
+  "q": [
+   "كيف نجعل 0.4 تظهر كنسبة مئوية؟",
+   "How do we make 0.4 show as a percentage?"
+  ],
+  "o": [
+   [
+    "نكتب 0.4%",
+    "Type 0.4%"
+   ],
+   [
+    "نغيّر تنسيق الخلية إلى نسبة",
+    "Change the cell format to percentage"
+   ],
+   [
+    "نضربها في 1000",
+    "Multiply it by 1000"
+   ]
+  ],
+  "a": 1,
+  "x": [
+   "التنسيق يعرض 0.4 على هيئة 40% والقيمة تبقى 0.4",
+   "The format shows 0.4 as 40% while the value stays 0.4"
+  ]
+ },
+ {
+  "l": 14,
+  "q": [
+   "جزء قدره 25 من إجمالي 200. ما النسبة؟",
+   "A part of 25 out of a total of 200. What share is that?"
+  ],
+  "o": [
+   [
+    "12.5%",
+    "12.5%"
+   ],
+   [
+    "25%",
+    "25%"
+   ],
+   [
+    "8%",
+    "8%"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "25 / 200 = 0.125 أي 12.5%",
+   "25 ÷ 200 = 0.125, which is 12.5%"
+  ]
+ },
+ {
+  "l": 15,
+  "q": [
+   "ماذا يفعل سحب مقبض التعبئة لأسفل؟",
+   "What does dragging the fill handle down do?"
+  ],
+  "o": [
+   [
+    "يكرّر المعادلة مع تحديث المراجع",
+    "Repeats the formula and updates the references"
+   ],
+   [
+    "يحذف المعادلة",
+    "Deletes the formula"
+   ],
+   [
+    "يثبّت المراجع دائمًا",
+    "Always locks the references"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "التعبئة تنقل المعادلة صفًا صفًا وتعدّل المراجع النسبية",
+   "Fill copies the formula row by row and adjusts relative references"
+  ]
+ },
+ {
+  "l": 15,
+  "q": [
+   "المعادلة =D2*2 في D2 ونُسخت إلى D3، فماذا تصبح؟",
+   "The formula =D2*2 sits in D2 and is copied to D3. What does it become?"
+  ],
+  "o": [
+   [
+    "=D2*2",
+    "=D2*2"
+   ],
+   [
+    "=D3*2",
+    "=D3*2"
+   ],
+   [
+    "=D2*3",
+    "=D2*3"
+   ]
+  ],
+  "a": 1,
+  "x": [
+   "المراجع النسبية تتغيّر مع الصف عند النسخ",
+   "Relative references shift with the row when copied"
+  ]
+ },
+ {
+  "l": 16,
+  "q": [
+   "لماذا نستخدم $ في خانة النسبة الثابتة؟",
+   "Why do we use $ on a fixed rate cell?"
+  ],
+  "o": [
+   [
+    "لتثبيت الخلية عند نسخ المعادلة",
+    "To keep the cell fixed when the formula is copied"
+   ],
+   [
+    "لتلوين الخلية",
+    "To colour the cell"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "المرجع المثبّت لا يتغيّر عند النسخ إلى صفوف أخرى",
+   "A locked reference does not change when copied to other rows"
+  ]
+ },
+ {
+  "l": 16,
+  "q": [
+   "=$B$2+C3 نُسخت صفًا لأسفل، فماذا تصبح؟",
+   "=$B$2+C3 is copied one row down. What does it become?"
+  ],
+  "o": [
+   [
+    "=$B$2+C4",
+    "=$B$2+C4"
+   ],
+   [
+    "=$B$3+C3",
+    "=$B$3+C3"
+   ],
+   [
+    "=$B$2+C3",
+    "=$B$2+C3"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "علامات $ تثبّت B2، والمرجع C3 النسبي يتحوّل إلى C4",
+   "The $ signs lock B2, while the relative C3 becomes C4"
+  ]
+ },
+ {
+  "l": 17,
+  "q": [
+   "كم قيمة يمكن أن ترجعها IF في النتيجة؟",
+   "How many values can IF return as its result?"
+  ],
+  "o": [
+   [
+    "قيمة واحدة",
+    "One value"
+   ],
+   [
+    "قيمتان: واحدة للصح وأخرى للخطأ",
+    "Two: one for true and one for false"
+   ],
+   [
+    "ثلاث قيم",
+    "Three values"
+   ]
+  ],
+  "a": 1,
+  "x": [
+   "IF تختار بين قيمتين حسب تحقق الشرط",
+   "IF picks between two values depending on the test"
+  ]
+ },
+ {
+  "l": 17,
+  "q": [
+   "=IF(B2>100,\"High\",\"Low\") وB2 = 80، فما الناتج؟",
+   "=IF(B2>100,\"High\",\"Low\") with B2 = 80. What is the result?"
+  ],
+  "o": [
+   [
+    "مرتفع",
+    "High"
+   ],
+   [
+    "منخفض",
+    "Low"
+   ],
+   [
+    "80",
+    "80"
+   ]
+  ],
+  "a": 1,
+  "x": [
+   "الشرط 80>100 غير صحيح، فنأخذ القيمة الثانية",
+   "80>100 is false, so the second value is returned"
+  ]
+ },
+ {
+  "l": 18,
+  "q": [
+   "ما المتوسط اليومي لمبيعات الجدول؟",
+   "What is the daily average of the sales in the table?"
+  ],
+  "o": [
+   [
+    "100",
+    "100"
+   ],
+   [
+    "125",
+    "125"
+   ],
+   [
+    "150",
+    "150"
+   ]
+  ],
+  "a": 1,
+  "x": [
+   "500 / 4 = 125 يوميًا",
+   "500 ÷ 4 = 125 per day"
+  ],
+  "d": [
+   [
+    "Day",
+    "Sales"
+   ],
+   [
+    "Mon",
+    150
+   ],
+   [
+    "Tue",
+    200
+   ],
+   [
+    "Wed",
+    100
+   ],
+   [
+    "Thu",
+    50
+   ]
+  ]
+ },
+ {
+  "l": 18,
+  "q": [
+   "مبيعات أربعة أيام: 150 و200 و100 و50. ما إجماليها؟",
+   "Four days of sales: 150, 200, 100 and 50. What is the total?"
+  ],
+  "o": [
+   [
+    "500",
+    "500"
+   ],
+   [
+    "450",
+    "450"
+   ],
+   [
+    "550",
+    "550"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "اجمع الأرقام الأربعة: 150+200+100+50 = 500",
+   "Add the four numbers: 150+200+100+50 = 500"
+  ]
+ },
+ {
+  "l": 19,
+  "q": [
+   "ما نتيجة =LEFT(\"Excel\",2)؟",
+   "What does =LEFT(\"Excel\",2) return?"
+  ],
+  "o": [
+   "Ex",
+   "el",
+   "cel",
+   "Excel"
+  ],
+  "a": 0,
+  "x": [
+   "LEFT تأخذ أول حرفين من النص",
+   "LEFT takes the first two characters of the text"
+  ]
+ },
+ {
+  "l": 19,
+  "q": [
+   "ما نتيجة =LEFT(\"Cairo\",10)؟",
+   "What does =LEFT(\"Cairo\",10) return?"
+  ],
+  "o": [
+   "Cairo",
+   "C",
+   "Cai",
+   "Error"
+  ],
+  "a": 0,
+  "x": [
+   "طلبت حروفًا أكثر من طول النص، فترجع LEFT النص كله",
+   "You asked for more characters than the text has, so LEFT returns all of it"
+  ]
+ },
+ {
+  "l": 20,
+  "q": [
+   "ما نتيجة =MID(\"Excel\",2,3)؟",
+   "What does =MID(\"Excel\",2,3) return?"
+  ],
+  "o": [
+   [
+    "xce",
+    "xce"
+   ],
+   [
+    "Exc",
+    "Exc"
+   ],
+   [
+    "cel",
+    "cel"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "بدءًا من الحرف الثاني وثلاثة حروف: xce",
+   "Starting at the second character, three characters: xce"
+  ]
+ },
+ {
+  "l": 20,
+  "q": [
+   "ما نتيجة =MID(\"Cairo\",2,3)؟",
+   "What does =MID(\"Cairo\",2,3) return?"
+  ],
+  "o": [
+   "air",
+   "Cai",
+   "iro",
+   "airo"
+  ],
+  "a": 0,
+  "x": [
+   "MID تبدأ من الحرف الثاني وتأخذ ثلاثة حروف",
+   "MID starts at the second character and takes three"
+  ]
+ },
+ {
+  "l": 21,
+  "q": [
+   "ما نتيجة =RIGHT(\"Excel\",2)؟",
+   "What does =RIGHT(\"Excel\",2) return?"
+  ],
+  "o": [
+   [
+    "Ex",
+    "Ex"
+   ],
+   [
+    "el",
+    "el"
+   ],
+   [
+    "xl",
+    "xl"
+   ]
+  ],
+  "a": 1,
+  "x": [
+   "آخر حرفين من الكلمة هما el",
+   "The last two characters are el"
+  ]
+ },
+ {
+  "l": 21,
+  "q": [
+   "ما نتيجة =RIGHT(\"Cairo\",3)؟",
+   "What does =RIGHT(\"Cairo\",3) return?"
+  ],
+  "o": [
+   "iro",
+   "Cai",
+   "ro",
+   "Cairo"
+  ],
+  "a": 0,
+  "x": [
+   "RIGHT تأخذ آخر ثلاثة حروف من النص",
+   "RIGHT takes the last three characters of the text"
+  ]
+ },
+ {
+  "l": 22,
+  "q": [
+   "ما نتيجة =LEN(\"hello\")؟",
+   "What does =LEN(\"hello\") return?"
+  ],
+  "o": [
+   [
+    "5",
+    "5"
+   ],
+   [
+    "6",
+    "6"
+   ],
+   [
+    "4",
+    "4"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "LEN تعدّ الحروف، والكلمة خمسة حروف",
+   "LEN counts characters, and the word has five"
+  ]
+ },
+ {
+  "l": 22,
+  "q": [
+   "ما نتيجة =LEN(\"Excel 2026\")؟",
+   "What does =LEN(\"Excel 2026\") return?"
+  ],
+  "o": [
+   "10",
+   "9",
+   "4",
+   "11"
+  ],
+  "a": 0,
+  "x": [
+   "LEN تعدّ كل حرف، والمسافة بين الكلمة والسنة حرف",
+   "LEN counts every character, and the space before the year counts too"
+  ]
+ },
+ {
+  "l": 23,
+  "q": [
+   "ما نتيجة =TRIM(\"  a b  \")؟",
+   "What does =TRIM(\"  a b  \") return?"
+  ],
+  "o": [
+   [
+    "\"  a b  \"",
+    "\"  a b  \""
+   ],
+   [
+    "\"a b\"",
+    "\"a b\""
+   ],
+   [
+    "\"ab\"",
+    "\"ab\""
+   ]
+  ],
+  "a": 1,
+  "x": [
+   "TRIM تُزيل المسافات الزائدة من الطرفين وتترك مسافة واحدة بين الكلمات",
+   "TRIM strips the extra spaces at both ends and keeps one space between words"
+  ]
+ },
+ {
+  "l": 23,
+  "q": [
+   "ما نتيجة =TRIM(\"  Cairo  \")؟",
+   "What does =TRIM(\"  Cairo  \") return?"
+  ],
+  "o": [
+   "\"Cairo\"",
+   "\"  Cairo  \"",
+   "\"Cairo  \"",
+   "\"  Cairo\""
+  ],
+  "a": 0,
+  "x": [
+   "TRIM أزالت المسافات من الطرفين وتركت الاسم وحده",
+   "TRIM removed the spaces at both ends and left the name alone"
+  ]
+ },
+ {
+  "l": 24,
+  "q": [
+   "ما نتيجة =UPPER(\"excel\")؟",
+   "What does =UPPER(\"excel\") return?"
+  ],
+  "o": [
+   [
+    "EXCEL",
+    "EXCEL"
+   ],
+   [
+    "Excel",
+    "Excel"
+   ],
+   [
+    "excel",
+    "excel"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "UPPER تحوّل كل الحروف إلى كبيرة",
+   "UPPER turns every letter into a capital"
+  ]
+ },
+ {
+  "l": 24,
+  "q": [
+   "ما نتيجة =UPPER(\"Cairo\")؟",
+   "What does =UPPER(\"Cairo\") return?"
+  ],
+  "o": [
+   "CAIRO",
+   "\"Cairo\"",
+   "cairo",
+   "\"Cairo \""
+  ],
+  "a": 0,
+  "x": [
+   "UPPER تكبّر كل حروف النص",
+   "UPPER makes every letter a capital"
+  ]
+ },
+ {
+  "l": 25,
+  "q": [
+   "ما نتيجة =LOWER(\"Mona\")؟",
+   "What does =LOWER(\"Mona\") return?"
+  ],
+  "o": [
+   "mona",
+   "MONA",
+   "Mona",
+   "monA"
+  ],
+  "a": 0,
+  "x": [
+   "LOWER تصغّر حتى الحرف الأول الكبير",
+   "LOWER also lowercases the capital first letter"
+  ]
+ },
+ {
+  "l": 25,
+  "q": [
+   "ما نتيجة =LOWER(\"CAIRO\")؟",
+   "What does =LOWER(\"CAIRO\") return?"
+  ],
+  "o": [
+   "\"cairo\"",
+   "CAIRO",
+   "Cairo",
+   "\"cairo \""
+  ],
+  "a": 0,
+  "x": [
+   "LOWER تصغّر كل حروف النص",
+   "LOWER makes every letter lowercase"
+  ]
+ },
+ {
+  "l": 26,
+  "q": [
+   "ما نتيجة =PROPER(\"ahmed ali\")؟",
+   "What does =PROPER(\"ahmed ali\") return?"
+  ],
+  "o": [
+   [
+    "AHMED ALI",
+    "AHMED ALI"
+   ],
+   [
+    "Ahmed Ali",
+    "Ahmed Ali"
+   ],
+   [
+    "ahmed ali",
+    "ahmed ali"
+   ]
+  ],
+  "a": 1,
+  "x": [
+   "PROPER تكبّر أول حرف من كل كلمة",
+   "PROPER capitalises the first letter of every word"
+  ]
+ },
+ {
+  "l": 26,
+  "q": [
+   "ما نتيجة =PROPER(\"mona SAMIR\")؟",
+   "What does =PROPER(\"mona SAMIR\") return?"
+  ],
+  "o": [
+   "Mona Samir",
+   "MONA SAMIR",
+   "mona samir",
+   "Mona SAMIR"
+  ],
+  "a": 0,
+  "x": [
+   "PROPER تكبّر أول حرف من كل كلمة وتصغّر الباقي",
+   "PROPER capitalizes the first letter of each word and lowercases the rest"
+  ]
+ },
+ {
+  "l": 27,
+  "q": [
+   "إذا كان A2 = EG وB2 = 3350، فما نتيجة =A2&\"-\"&B2؟",
+   "If A2 = EG and B2 = 3350, what does =A2&\"-\"&B2 return?"
+  ],
+  "o": [
+   "EG-3350",
+   "\"EG3350\"",
+   "3350-EG",
+   "\"EG 3350\""
+  ],
+  "a": 0,
+  "x": [
+   "& دمجت الجزأين والشرطة في كود واحد",
+   "& joined both parts and the dash into one code"
+  ]
+ },
+ {
+  "l": 27,
+  "q": [
+   "إذا كان A2 = Mona وB2 = Ali، فما نتيجة =A2&\" \"&B2؟",
+   "If A2 = Mona and B2 = Ali, what does =A2&\" \"&B2 return?"
+  ],
+  "o": [
+   "\"Mona Ali\"",
+   "\"MonaAli\"",
+   "Mona",
+   "Ali Mona"
+  ],
+  "a": 0,
+  "x": [
+   "& دمجت الاسمين مع مسافة بينهما في نص واحد",
+   "& joined both names with a space between them into one text"
+  ]
+ },
+ {
+  "l": 28,
+  "q": [
+   "الترتيب من الأكبر إلى الأصغر يسمى…",
+   "Sorting from largest to smallest is called…"
+  ],
+  "o": [
+   [
+    "تنازليًا",
+    "descending"
+   ],
+   [
+    "تصاعديًا",
+    "ascending"
+   ],
+   [
+    "عشوائيًا",
+    "random"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "التنازلي يبدأ بالأكبر، والتصاعدي يبدأ بالأصغر",
+   "Descending starts with the largest; ascending starts with the smallest"
+  ]
+ },
+ {
+  "l": 28,
+  "q": [
+   "الترتيب من الأصغر إلى الأكبر يسمى…",
+   "Sorting from smallest to largest is called…"
+  ],
+  "o": [
+   [
+    "تصاعدي",
+    "Ascending"
+   ],
+   [
+    "تنازلي",
+    "Descending"
+   ],
+   [
+    "فلترة",
+    "Filtering"
+   ],
+   [
+    "تجميع",
+    "Grouping"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "التصاعدي يبدأ بالأصغر ويكبر، والتنازلي يبدأ بالأكبر",
+   "Ascending starts small and grows, while descending starts large"
+  ]
+ },
+ {
+  "l": 29,
+  "q": [
+   "الفلترة تُخفي الصفوف غير المطابقة. هل تُحذف هذه الصفوف؟",
+   "Filtering hides the rows that do not match. Are they deleted?"
+  ],
+  "o": [
+   [
+    "نعم تُحذف نهائيًا",
+    "Yes, they are deleted for good"
+   ],
+   [
+    "لا، تبقى في الملف ويمكن إظهارها",
+    "No, they stay in the file and can be shown again"
+   ]
+  ],
+  "a": 1,
+  "x": [
+   "الفلترة إخفاء مؤقت لا حذف",
+   "Filtering is a temporary hide, not a delete"
+  ]
+ },
+ {
+  "l": 29,
+  "q": [
+   "بعد تفعيل الفلتر، أين تظهر أسهم الفلتر؟",
+   "After turning Filter on, where do the filter arrows appear?"
+  ],
+  "o": [
+   [
+    "في عناوين الأعمدة",
+    "In the column headers"
+   ],
+   [
+    "في أول صف من البيانات",
+    "In the first data row"
+   ],
+   [
+    "في شريط المعادلات",
+    "In the formula bar"
+   ],
+   [
+    "في تبويب Insert",
+    "On the Insert tab"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "الفلتر يضع سهمًا في رأس كل عمود لتختار منه القيم",
+   "Filter puts an arrow in each column header so you can pick values from it"
+  ]
+ },
+ {
+  "l": 30,
+  "q": [
+   "هل يغيّر التنسيق القيمة الحقيقية في الخلية؟",
+   "Does formatting change the real value in the cell?"
+  ],
+  "o": [
+   [
+    "نعم يغيّرها",
+    "Yes, it does"
+   ],
+   [
+    "لا، يغيّر الشكل فقط",
+    "No, it changes only how it looks"
+   ]
+  ],
+  "a": 1,
+  "x": [
+   "القيمة تبقى كما هي، والمعادلات تعمل عليها كما هي",
+   "The value stays the same and formulas use it unchanged"
+  ]
+ },
+ {
+  "l": 30,
+  "q": [
+   "خلية قيمتها 0.5 منسّقة كنسبة مئوية، ماذا تظهر؟",
+   "A cell holds 0.5 and is formatted as a percentage. What shows?"
+  ],
+  "o": [
+   [
+    "50%",
+    "50%"
+   ],
+   [
+    "0.5%",
+    "0.5%"
+   ],
+   [
+    "5%",
+    "5%"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "التنسيق يضرب العرض في 100 ويضيف علامة النسبة",
+   "The format multiplies the display by 100 and adds the % sign"
+  ]
+ },
+ {
+  "l": 31,
+  "q": [
+   "الجدول المحوري يستخدم أساسًا في…",
+   "A Pivot Table is mainly used to…"
+  ],
+  "o": [
+   [
+    "تلخيص البيانات وتجميعها",
+    "summarise and group data"
+   ],
+   [
+    "رسم الأشكال",
+    "draw shapes"
+   ],
+   [
+    "حماية الملف",
+    "protect the file"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "يجمع الصفوف المتشابهة ويعرض الإجماليات بسرعة",
+   "It groups similar rows and shows totals quickly"
+  ]
+ },
+ {
+  "l": 31,
+  "q": [
+   "أين نضع الحقل الذي نريد جمعه؟",
+   "Where do we put the field we want to total?"
+  ],
+  "o": [
+   [
+    "منطقة الصفوف",
+    "The Rows area"
+   ],
+   [
+    "منطقة القيم",
+    "The Values area"
+   ],
+   [
+    "منطقة المرشّحات",
+    "The Filters area"
+   ]
+  ],
+  "a": 1,
+  "x": [
+   "منطقة القيم تحسب الجمع أو العدد أو المتوسط",
+   "The Values area calculates sum, count or average"
+  ]
+ },
+ {
+  "l": 32,
+  "q": [
+   "لمقارنة مبيعات خمسة فروع، أي مخطط أنسب؟",
+   "To compare sales of five branches, which chart fits best?"
+  ],
+  "o": [
+   [
+    "مخطط أعمدة",
+    "A column chart"
+   ],
+   [
+    "مخطط دائري",
+    "A pie chart"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "الأعمدة تقارن قيمًا منفصلة بسهولة",
+   "Columns make separate values easy to compare"
+  ]
+ },
+ {
+  "l": 32,
+  "q": [
+   "لمتابعة المبيعات شهرًا بعد شهر، أي مخطط أنسب؟",
+   "To follow sales month after month, which chart fits best?"
+  ],
+  "o": [
+   [
+    "مخطط خطي",
+    "A line chart"
+   ],
+   [
+    "مخطط دائري",
+    "A pie chart"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "الخطي يوضّح اتجاه التغيّر مع الزمن",
+   "A line chart shows the trend over time"
+  ]
+ },
+ {
+  "l": 33,
+  "q": [
+   "ما نتيجة =AND(TRUE,TRUE)؟",
+   "What does =AND(TRUE,TRUE) return?"
+  ],
+  "o": [
+   "TRUE",
+   "FALSE",
+   "0",
+   "2"
+  ],
+  "a": 0,
+  "x": [
+   "الشرطان صحيحان، فأأرجعت AND القيمة TRUE",
+   "Both conditions are true, so AND returns TRUE"
+  ]
+ },
+ {
+  "l": 33,
+  "q": [
+   "ما نتيجة =AND(5>3,2>4)؟",
+   "What does =AND(5>3,2>4) return?"
+  ],
+  "o": [
+   "FALSE",
+   "TRUE",
+   "5",
+   "4"
+  ],
+  "a": 0,
+  "x": [
+   "الشرط الثاني غير صحيح، وAND تحتاج كل الشروط",
+   "The second condition is false, and AND needs every condition"
+  ]
+ },
+ {
+  "l": 34,
+  "q": [
+   "ما نتيجة =OR(TRUE,FALSE)؟",
+   "What does =OR(TRUE,FALSE) return?"
+  ],
+  "o": [
+   "TRUE",
+   "FALSE",
+   "0",
+   "1"
+  ],
+  "a": 0,
+  "x": [
+   "شرط واحد صحيح يكفي OR لترجع TRUE",
+   "One true condition is enough for OR to return TRUE"
+  ]
+ },
+ {
+  "l": 34,
+  "q": [
+   "ما نتيجة =OR(1>2,3<4)؟",
+   "What does =OR(1>2,3<4) return?"
+  ],
+  "o": [
+   "TRUE",
+   "FALSE",
+   "1",
+   "3"
+  ],
+  "a": 0,
+  "x": [
+   "الشرط الثاني صحيح، فيكفي شرط واحد لترجع OR القيمة TRUE",
+   "The second condition is true, so one is enough for OR to return TRUE"
+  ]
+ },
+ {
+  "l": 35,
+  "q": [
+   "ما نتيجة =IFERROR(10/0,\"لا يمكن\")؟",
+   "What does =IFERROR(10/0,\"not possible\") return?"
+  ],
+  "o": [
+   [
+    "#DIV/0!",
+    "#DIV/0!"
+   ],
+   [
+    "لا يمكن",
+    "not possible"
+   ],
+   [
+    "0",
+    "0"
+   ]
+  ],
+  "a": 1,
+  "x": [
+   "القسمة على صفر خطأ، فترجع IFERROR القيمة البديلة",
+   "Dividing by zero errors, so IFERROR returns the fallback"
+  ]
+ },
+ {
+  "l": 35,
+  "q": [
+   "ما الخطأ الذي تظهره القسمة على صفر؟",
+   "Which error does dividing by zero show?"
+  ],
+  "o": [
+   [
+    "#N/A",
+    "#N/A"
+   ],
+   [
+    "#DIV/0!",
+    "#DIV/0!"
+   ],
+   [
+    "#VALUE!",
+    "#VALUE!"
+   ]
+  ],
+  "a": 1,
+  "x": [
+   "إكسل يسمّي خطأ القسمة على صفر #DIV/0!",
+   "Excel calls the divide-by-zero error #DIV/0!"
+  ]
+ },
+ {
+  "l": 36,
+  "q": [
+   "ما نتيجة =TRIM(\"  Ali   Omar  \")؟",
+   "What does =TRIM(\"  Ali   Omar  \") return?"
+  ],
+  "o": [
+   "Ali Omar",
+   "Ali   Omar",
+   "AliOmar"
+  ],
+  "a": 0,
+  "x": [
+   "TRIM تحذف المسافات الزائدة وتُبقي مسافة واحدة بين الكلمتين",
+   "TRIM removes extra spaces and keeps one between the words"
+  ]
+ },
+ {
+  "l": 36,
+  "q": [
+   "ما نتيجة =PROPER(\"nour ali\")؟",
+   "What does =PROPER(\"nour ali\") return?"
+  ],
+  "o": [
+   "Nour Ali",
+   "NOUR ALI",
+   "nour ali"
+  ],
+  "a": 0,
+  "x": [
+   "PROPER تجعل أول حرف من كل كلمة كبيرًا",
+   "PROPER capitalizes the first letter of each word"
+  ]
+ },
+ {
+  "l": 37,
+  "q": [
+   "ما نتيجة =ROW(B2)؟",
+   "What does =ROW(B2) return?"
+  ],
+  "o": [
+   "2",
+   "1",
+   "3",
+   "B2"
+  ],
+  "a": 0,
+  "x": [
+   "B2 في الصف الثاني، فROW أرجعت 2",
+   "B2 is in the second row, so ROW returned 2"
+  ]
+ },
+ {
+  "l": 37,
+  "q": [
+   "ما نتيجة =COLUMN(B2)؟",
+   "What does =COLUMN(B2) return?"
+  ],
+  "o": [
+   "2",
+   "1",
+   "3",
+   "B2"
+  ],
+  "a": 0,
+  "x": [
+   "B2 في العمود الثاني، فالناتج 2",
+   "B2 is in the second column, so the result is 2"
+  ]
+ },
+ {
+  "l": 38,
+  "q": [
+   "ما نتيجة =ROWS(A1:A6)؟",
+   "What does =ROWS(A1:A6) return?"
+  ],
+  "o": [
+   "6",
+   "3",
+   "12",
+   "1"
+  ],
+  "a": 0,
+  "x": [
+   "المدى فيه 6 صفوف",
+   "The range holds six rows"
+  ]
+ },
+ {
+  "l": 38,
+  "q": [
+   "ما نتيجة =COLUMNS(B1:D4)؟",
+   "What does =COLUMNS(B1:D4) return?"
+  ],
+  "o": [
+   "3",
+   "4",
+   "12",
+   "1"
+  ],
+  "a": 0,
+  "x": [
+   "المدى فيه 3 أعمدة",
+   "The range holds three columns"
+  ]
+ },
+ {
+  "l": 39,
+  "q": [
+   "ما النص الذي تُظهره خلية فيها =HYPERLINK(\"#الملخص!A1\",\"ملخص\")؟",
+   "What text does a cell with =HYPERLINK(\"#Summary!A1\",\"Summary\") show?"
+  ],
+  "o": [
+   [
+    "ملخص",
+    "Summary"
+   ],
+   [
+    "رابط طويل",
+    "A long link"
+   ],
+   [
+    "فارغ",
+    "Empty"
+   ],
+   "#N/A"
+  ],
+  "a": 0,
+  "x": [
+   "الوسيط الثاني هو النص الذي يظهر للمستخدم",
+   "The second argument is the text the user sees"
+  ]
+ },
+ {
+  "l": 39,
+  "q": [
+   "الجزء الأول في HYPERLINK ما؟",
+   "What is the first part of HYPERLINK?"
+  ],
+  "o": [
+   [
+    "الرابط نفسه",
+    "The link itself"
+   ],
+   [
+    "النص الذي يظهر",
+    "The text that shows"
+   ],
+   [
+    "اسم الملف",
+    "The file name"
+   ],
+   [
+    "لون الخلية",
+    "The cell colour"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "الأول هو الوجهة والثاني هو الذي يظهر",
+   "The first is the destination and the second is what shows"
+  ]
+ },
+ {
+  "l": 40,
+  "q": [
+   "ما نتيجة =OR(FALSE,FALSE)؟",
+   "What does =OR(FALSE,FALSE) return?"
+  ],
+  "o": [
+   [
+    "TRUE",
+    "TRUE"
+   ],
+   [
+    "FALSE",
+    "FALSE"
+   ]
+  ],
+  "a": 1,
+  "x": [
+   "OR تحتاج شرطًا واحدًا صحيحًا على الأقل، ولا يوجد",
+   "OR needs at least one true condition, and there is none"
+  ]
+ },
+ {
+  "l": 40,
+  "q": [
+   "ما نتيجة =AND(TRUE,FALSE)؟",
+   "What does =AND(TRUE,FALSE) return?"
+  ],
+  "o": [
+   [
+    "TRUE",
+    "TRUE"
+   ],
+   [
+    "FALSE",
+    "FALSE"
+   ]
+  ],
+  "a": 1,
+  "x": [
+   "AND تحتاج كل الشروط صحيحة، وواحد منها غير صحيح",
+   "AND needs every condition to be true, and one is false"
+  ]
+ },
+ {
+  "l": 41,
+  "q": [
+   "الخلية فيها النص 25، فما نتيجة =ISNUMBER(A2)؟",
+   "A cell holds the text 25. What does =ISNUMBER(A2) return?"
+  ],
+  "o": [
+   [
+    "TRUE",
+    "TRUE"
+   ],
+   [
+    "FALSE",
+    "FALSE"
+   ]
+  ],
+  "a": 1,
+  "x": [
+   "النص ليس رقمًا، فترجع FALSE",
+   "Text is not a number, so it returns FALSE"
+  ]
+ },
+ {
+  "l": 41,
+  "q": [
+   "ما نتيجة =ISTEXT(\"Excel\")؟",
+   "What does =ISTEXT(\"Excel\") return?"
+  ],
+  "o": [
+   [
+    "TRUE",
+    "TRUE"
+   ],
+   [
+    "FALSE",
+    "FALSE"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "القيمة نص، فترجع TRUE",
+   "The value is text, so it returns TRUE"
+  ]
+ },
+ {
+  "l": 42,
+  "q": [
+   "=SUMIF(B2:B9,\"Cairo\",C2:C9) تجمع…",
+   "=SUMIF(B2:B9,\"Cairo\",C2:C9) adds…"
+  ],
+  "o": [
+   [
+    "قيم C للصفوف التي فيها Cairo في B",
+    "the C values of the rows where B holds Cairo"
+   ],
+   [
+    "كل قيم C",
+    "every C value"
+   ],
+   [
+    "كل قيم B",
+    "every B value"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "الشرط في B والجمع من C",
+   "The condition is in B and the sum comes from C"
+  ]
+ },
+ {
+  "l": 42,
+  "q": [
+   "=COUNTIF(C2:C9,\">50\") تعدّ…",
+   "=COUNTIF(C2:C9,\">50\") counts…"
+  ],
+  "o": [
+   [
+    "الخلايا الأكبر من 50",
+    "the cells greater than 50"
+   ],
+   [
+    "الخلايا التي فيها 50 فقط",
+    "only the cells that hold 50"
+   ],
+   [
+    "كل الخلايا",
+    "every cell"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "الشرط \">50\" يعني أكبر من 50",
+   "The criteria \">50\" means greater than 50"
+  ]
+ },
+ {
+  "l": 43,
+  "q": [
+   "ما أول وسيط في SUMIFS؟",
+   "What is the first argument of SUMIFS?"
+  ],
+  "o": [
+   [
+    "مدى الجمع",
+    "The sum_range"
+   ],
+   [
+    "أول مدى شرط",
+    "The first criteria range"
+   ],
+   [
+    "الشرط",
+    "The criteria"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "SUMIFS تبدأ بمدى الجمع، بخلاف SUMIF",
+   "SUMIFS starts with the sum_range, unlike SUMIF"
+  ]
+ },
+ {
+  "l": 43,
+  "q": [
+   "دالة SUMIFS بشرطين تحتاج كم مدى شرط؟",
+   "SUMIFS with two conditions needs how many criteria ranges?"
+  ],
+  "o": [
+   [
+    "واحدًا",
+    "One"
+   ],
+   [
+    "اثنين",
+    "Two"
+   ],
+   [
+    "ثلاثة",
+    "Three"
+   ]
+  ],
+  "a": 1,
+  "x": [
+   "لكل شرط مداه الخاص ثم الشرط نفسه",
+   "Each condition has its own range, then the condition itself"
+  ]
+ },
+ {
+  "l": 44,
+  "q": [
+   "MEDIAN تختلف عن AVERAGE في أنها…",
+   "MEDIAN differs from AVERAGE because it…"
+  ],
+  "o": [
+   [
+    "تأخذ القيمة الوسطى بعد الترتيب",
+    "takes the middle value after sorting"
+   ],
+   [
+    "تجمع الأرقام",
+    "adds the numbers"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "MEDIAN لا تتأثر بالقيم الشاذة مثل المتوسط",
+   "MEDIAN is not pulled by outliers the way the average is"
+  ]
+ },
+ {
+  "l": 44,
+  "q": [
+   "ما نتيجة =MEDIAN(3,7,9,15)؟",
+   "What does =MEDIAN(3,7,9,15) return?"
+  ],
+  "o": [
+   [
+    "8",
+    "8"
+   ],
+   [
+    "9",
+    "9"
+   ],
+   [
+    "8.5",
+    "8.5"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "القيم مرتبة: 3 و7 و9 و15، والوسط بين 7 و9 هو 8",
+   "Sorted: 3, 7, 9, 15 — the middle between 7 and 9 is 8"
+  ]
+ },
+ {
+  "l": 45,
+  "q": [
+   "ما نتيجة =SMALL({5,9,2,7},2)؟",
+   "What does =SMALL({5,9,2,7},2) return?"
+  ],
+  "o": [
+   [
+    "2",
+    "2"
+   ],
+   [
+    "5",
+    "5"
+   ],
+   [
+    "7",
+    "7"
+   ]
+  ],
+  "a": 1,
+  "x": [
+   "بعد الترتيب 2 و5 و7 و9، الثاني هو 5",
+   "Sorted 2, 5, 7, 9 — the second is 5"
+  ]
+ },
+ {
+  "l": 45,
+  "q": [
+   "ما نتيجة =LARGE({5,9,2,7},1)؟",
+   "What does =LARGE({5,9,2,7},1) return?"
+  ],
+  "o": [
+   [
+    "9",
+    "9"
+   ],
+   [
+    "7",
+    "7"
+   ],
+   [
+    "2",
+    "2"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "k = 1 تعني الأكبر، وهو 9",
+   "k = 1 means the largest, which is 9"
+  ]
+ },
+ {
+  "l": 46,
+  "q": [
+   "ترتيب 1 في RANK يعني…",
+   "A rank of 1 in RANK means…"
+  ],
+  "o": [
+   [
+    "الأعلى",
+    "the highest"
+   ],
+   [
+    "الأقل",
+    "the lowest"
+   ],
+   [
+    "الأوسط",
+    "the middle"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "الاتجاه الافتراضي يجعل 1 للأعلى",
+   "The default order makes 1 the highest"
+  ]
+ },
+ {
+  "l": 46,
+  "q": [
+   "ما نتيجة =RANK(90,{95,90,85})؟",
+   "What does =RANK(90,{95,90,85}) return?"
+  ],
+  "o": [
+   [
+    "1",
+    "1"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "3",
+    "3"
+   ]
+  ],
+  "a": 1,
+  "x": [
+   "95 أعلى، ثم 90 في المركز الثاني",
+   "95 is highest, so 90 is second"
+  ]
+ },
+ {
+  "l": 47,
+  "q": [
+   "ما أهم ميزة في XLOOKUP عن VLOOKUP؟",
+   "What is XLOOKUP's main advantage over VLOOKUP?"
+  ],
+  "o": [
+   [
+    "لا تتقيد بأن يكون عمود البحث هو الأول",
+    "It is not tied to the first column being the lookup column"
+   ],
+   [
+    "أسرع في الملفات الصغيرة",
+    "Faster in small files"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "XLOOKUP تبحث في مدى وترجع من مدى آخر مستقل عنه",
+   "XLOOKUP searches one range and returns from a separate range"
+  ]
+ },
+ {
+  "l": 47,
+  "q": [
+   "ما نتيجة =XLOOKUP(3,{1,2,3},{\"A\",\"B\",\"C\"})؟",
+   "What does =XLOOKUP(3,{1,2,3},{\"A\",\"B\",\"C\"}) return?"
+  ],
+  "o": [
+   "A",
+   "B",
+   "C"
+  ],
+  "a": 2,
+  "x": [
+   "القيمة 3 هي الثالثة، فترجع المقابل الثالث",
+   "3 is the third value, so the third match returns"
+  ]
+ },
+ {
+  "l": 48,
+  "q": [
+   "VLOOKUP تبحث دائمًا في…",
+   "VLOOKUP always searches in…"
+  ],
+  "o": [
+   [
+    "أول عمود من الجدول",
+    "the first column of the table"
+   ],
+   [
+    "آخر عمود",
+    "the last column"
+   ],
+   [
+    "أي عمود تختاره",
+    "any column you choose"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "البحث يبدأ من أول عمود، ثم نختار عمود النتيجة برقمه",
+   "Search starts at the first column; the result column is picked by number"
+  ]
+ },
+ {
+  "l": 48,
+  "q": [
+   "ماذا تعني FALSE في VLOOKUP؟",
+   "What does FALSE mean in VLOOKUP?"
+  ],
+  "o": [
+   [
+    "مطابقة تامة",
+    "an exact match"
+   ],
+   [
+    "أقرب قيمة",
+    "the closest value"
+   ],
+   [
+    "ترتيب تنازلي",
+    "descending order"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "FALSE تطلب مطابقة تامة، وTRUE أقرب قيمة",
+   "FALSE asks for an exact match, TRUE for the closest"
+  ]
+ },
+ {
+  "l": 49,
+  "q": [
+   "لو ظهر #VALUE! هل تخفيه IFNA؟",
+   "If #VALUE! appears, does IFNA hide it?"
+  ],
+  "o": [
+   [
+    "نعم",
+    "Yes"
+   ],
+   [
+    "لا، تحتاج IFERROR",
+    "No, you need IFERROR"
+   ]
+  ],
+  "a": 1,
+  "x": [
+   "IFNA تتجاهل غير #N/A، وIFERROR تخفي أي خطأ",
+   "IFNA ignores anything but #N/A; IFERROR hides any error"
+  ]
+ },
+ {
+  "l": 49,
+  "q": [
+   "دالة IFNA تُخفي خطأ…",
+   "IFNA hides only the error…"
+  ],
+  "o": [
+   [
+    "#N/A",
+    "#N/A"
+   ],
+   [
+    "#DIV/0!",
+    "#DIV/0!"
+   ],
+   [
+    "كل الأخطاء",
+    "all errors"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "IFNA مخصّصة لخطأ عدم وجود القيمة",
+   "IFNA targets the value-not-found error only"
+  ]
+ },
+ {
+  "l": 50,
+  "q": [
+   "FIND تختلف عن SEARCH في أنها…",
+   "FIND differs from SEARCH because it…"
+  ],
+  "o": [
+   [
+    "حساسة لحالة الحروف",
+    "is case-sensitive"
+   ],
+   [
+    "أسرع",
+    "is faster"
+   ],
+   [
+    "تعمل على الأرقام فقط",
+    "works on numbers only"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "FIND تفرّق بين a وA، وSEARCH لا",
+   "FIND tells a from A; SEARCH does not"
+  ]
+ },
+ {
+  "l": 50,
+  "q": [
+   "ما نتيجة =SEARCH(\"EXCEL\",\"excel\")؟",
+   "What does =SEARCH(\"EXCEL\",\"excel\") return?"
+  ],
+  "o": [
+   [
+    "1",
+    "1"
+   ],
+   [
+    "#VALUE!",
+    "#VALUE!"
+   ],
+   [
+    "0",
+    "0"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "SEARCH لا تفرّق بين الحروف الكبيرة والصغيرة",
+   "SEARCH ignores letter case"
+  ]
+ },
+ {
+  "l": 51,
+  "q": [
+   "ما نتيجة =SUBSTITUTE(\"2024-05-01\",\"-\",\"/\")؟",
+   "What does =SUBSTITUTE(\"2024-05-01\",\"-\",\"/\") return?"
+  ],
+  "o": [
+   [
+    "2024/05/01",
+    "2024/05/01"
+   ],
+   [
+    "2024-05/01",
+    "2024-05/01"
+   ],
+   [
+    "01/05/2024",
+    "01/05/2024"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "SUBSTITUTE تستبدل كل الشُرَط بخطوط مائلة",
+   "SUBSTITUTE replaces every dash with a slash"
+  ]
+ },
+ {
+  "l": 51,
+  "q": [
+   "ما نتيجة =REPLACE(\"EG-2041\",1,2,\"US\")؟",
+   "What does =REPLACE(\"EG-2041\",1,2,\"US\") return?"
+  ],
+  "o": [
+   [
+    "US-2041",
+    "US-2041"
+   ],
+   [
+    "EG-US41",
+    "EG-US41"
+   ],
+   [
+    "US2041",
+    "US2041"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "تستبدل أول حرفين بالحرفين US فيصبح US-2041",
+   "It replaces the first two characters with US, giving US-2041"
+  ]
+ },
+ {
+  "l": 52,
+  "q": [
+   "عند طرح تاريخين =B2-A2، ماذا تحصل عليه؟",
+   "When you subtract two dates =B2-A2, what do you get?"
+  ],
+  "o": [
+   [
+    "عدد الأيام بينهما",
+    "the number of days between them"
+   ],
+   [
+    "تاريخ جديد",
+    "a new date"
+   ],
+   [
+    "سنة فقط",
+    "only the year"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "التاريخ في إكسل رقم، فالفرق بينهما عدد أيام",
+   "A date is a number in Excel, so the difference is a day count"
+  ]
+ },
+ {
+  "l": 52,
+  "q": [
+   "DATEDIF بوحدة \"M\" ترجع…",
+   "DATEDIF with unit \"M\" returns…"
+  ],
+  "o": [
+   [
+    "عدد الشهور الكاملة",
+    "the number of whole months"
+   ],
+   [
+    "عدد الأشهر مع الكسور",
+    "months including fractions"
+   ],
+   [
+    "اسم الشهر",
+    "the month name"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "\"M\" تحسب الشهور الكاملة بين التاريخين",
+   "\"M\" counts whole months between the two dates"
+  ]
+ },
+ {
+  "l": 53,
+  "q": [
+   "أي دالة تعدّ الصفوف التي تحقق أكثر من شرط؟",
+   "Which function counts the rows that meet more than one condition?"
+  ],
+  "o": [
+   "COUNTIFS",
+   "COUNT",
+   "COUNTA"
+  ],
+  "a": 0,
+  "x": [
+   "COUNTIFS تقبل عدة شروط وتعدّ الصفوف التي تحققها كلها",
+   "COUNTIFS accepts several conditions and counts the rows that meet all of them"
+  ]
+ },
+ {
+  "l": 53,
+  "q": [
+   "ماذا تفعل الدالة IFNA؟",
+   "What does the IFNA function do?"
+  ],
+  "o": [
+   [
+    "تستبدل الخطأ #N/A فقط بقيمة بديلة",
+    "Replaces only the #N/A error with a fallback value"
+   ],
+   [
+    "تستبدل كل الأخطاء بقيمة بديلة",
+    "Replaces every error with a fallback value"
+   ],
+   [
+    "تعدّ الخلايا الفارغة",
+    "Counts the blank cells"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "IFNA تعالج الخطأ #N/A فقط وتترك باقي الأخطاء ظاهرة",
+   "IFNA handles only #N/A and leaves other errors visible"
+  ]
+ },
+ {
+  "l": 54,
+  "q": [
+   "ما نتيجة =TEXT(7,\"00\")؟",
+   "What does =TEXT(7,\"00\") return?"
+  ],
+  "o": [
+   [
+    "7",
+    "7"
+   ],
+   [
+    "07",
+    "07"
+   ],
+   [
+    "70",
+    "70"
+   ]
+  ],
+  "a": 1,
+  "x": [
+   "التنسيق \"00\" تعرض خانتين مع صفر في الأول",
+   "The pattern \"00\" shows two digits with a leading zero"
+  ]
+ },
+ {
+  "l": 54,
+  "q": [
+   "ما نتيجة =TEXT(0.5,\"0%\")؟",
+   "What does =TEXT(0.5,\"0%\") return?"
+  ],
+  "o": [
+   [
+    "0.5%",
+    "0.5%"
+   ],
+   [
+    "50%",
+    "50%"
+   ],
+   [
+    "5%",
+    "5%"
+   ]
+  ],
+  "a": 1,
+  "x": [
+   "النسبة تضرب في 100 وتضيف علامة %",
+   "The percentage pattern multiplies by 100 and adds %"
+  ]
+ },
+ {
+  "l": 55,
+  "q": [
+   "ما نتيجة =YEAR(DATE(2027,5,5))؟",
+   "What does =YEAR(DATE(2027,5,5)) return?"
+  ],
+  "o": [
+   [
+    "2027",
+    "2027"
+   ],
+   [
+    "5",
+    "5"
+   ],
+   [
+    "5/5/2027",
+    "5/5/2027"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "YEAR تستخرج السنة من التاريخ",
+   "YEAR pulls the year out of the date"
+  ]
+ },
+ {
+  "l": 55,
+  "q": [
+   "دالة WEEKDAY ترجع…",
+   "WEEKDAY returns…"
+  ],
+  "o": [
+   [
+    "رقم يوم الأسبوع",
+    "the weekday number"
+   ],
+   [
+    "اسم اليوم كنص",
+    "the day name as text"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "ترجع رقمًا (1 للأحد افتراضيًا)",
+   "It returns a number (1 = Sunday by default)"
+  ]
+ },
+ {
+  "l": 56,
+  "q": [
+   "ما نتيجة =HOUR(A2)؟ والوقت في A2 هو 14:35:20",
+   "What does =HOUR(A2) return? The time in A2 is 14:35:20"
+  ],
+  "o": [
+   "14",
+   "35",
+   "20",
+   "9"
+  ],
+  "a": 0,
+  "x": [
+   "HOUR ترجع الساعة، والوقت 14:35:20 يعني الساعة 14",
+   "HOUR returns the hour, and 14:35:20 means the hour is 14"
+  ]
+ },
+ {
+  "l": 56,
+  "q": [
+   "الوقت 09:05:00 في B2. ما نتيجة =MINUTE(B2)؟",
+   "The time in B2 is 09:05:00. What does =MINUTE(B2) return?"
+  ],
+  "o": [
+   "5",
+   "9",
+   "0",
+   "50"
+  ],
+  "a": 0,
+  "x": [
+   "MINUTE ترجع الدقائق، وهو 5",
+   "MINUTE returns the minutes, which are 5"
+  ]
+ },
+ {
+  "l": 57,
+  "q": [
+   "ما الذي ترجعه دالة NOW؟",
+   "What does the NOW function return?"
+  ],
+  "o": [
+   [
+    "التاريخ والوقت الآن",
+    "The current date and time"
+   ],
+   [
+    "عدد الأيام في السنة",
+    "The number of days in the year"
+   ],
+   [
+    "رقم عشوائي",
+    "A random number"
+   ],
+   [
+    "تاريخ الغد",
+    "Tomorrow's date"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "NOW ترجع لحظة الحالية",
+   "NOW returns the current moment"
+  ]
+ },
+ {
+  "l": 57,
+  "q": [
+   "ما نتيجة =TIME(14,30,0)؟",
+   "What does =TIME(14,30,0) return?"
+  ],
+  "o": [
+   "14:30:00",
+   "14:00:30",
+   "00:14:30",
+   "30:14:00"
+  ],
+  "a": 0,
+  "x": [
+   "TIME بنت الوقت من 14 ساعة و30 دقيقة و0 ثانية",
+   "TIME built the time from 14 hours, 30 minutes and 0 seconds"
+  ]
+ },
+ {
+  "l": 58,
+  "q": [
+   "ما نتيجة =DATEVALUE(\"2026-03-20\")؟",
+   "What does =DATEVALUE(\"2026-03-20\") return?"
+  ],
+  "o": [
+   [
+    "رقم تاريخ",
+    "A date number"
+   ],
+   [
+    "النص كما هو",
+    "The same text"
+   ],
+   [
+    "رقم 20",
+    "The number 20"
+   ],
+   [
+    "خطأ",
+    "An error"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "DATEVALUE تحوّل النص إلى رقم تاريخ حقيقي",
+   "DATEVALUE turns the text into a real date number"
+  ]
+ },
+ {
+  "l": 58,
+  "q": [
+   "ما نتيجة =HOUR(TIMEVALUE(\"14:30:00\"))؟",
+   "What does =HOUR(TIMEVALUE(\"14:30:00\")) return?"
+  ],
+  "o": [
+   "14",
+   "30",
+   "14:30",
+   "0"
+  ],
+  "a": 0,
+  "x": [
+   "TIMEVALUE حوّلت النص إلى وقت، وHOUR أخذت الساعة منه",
+   "TIMEVALUE turned the text into a time and HOUR took the hour from it"
+  ]
+ },
+ {
+  "l": 59,
+  "q": [
+   "ما نتيجة =EDATE(\"2026-01-15\",3)؟",
+   "What does =EDATE(\"2026-01-15\",3) return?"
+  ],
+  "o": [
+   "2026-04-15",
+   "2026-03-15",
+   "2026-04-01",
+   "2026-01-18"
+  ],
+  "a": 0,
+  "x": [
+   "أضافت EDATE ثلاثة أشهر فأصبح التاريخ 15 أبريل",
+   "EDATE added three months and landed on 15 April"
+  ]
+ },
+ {
+  "l": 59,
+  "q": [
+   "كم يوم بين 1 مارس و20 مارس 2026؟",
+   "How many days are between 1 March and 20 March 2026?"
+  ],
+  "o": [
+   "19",
+   "20",
+   "-19",
+   "1"
+  ],
+  "a": 0,
+  "x": [
+   "بين 1 مارس و20 مارس فيه 19 يوم",
+   "There are 19 days between 1 March and 20 March"
+  ]
+ },
+ {
+  "l": 60,
+  "q": [
+   "ما نتيجة =WEEKNUM(\"2026-07-15\")؟",
+   "What does =WEEKNUM(\"2026-07-15\") return?"
+  ],
+  "o": [
+   "29",
+   "28",
+   "30",
+   "15"
+  ],
+  "a": 0,
+  "x": [
+   "15 يوليو 2026 في الأسبوع 29",
+   "15 July 2026 falls in week 29"
+  ]
+ },
+ {
+  "l": 60,
+  "q": [
+   "ما نتيجة =ISOWEEKNUM(\"2026-07-15\")؟",
+   "What does =ISOWEEKNUM(\"2026-07-15\") return?"
+  ],
+  "o": [
+   "28",
+   "29",
+   "27",
+   "12"
+  ],
+  "a": 1,
+  "x": [
+   "بمعيار ISO يبدأ الأسبوع بالاثنين، وأول أسبوع هو الذي فيه أول خميس في السنة، فالتاريخ هذا في الأسبوع 29",
+   "Under ISO weeks start on Monday and week 1 holds the first Thursday of the year, so this date is in week 29"
+  ]
+ },
+ {
+  "l": 61,
+  "q": [
+   "ما نتيجة =WORKDAY(\"2026-10-02\",1)؟",
+   "What does =WORKDAY(\"2026-10-02\",1) return?"
+  ],
+  "o": [
+   "2026-10-05",
+   "2026-10-03",
+   "2026-10-02",
+   "2026-10-06"
+  ],
+  "a": 0,
+  "x": [
+   "الجمعة ليست يوم عمل، والسبت والأحد إجازة، فالنتيجة الاثنين",
+   "Friday is not a working day and the weekend is off, so the answer is Monday"
+  ]
+ },
+ {
+  "l": 61,
+  "q": [
+   "ما نتيجة =WORKDAY.INTL(\"2026-10-02\",1,7)؟",
+   "What does =WORKDAY.INTL(\"2026-10-02\",1,7) return?"
+  ],
+  "o": [
+   "2026-10-04",
+   "2026-10-05",
+   "2026-10-03",
+   "2026-10-06"
+  ],
+  "a": 0,
+  "x": [
+   "بمعيار 7 الجمعة إجازة، فأول يوم عمل هو الأحد",
+   "With code 7 Friday is off, so the first working day is Sunday"
+  ]
+ },
+ {
+  "l": 62,
+  "q": [
+   "ما نتيجة =TEXTJOIN(\" - \",TRUE,A2:A4) في الجدول؟",
+   "What does =TEXTJOIN(\" - \",TRUE,A2:A4) return for the table?"
+  ],
+  "o": [
+   "Tea - Cake - Juice",
+   "TeaCakeJuice",
+   "Tea - Cake - Juice -",
+   "#N/A"
+  ],
+  "a": 0,
+  "x": [
+   "TEXTJOIN دمجت الأسماء الثلاثة وفاصل الشرطة بينها",
+   "TEXTJOIN joined the three names with a dash between them"
+  ],
+  "d": [
+   [
+    "Item"
+   ],
+   [
+    "Tea"
+   ],
+   [
+    "Cake"
+   ],
+   [
+    "Juice"
+   ]
+  ]
+ },
+ {
+  "l": 62,
+  "q": [
+   "ما نتيجة =CONCAT(A2,\" \",B2)؟ والاسمان Mona وSamir",
+   "What does =CONCAT(A2,\" \",B2) return? The names are Mona and Samir"
+  ],
+  "o": [
+   "\"Mona Samir\"",
+   "\"MonaSamir\"",
+   "Samir Mona",
+   "Mona, Samir"
+  ],
+  "a": 0,
+  "x": [
+   "CONCAT دمجت الاسمين بمسافة بينهما",
+   "CONCAT joined both names with a space between them"
+  ]
+ },
+ {
+  "l": 63,
+  "q": [
+   "ما نتيجة =VALUE(\"1,250\")؟",
+   "What does =VALUE(\"1,250\") return?"
+  ],
+  "o": [
+   "1250",
+   "1.25",
+   "125",
+   "#VALUE!"
+  ],
+  "a": 0,
+  "x": [
+   "VALUE فهمت فاصلة الآلاف وأرجعت 1250",
+   "VALUE understood the thousands separator and returned 1250"
+  ]
+ },
+ {
+  "l": 63,
+  "q": [
+   "ما نتيجة =NUMBERVALUE(\"2.500,75\",\",\",\".\")؟",
+   "What does =NUMBERVALUE(\"2.500,75\",\",\",\".\") return?"
+  ],
+  "o": [
+   "2500.75",
+   "2.500,75",
+   "2.5",
+   "#VALUE!"
+  ],
+  "a": 0,
+  "x": [
+   "الفاصلة هنا هي العلامة العشرية والنقطة تفصل الآلاف، فالناتج 2500.75",
+   "Here the comma is the decimal mark and the dot groups thousands, so the result is 2500.75"
+  ]
+ },
+ {
+  "l": 64,
+  "q": [
+   "ما نتيجة =TEXTAFTER(\"EG-2041-CAI\",\"-\",2)؟",
+   "What does =TEXTAFTER(\"EG-2041-CAI\",\"-\",2) return?"
+  ],
+  "o": [
+   [
+    "CAI",
+    "CAI"
+   ],
+   [
+    "2041-CAI",
+    "2041-CAI"
+   ],
+   [
+    "EG-2041",
+    "EG-2041"
+   ],
+   [
+    "EG",
+    "EG"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "الوسيط الثالث اختار العلامة الثانية، فالناتج CAI",
+   "The third argument picked the second delimiter, so the result is CAI"
+  ]
+ },
+ {
+  "l": 64,
+  "q": [
+   "ما نتيجة =TEXTBEFORE(\"EG-2041-CAI\",\"-\",2)؟",
+   "What does =TEXTBEFORE(\"EG-2041-CAI\",\"-\",2) return?"
+  ],
+  "o": [
+   [
+    "EG-2041",
+    "EG-2041"
+   ],
+   [
+    "EG",
+    "EG"
+   ],
+   [
+    "CAI",
+    "CAI"
+   ],
+   [
+    "2041",
+    "2041"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "قبل العلامة الثانية يعني EG-2041",
+   "Before the second delimiter means EG-2041"
+  ]
+ },
+ {
+  "l": 65,
+  "q": [
+   "ما نتيجة =REPT(\"Excel\",2)؟",
+   "What does =REPT(\"Excel\",2) return?"
+  ],
+  "o": [
+   "ExcelExcel",
+   "Excel2",
+   "Excel",
+   "ExEx"
+  ],
+  "a": 0,
+  "x": [
+   "REPT كرّرت النص Excel مرتين",
+   "REPT repeated the text Excel twice"
+  ]
+ },
+ {
+  "l": 65,
+  "q": [
+   "ما نتيجة =EXACT(\"a\",\"A\")؟",
+   "What does =EXACT(\"a\",\"A\") return?"
+  ],
+  "o": [
+   "FALSE",
+   "TRUE",
+   "0",
+   "a"
+  ],
+  "a": 0,
+  "x": [
+   "الحرفان مختلفان في الحالة، فالناتج FALSE",
+   "The letters differ in case, so the result is FALSE"
+  ]
+ },
+ {
+  "l": 66,
+  "q": [
+   "ما نتيجة =CHAR(66)؟",
+   "What does =CHAR(66) return?"
+  ],
+  "o": [
+   "B",
+   "b",
+   "66",
+   "#N/A"
+  ],
+  "a": 0,
+  "x": [
+   "الرقم 66 هو الحرف B",
+   "The number 66 is the letter B"
+  ]
+ },
+ {
+  "l": 66,
+  "q": [
+   "ما نتيجة =CODE(\"Z\")؟",
+   "What does =CODE(\"Z\") return?"
+  ],
+  "o": [
+   "90",
+   "Z",
+   "26",
+   "65"
+  ],
+  "a": 0,
+  "x": [
+   "CODE أرجعت رقم الحرف Z وهو 90",
+   "CODE returned the code of the letter Z, which is 90"
+  ]
+ },
+ {
+  "l": 67,
+  "q": [
+   "ما نتيجة =DOLLAR(1234.5)؟",
+   "What does =DOLLAR(1234.5) return?"
+  ],
+  "o": [
+   [
+    "$1,234.50",
+    "$1,234.50"
+   ],
+   [
+    "1234.5",
+    "1234.5"
+   ],
+   [
+    "$1,234.5",
+    "$1,234.5"
+   ],
+   [
+    "1,234.50",
+    "1,234.50"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "DOLLAR زادت علامة الدولار وفاصلة الآلاف وخانتين عشريتين",
+   "DOLLAR added the dollar sign, the thousands separator and two decimals"
+  ]
+ },
+ {
+  "l": 67,
+  "q": [
+   "ما نتيجة =FIXED(980,2)؟",
+   "What does =FIXED(980,2) return?"
+  ],
+  "o": [
+   "980.00",
+   "$980.00",
+   "980",
+   "980.0"
+  ],
+  "a": 0,
+  "x": [
+   "FIXED أرجعت الرقم كنص بخانتين عشريتين ومن غير عملة: 980.00",
+   "FIXED returned the number as text with two decimals and no currency sign: 980.00"
+  ]
+ },
+ {
+  "l": 68,
+  "q": [
+   "لتحويل Sum إلى Average داخل الجدول المحوري نستخدم…",
+   "To change Sum into Average inside a Pivot Table we use…"
+  ],
+  "o": [
+   [
+    "إعدادات حقل القيم ثم التلخيص بالمتوسط",
+    "Value Field Settings then Summarize by Average"
+   ],
+   [
+    "تغيير اسم الحقل",
+    "renaming the field"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "إعدادات حقل القيم تحدد نوع الحساب",
+   "Value Field Settings chooses the calculation type"
+  ]
+ },
+ {
+  "l": 68,
+  "q": [
+   "لفرز جدول محوري نستخدم…",
+   "To sort a Pivot Table we use…"
+  ],
+  "o": [
+   [
+    "قائمة الفرز في رأس الحقل",
+    "the sort menu on the field header"
+   ],
+   [
+    "حذف الحقل",
+    "deleting the field"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "الفرز يتم من سهم رأس الحقل داخل الجدول",
+   "Sorting runs from the header arrow inside the pivot"
+  ]
+ },
+ {
+  "l": 69,
+  "q": [
+   "إذا تغيّرت القيمة فلم تعد تحقق القاعدة…",
+   "If the value changes so the rule no longer holds…"
+  ],
+  "o": [
+   [
+    "يزول التنسيق تلقائيًا",
+    "the format goes away automatically"
+   ],
+   [
+    "يبقى التنسيق كما هو",
+    "the format stays as it was"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "التنسيق الشرطي يتحدّث مع القيم",
+   "Conditional formatting updates with the values"
+  ]
+ },
+ {
+  "l": 69,
+  "q": [
+   "التنسيق الشرطي يعتمد على…",
+   "Conditional formatting is driven by…"
+  ],
+  "o": [
+   [
+    "قاعدة وقيمة تُفحص",
+    "a rule and a value that is tested"
+   ],
+   [
+    "لون ثابت مسبقًا",
+    "a fixed preset colour"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "التنسيق يظهر فقط عندما تتحقق القاعدة",
+   "The format appears only when the rule is met"
+  ]
+ },
+ {
+  "l": 70,
+  "q": [
+   "التحقق من البيانات يمنع…",
+   "Data validation prevents…"
+  ],
+  "o": [
+   [
+    "إدخال قيم غير مسموحة",
+    "entering values that are not allowed"
+   ],
+   [
+    "حفظ الملف",
+    "saving the file"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "يقيّد الخلية بالقيم أو النوع الذي تحدده",
+   "It restricts the cell to the values or type you set"
+  ]
+ },
+ {
+  "l": 70,
+  "q": [
+   "أي نمط تنبيه يمنع الإدخال تمامًا؟",
+   "Which alert style blocks the entry completely?"
+  ],
+  "o": [
+   [
+    "Stop",
+    "Stop"
+   ],
+   [
+    "Warning",
+    "Warning"
+   ],
+   [
+    "Information",
+    "Information"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "Stop ترفض القيمة، أما Warning وInformation فتنبّهان فقط",
+   "Stop refuses the value; Warning and Information only warn"
+  ]
+ },
+ {
+  "l": 71,
+  "q": [
+   "ما نتيجة =MONTH(DATE(2026,3,15))؟",
+   "What does =MONTH(DATE(2026,3,15)) return?"
+  ],
+  "o": [
+   "3",
+   "15",
+   "2026"
+  ],
+  "a": 0,
+  "x": [
+   "MONTH تُرجع رقم الشهر من التاريخ، وهو مارس أي 3",
+   "MONTH returns the month number of the date, March, so 3"
+  ]
+ },
+ {
+  "l": 71,
+  "q": [
+   "ما نتيجة =EDATE(DATE(2026,1,15),2)؟",
+   "What does =EDATE(DATE(2026,1,15),2) return?"
+  ],
+  "o": [
+   [
+    "15 مارس 2026",
+    "15 March 2026"
+   ],
+   [
+    "15 فبراير 2026",
+    "15 February 2026"
+   ],
+   [
+    "15 يناير 2028",
+    "15 January 2028"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "EDATE تضيف شهرين كاملين إلى التاريخ فيصبح 15 مارس",
+   "EDATE adds two whole months, so the date becomes 15 March"
+  ]
+ },
+ {
+  "l": 72,
+  "q": [
+   "لمقارنة ثلاث سلاسل عبر فترات نستخدم…",
+   "To compare three series across periods we use…"
+  ],
+  "o": [
+   [
+    "أعمدة مجمّعة",
+    "grouped columns"
+   ],
+   [
+    "دائري",
+    "a pie"
+   ],
+   [
+    "هيستوجرام",
+    "a histogram"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "الأعمدة المجمّعة تعرض كل سلسلة بجانب الأخرى",
+   "Grouped columns show each series side by side"
+  ]
+ },
+ {
+  "l": 72,
+  "q": [
+   "لإظهار نسبة كل صنف من الإجمالي نستخدم…",
+   "To show each item's share of the total we use…"
+  ],
+  "o": [
+   [
+    "مخطط دائري",
+    "a pie chart"
+   ],
+   [
+    "مخطط خطي",
+    "a line chart"
+   ],
+   [
+    "مخطط شلالي",
+    "a waterfall chart"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "الدائري يقسّم كل الأجزاء إلى 100%",
+   "A pie divides the whole into 100%"
+  ]
+ },
+ {
+  "l": 73,
+  "q": [
+   "ما نتيجة =HLOOKUP(\"Q3\",A1:C3,3,FALSE) في الجدول؟",
+   "What does =HLOOKUP(\"Q3\",A1:C3,3,FALSE) return for the table?"
+  ],
+  "o": [
+   "33",
+   "300",
+   "Q3",
+   "#N/A"
+  ],
+  "a": 0,
+  "x": [
+   "Q3 في أول صف، والصف الثالث فيه 33",
+   "Q3 is in the first row, and the third row holds 33"
+  ],
+  "d": [
+   [
+    "Q1",
+    "Q2",
+    "Q3"
+   ],
+   [
+    10,
+    20,
+    30
+   ],
+   [
+    11,
+    22,
+    33
+   ]
+  ]
+ },
+ {
+  "l": 73,
+  "q": [
+   "ما نتيجة =LOOKUP(103,B2:B5,C2:C5) في الجدول؟",
+   "What does =LOOKUP(103,B2:B5,C2:C5) return for the table?"
+  ],
+  "o": [
+   "15",
+   "50",
+   "20",
+   "#N/A"
+  ],
+  "a": 0,
+  "x": [
+   "103 موجودة في العمود الأول ومقابلها 15",
+   "103 is in the first column and its match is 15"
+  ],
+  "d": [
+   [
+    "Item",
+    "Code",
+    "Qty"
+   ],
+   [
+    "Pen",
+    101,
+    5
+   ],
+   [
+    "Book",
+    102,
+    10
+   ],
+   [
+    "Bag",
+    103,
+    15
+   ],
+   [
+    "Cup",
+    104,
+    20
+   ]
+  ]
+ },
+ {
+  "l": 74,
+  "q": [
+   "ما نتيجة =TRANSPOSE(A1:B2) في الجدول؟",
+   "What does =TRANSPOSE(A1:B2) return for the table?"
+  ],
+  "o": [
+   [
+    "Item | Tea في الصف الأول، وQty | 3 في الثاني",
+    "Item | Tea in the first row and Qty | 3 in the second"
+   ],
+   [
+    "Item | Qty في الصف الأول، وTea | 3 في الثاني",
+    "Item | Qty in the first row and Tea | 3 in the second"
+   ],
+   [
+    "Tea | Item في الصف الأول، وQty | 3 في الثاني",
+    "Tea | Item in the first row and Qty | 3 in the second"
+   ],
+   [
+    "Item | Qty في الصف الأول، وTea | Item في الثاني",
+    "Item | Qty in the first row and Tea | Item in the second"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "الصفوف أصبحت أعمدة",
+   "The rows became columns"
+  ],
+  "d": [
+   [
+    "Item",
+    "Qty"
+   ],
+   [
+    "Tea",
+    3
+   ]
+  ]
+ },
+ {
+  "l": 74,
+  "q": [
+   "TRANSPOSE تغيّر الجدول الأصلي؟",
+   "Does TRANSPOSE change the original table?"
+  ],
+  "o": [
+   [
+    "لا، النتيجة نسخة",
+    "No, the result is a copy"
+   ],
+   [
+    "نعم، تقلبه",
+    "Yes, it flips it"
+   ],
+   [
+    "نعم، تحذف صف",
+    "Yes, it deletes a row"
+   ],
+   [
+    "نعم، تنسخه",
+    "Yes, it copies it"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "الأصل يبقى مثل ما هو",
+   "The original stays as it is"
+  ]
+ },
+ {
+  "l": 75,
+  "q": [
+   "كم عمودًا يرجع =HSTACK(A1:B2,C1:D2) في الجدول؟",
+   "How many columns does =HSTACK(A1:B2,C1:D2) return for the table?"
+  ],
+  "o": [
+   [
+    "4",
+    "4"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "3",
+    "3"
+   ],
+   [
+    "8",
+    "8"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "الجدولان يُلصقان جنبًا إلى جنب: عمودان وعمودان فالناتج 4 أعمدة",
+   "The two ranges are placed side by side: two columns plus two columns make 4 columns"
+  ],
+  "d": [
+   [
+    "Item",
+    "Qty",
+    "Price",
+    "Stock"
+   ],
+   [
+    "Tea",
+    3,
+    10,
+    5
+   ]
+  ]
+ },
+ {
+  "l": 75,
+  "q": [
+   "ما الذي يفعله VSTACK بالظبط؟",
+   "What does VSTACK do exactly?"
+  ],
+  "o": [
+   [
+    "يبلّص جدولين تحت بعض",
+    "It glues two tables underneath each other"
+   ],
+   [
+    "ما فيش فرق",
+    "There is no difference"
+   ],
+   [
+    "VSTACK أسرع",
+    "VSTACK is faster"
+   ],
+   [
+    "HSTACK للصفوف",
+    "HSTACK is for rows"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "كلتاهما تنقل جدولًا في اتجاهين",
+   "Both move a table in two directions"
+  ]
+ },
+ {
+  "l": 76,
+  "q": [
+   "ما نتيجة =CHOOSE(3,\"A\",\"B\",\"C\")؟",
+   "What does =CHOOSE(3,\"A\",\"B\",\"C\") return?"
+  ],
+  "o": [
+   "C",
+   "B",
+   "A",
+   "#VALUE!"
+  ],
+  "a": 0,
+  "x": [
+   "الرقم 3 يعني العنصر الثالث",
+   "The number 3 means the third item"
+  ]
+ },
+ {
+  "l": 76,
+  "q": [
+   "ما نتيجة =ADDRESS(3,2)؟",
+   "What does =ADDRESS(3,2) return?"
+  ],
+  "o": [
+   "$B$3",
+   "$C$2",
+   "B3",
+   "3B"
+  ],
+  "a": 0,
+  "x": [
+   "الصف 3 والعمود 2 يعني B3، وبالعنوان المطلق $B$3",
+   "Row 3 and column 2 means B3, and as an absolute address $B$3"
+  ]
+ },
+ {
+  "l": 77,
+  "q": [
+   "الخلية B3 فيها المعادلة =AVERAGE(C2:C5). ما نتيجة =FORMULATEXT(B3)؟",
+   "Cell B3 holds the formula =AVERAGE(C2:C5). What does =FORMULATEXT(B3) return?"
+  ],
+  "o": [
+   "=AVERAGE(C2:C5)",
+   "75",
+   "B3",
+   "#N/A"
+  ],
+  "a": 0,
+  "x": [
+   "FORMULATEXT أرجعت نص المعادلة نفسها",
+   "FORMULATEXT returned the formula text itself"
+  ]
+ },
+ {
+  "l": 77,
+  "q": [
+   "FORMULATEXT ترجع ما بالظبط؟",
+   "What exactly does FORMULATEXT return?"
+  ],
+  "o": [
+   [
+    "نص المعادلة الموجودة في الخلية",
+    "The text of the formula in the cell"
+   ],
+   [
+    "نتيجة المعادلة",
+    "The result of the formula"
+   ],
+   [
+    "رقم الصف",
+    "The row number"
+   ],
+   [
+    "اسم الملف",
+    "The file name"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "هي تعرض لك المعادلة، لا الناتج",
+   "It shows the formula, not the result"
+  ]
+ },
+ {
+  "l": 78,
+  "q": [
+   "لو لم يحقق أي صف الشرط، ماذا ترجع FILTER؟",
+   "If no row meets the condition, what does FILTER return?"
+  ],
+  "o": [
+   [
+    "#CALC!",
+    "#CALC!"
+   ],
+   [
+    "0",
+    "0"
+   ],
+   [
+    "فراغ كبير",
+    "Huge blank"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "ترجع خطأ #CALC! إلا إذا حدّدت قيمة if_empty",
+   "It returns #CALC! unless you set if_empty"
+  ]
+ },
+ {
+  "l": 78,
+  "q": [
+   "دالة FILTER ترجع…",
+   "FILTER returns…"
+  ],
+  "o": [
+   [
+    "الصفوف التي تحقق الشرط",
+    "the rows that meet the condition"
+   ],
+   [
+    "القيمة الأكبر فقط",
+    "only the largest value"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "تنسخ الصفوف المطابقة إلى مكان النتيجة",
+   "It spills the matching rows to the result area"
+  ]
+ },
+ {
+  "l": 79,
+  "q": [
+   "هل تغيّر SORT ترتيب البيانات الأصلية؟",
+   "Does SORT change the order of the original data?"
+  ],
+  "o": [
+   [
+    "نعم تغيّرها",
+    "Yes, it does"
+   ],
+   [
+    "لا، ترجع نسخة مرتبة",
+    "No, it returns a sorted copy"
+   ]
+  ],
+  "a": 1,
+  "x": [
+   "البيانات الأصلية تبقى كما هي، والنتيجة تُنسكب جانبًا",
+   "The source data stays as it is; the result spills beside it"
+  ]
+ },
+ {
+  "l": 79,
+  "q": [
+   "=SORT(A2:C6,3,1) ترتب حسب…",
+   "=SORT(A2:C6,3,1) sorts by…"
+  ],
+  "o": [
+   [
+    "العمود الثالث تصاعديًا",
+    "the third column, ascending"
+   ],
+   [
+    "العمود الأول تنازليًا",
+    "the first column, descending"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "3 = العمود الثالث، و1 = تصاعدي",
+   "3 = third column, 1 = ascending"
+  ]
+ },
+ {
+  "l": 80,
+  "q": [
+   "ما نتيجة =UNIQUE({1,2,2,3})؟",
+   "What does =UNIQUE({1,2,2,3}) return?"
+  ],
+  "o": [
+   [
+    "1 و2 و3",
+    "1, 2, 3"
+   ],
+   [
+    "1 و2",
+    "1, 2"
+   ],
+   [
+    "2 و2",
+    "2, 2"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "التكرار الثاني للرقم 2 يُحذف",
+   "The second 2 is removed"
+  ]
+ },
+ {
+  "l": 80,
+  "q": [
+   "UNIQUE ترجع…",
+   "UNIQUE returns…"
+  ],
+  "o": [
+   [
+    "القيم بدون تكرار",
+    "the values without duplicates"
+   ],
+   [
+    "القيم المكررة فقط",
+    "only the duplicated values"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "تحذف كل تكرار وتُبقي قيمة واحدة من كل نوع",
+   "It drops repeats and keeps one of each value"
+  ]
+ },
+ {
+  "l": 81,
+  "q": [
+   "ما نتيجة =SUMPRODUCT({2,3},{4,5})؟",
+   "What does =SUMPRODUCT({2,3},{4,5}) return?"
+  ],
+  "o": [
+   [
+    "23",
+    "23"
+   ],
+   [
+    "20",
+    "20"
+   ],
+   [
+    "9",
+    "9"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "الضرب في 2 و4 يساوي 8، والضرب في 3 و5 يساوي 15، ومجموعهما 23",
+   "الضرب في 2 و4 يساوي 8، والضرب في 3 و5 يساوي 15، ومجموعهما 23"
+  ]
+ },
+ {
+  "l": 81,
+  "q": [
+   "لجمع مبيعات القاهرة فقط بعد فلترتها نستخدم…",
+   "To add only the Cairo sales after filtering we use…"
+  ],
+  "o": [
+   [
+    "SUM مع FILTER",
+    "SUM with FILTER"
+   ],
+   [
+    "COUNTA",
+    "COUNTA"
+   ],
+   [
+    "LEN",
+    "LEN"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "FILTER تختار الصفوف وSUM تجمعها",
+   "FILTER picks the rows and SUM adds them"
+  ]
+ },
+ {
+  "l": 82,
+  "q": [
+   "SWITCH تقارن القيمة مع…",
+   "SWITCH compares the value with…"
+  ],
+  "o": [
+   [
+    "قائمة اختيارات بالمساواة",
+    "a list of options for equality"
+   ],
+   [
+    "مدى أكبر من وأصغر من",
+    "greater-than and less-than limits"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "SWITCH تبحث عن تطابق تام مع أحد الاختيارات",
+   "SWITCH looks for an exact match among the options"
+  ]
+ },
+ {
+  "l": 82,
+  "q": [
+   "IFS ترجع قيمة…",
+   "IFS returns the value of…"
+  ],
+  "o": [
+   [
+    "أول شرط يتحقق",
+    "the first condition that is true"
+   ],
+   [
+    "آخر شرط",
+    "the last condition"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "تفحص الشروط بالترتيب وتتوقف عند أول شرط صحيح",
+   "It tests in order and stops at the first true condition"
+  ]
+ },
+ {
+  "l": 83,
+  "q": [
+   "MATCH مع نوع المطابقة 0 تعني…",
+   "MATCH with match type 0 means…"
+  ],
+  "o": [
+   [
+    "مطابقة تامة",
+    "an exact match"
+   ],
+   [
+    "أقرب قيمة أكبر",
+    "the closest larger value"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "0 = تساوٍ تام مع القيمة المطلوبة",
+   "0 = exact equality with the lookup value"
+  ]
+ },
+ {
+  "l": 83,
+  "q": [
+   "INDEX ترجع…",
+   "INDEX returns…"
+  ],
+  "o": [
+   [
+    "قيمة في موضع محدد داخل مدى",
+    "the value at a chosen position inside a range"
+   ],
+   [
+    "عدد الخلايا",
+    "the cell count"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "تحدّد رقم الصف ورقم العمود وتعيد ما فيهما",
+   "You give the row and column numbers and it returns that cell"
+  ]
+ },
+ {
+  "l": 84,
+  "q": [
+   "أي دالة تجمع بشرطين أو أكثر؟",
+   "Which function adds with two or more conditions?"
+  ],
+  "o": [
+   [
+    "SUMIFS",
+    "SUMIFS"
+   ],
+   [
+    "SUMIF",
+    "SUMIF"
+   ],
+   [
+    "COUNTA",
+    "COUNTA"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "SUMIFS تقبل عدة أزواج مدى وشرط",
+   "SUMIFS accepts several range-condition pairs"
+  ]
+ },
+ {
+  "l": 84,
+  "q": [
+   "لإيجاد قيمة بشرطين (صنف ومنطقة) نستخدم…",
+   "To find a value with two conditions (item and region) we use…"
+  ],
+  "o": [
+   [
+    "INDEX مع مطابقة على عمودين",
+    "INDEX with a match across two columns"
+   ],
+   [
+    "SUM فقط",
+    "SUM alone"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "المطابقة على أكثر من عمود تحدّد الصف الصحيح",
+   "Matching on more than one column pins the right row"
+  ]
+ },
+ {
+  "l": 85,
+  "q": [
+   "آخر وسيط في LET هو…",
+   "The last argument of LET is…"
+  ],
+  "o": [
+   [
+    "الحساب النهائي",
+    "the final calculation"
+   ],
+   [
+    "اسم المتغيّر",
+    "a variable name"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "LET تنتهي بالمعادلة التي تستخدم الأسماء",
+   "LET ends with the formula that uses the names"
+  ]
+ },
+ {
+  "l": 85,
+  "q": [
+   "دالة LET تُستخدم في…",
+   "LET is used to…"
+  ],
+  "o": [
+   [
+    "تسمية قيم وسطية داخل المعادلة",
+    "name intermediate values inside the formula"
+   ],
+   [
+    "رسم مخطط",
+    "draw a chart"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "تسمّي القيمة مرة وتستخدم الاسم بدل تكرار الحساب",
+   "It names a value once and reuses the name instead of repeating the calculation"
+  ]
+ },
+ {
+  "l": 86,
+  "q": [
+   "لاستخدام LAMBDA في الخلية…",
+   "To use LAMBDA in a cell you…"
+  ],
+  "o": [
+   [
+    "تستدعيها بوسائطها بعده",
+    "call it with its arguments right after it"
+   ],
+   [
+    "تكتب اسمها فقط",
+    "type its name only"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "تحتاج قيم الوسائط لتنفيذ الدالة",
+   "It needs the argument values to run"
+  ]
+ },
+ {
+  "l": 86,
+  "q": [
+   "دالة LAMBDA تتيح لك…",
+   "LAMBDA lets you…"
+  ],
+  "o": [
+   [
+    "إنشاء دالة خاصة بك",
+    "build a function of your own"
+   ],
+   [
+    "حذف دالة مدمجة",
+    "delete a built-in function"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "تكتب وسائطك ومعادلتك مرة وتعيد استخدامها",
+   "You write your own parameters and formula and reuse it"
+  ]
+ },
+ {
+  "l": 87,
+  "q": [
+   "البديل الأسرع من OFFSET غالبًا هو…",
+   "The faster alternative to OFFSET is often…"
+  ],
+  "o": [
+   [
+    "INDEX",
+    "INDEX"
+   ],
+   [
+    "NOW",
+    "NOW"
+   ],
+   [
+    "RAND",
+    "RAND"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "INDEX ليست متغيّرة وتحسب أسرع",
+   "INDEX is not volatile and calculates faster"
+  ]
+ },
+ {
+  "l": 87,
+  "q": [
+   "الدالة المتغيّرة (volatile) تُعاد حسابها…",
+   "A volatile function recalculates…"
+  ],
+  "o": [
+   [
+    "مع كل تغيير في الملف",
+    "on every change in the workbook"
+   ],
+   [
+    "عند فتح الملف فقط",
+    "only when the file opens"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "هذا سبب بطء الملفات الكبيرة التي تستخدمها كثيرًا",
+   "That is why big files using many of them get slow"
+  ]
+ },
+ {
+  "l": 88,
+  "q": [
+   "لبيان علاقة الإعلان بالمبيعات نستخدم…",
+   "To show whether ads relate to sales we use…"
+  ],
+  "o": [
+   [
+    "مخطط مبعثر",
+    "a scatter chart"
+   ],
+   [
+    "دائري",
+    "a pie"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "المبعثر يقارن قيمتين ويوضّح الارتباط",
+   "A scatter compares two values and shows the relationship"
+  ]
+ },
+ {
+  "l": 88,
+  "q": [
+   "لإظهار توزيع 12 وقت تسليم في فئات نستخدم…",
+   "To show how 12 delivery times spread across ranges we use…"
+  ],
+  "o": [
+   [
+    "هيستوجرام",
+    "a histogram"
+   ],
+   [
+    "دائري",
+    "a pie"
+   ],
+   [
+    "خطي",
+    "a line"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "الهيستوجرام يجمع القيم في فئات ويظهر تكرارها",
+   "A histogram buckets the values and shows their frequency"
+  ]
+ },
+ {
+  "l": 89,
+  "q": [
+   "ما وظيفة =UNIQUE(A2:A20)؟",
+   "What does =UNIQUE(A2:A20) do?"
+  ],
+  "o": [
+   [
+    "تُرجع القيم من غير تكرار",
+    "Returns the values without duplicates"
+   ],
+   [
+    "ترتّب القيم تصاعديًا",
+    "Sorts the values ascending"
+   ],
+   [
+    "تعدّ القيم المكررة",
+    "Counts the duplicate values"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "UNIQUE تعرض كل قيمة مرة واحدة فقط",
+   "UNIQUE shows each value only once"
+  ]
+ },
+ {
+  "l": 89,
+  "q": [
+   "أي رقم في وسيط الترتيب يجعل SORT ترتّب تنازليًا؟",
+   "Which number in the sort-order argument makes SORT sort descending?"
+  ],
+  "o": [
+   "1",
+   "-1",
+   "0"
+  ],
+  "a": 1,
+  "x": [
+   "الرقم -1 يعني ترتيبًا تنازليًا، و1 تصاعديًا",
+   "The number -1 means descending order, and 1 means ascending"
+  ]
+ },
+ {
+  "l": 90,
+  "q": [
+   "ما نتيجة =NETWORKDAYS(A2,B2) والتاريخان 2026-10-01 و2026-10-07؟",
+   "What does =NETWORKDAYS(A2,B2) return for 2026-10-01 and 2026-10-07?"
+  ],
+  "o": [
+   "5",
+   "7",
+   "4",
+   "6"
+  ],
+  "a": 0,
+  "x": [
+   "NETWORKDAYS تخطّت السبت والأحد فبقت خمسة أيام عمل",
+   "NETWORKDAYS skipped Saturday and Sunday, so five working days are left"
+  ]
+ },
+ {
+  "l": 90,
+  "q": [
+   "ما معنى الوسيط الثالث في NETWORKDAYS؟",
+   "What does the third argument of NETWORKDAYS mean?"
+  ],
+  "o": [
+   [
+    "تواريخ العُطَل التي تُحذف من العدّ",
+    "The holiday dates to take out of the count"
+   ],
+   [
+    "عدد السنين",
+    "The number of years"
+   ],
+   [
+    "اسم الجدول",
+    "The table name"
+   ],
+   [
+    "اتجاه الترتيب",
+    "The sort direction"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "الوسيط الثالث قائمة أيام العُطَل",
+   "The third argument is the list of holidays"
+  ]
+ },
+ {
+  "l": 91,
+  "q": [
+   "ما نتيجة =NETWORKDAYS.INTL(\"2026-10-01\",\"2026-10-02\",7)؟",
+   "What does =NETWORKDAYS.INTL(\"2026-10-01\",\"2026-10-02\",7) return?"
+  ],
+  "o": [
+   "1",
+   "2",
+   "3",
+   "0"
+  ],
+  "a": 0,
+  "x": [
+   "بمعيار 7 الجمعة إجازة، فبقي يوم عمل واحد",
+   "With code 7 Friday is off, so one working day is left"
+  ]
+ },
+ {
+  "l": 91,
+  "q": [
+   "ما معنى المعيار 11 في دوال IMTL؟",
+   "What does the code 11 mean in the IMTL functions?"
+  ],
+  "o": [
+   [
+    "أيام الأسبوع فقط، بلا عطلة نهاية أسبوع",
+    "Weekdays only, with no weekend"
+   ],
+   [
+    "الجمعة والسبت",
+    "Friday and Saturday"
+   ],
+   [
+    "السبت والأحد",
+    "Saturday and Sunday"
+   ],
+   [
+    "عشرة أيام",
+    "Ten days"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "بالمعيار 11 كل يوم من أيام الأسبوع هو يوم عمل",
+   "Under code 11 every weekday counts as a working day"
+  ]
+ },
+ {
+  "l": 92,
+  "q": [
+   "ما نتيجة =XMATCH(103,B2:B5) في الجدول؟",
+   "What does =XMATCH(103,B2:B5) return for the table?"
+  ],
+  "o": [
+   "3",
+   "4",
+   "103",
+   "#N/A"
+  ],
+  "a": 0,
+  "x": [
+   "103 في الترتيب الثالث داخل B2:B5",
+   "103 is in the third position inside B2:B5"
+  ],
+  "d": [
+   [
+    "Item",
+    "Code"
+   ],
+   [
+    "Pen",
+    101
+   ],
+   [
+    "Book",
+    102
+   ],
+   [
+    "Bag",
+    103
+   ],
+   [
+    "Cup",
+    104
+   ]
+  ]
+ },
+ {
+  "l": 92,
+  "q": [
+   "ما الفرق بين MATCH و XMATCH؟",
+   "What is the difference between MATCH and XMATCH?"
+  ],
+  "o": [
+   [
+    "XMATCH تقدر تبحث من الآخر",
+    "XMATCH can search from the end"
+   ],
+   [
+    "لا فرق بينهما",
+    "There is no difference"
+   ],
+   [
+    "XMATCH ترجع نص",
+    "XMATCH returns text"
+   ],
+   [
+    "MATCH ترجع تاريخ",
+    "MATCH returns a date"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "XMATCH أضافت اتجاه البحث ونوع المطابقة",
+   "XMATCH added the search direction and the match mode"
+  ]
+ },
+ {
+  "l": 93,
+  "q": [
+   "ما معنى -1 في =SORTBY(A2:C6,C2:C6,-1)؟",
+   "What does -1 mean in =SORTBY(A2:C6,C2:C6,-1)?"
+  ],
+  "o": [
+   [
+    "ترتيب تنازلي حسب المبيعات",
+    "Descending order by sales"
+   ],
+   [
+    "ترتيب تصاعدي",
+    "Ascending order"
+   ],
+   [
+    "حذف أول صف",
+    "Delete the first row"
+   ],
+   [
+    "عمود سالب",
+    "A negative column"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "-1 معناها تنازلي، من الأكبر للأصغر",
+   "-1 means descending, from the largest to the smallest"
+  ]
+ },
+ {
+  "l": 93,
+  "q": [
+   "SORTBY ترتّب حسب أي عمود؟",
+   "Which column does SORTBY sort by?"
+  ],
+  "o": [
+   [
+    "العمود الذي تختاره للترتيب",
+    "The column you choose for the order"
+   ],
+   [
+    "العمود الأول دايمًا",
+    "Always the first column"
+   ],
+   [
+    "عمود الاسم",
+    "The name column"
+   ],
+   [
+    "أي عمود من غير ترتيب",
+    "Any column with no order"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "بعد المدى تكتب عمود الترتيب نفسه",
+   "After the range you write the column you sort by"
+  ]
+ },
+ {
+  "l": 94,
+  "q": [
+   "ما نتيجة =TAKE(A2:B6,2) في الجدول؟",
+   "What does =TAKE(A2:B6,2) return for the table?"
+  ],
+  "o": [
+   [
+    "أول صفين",
+    "The first two rows"
+   ],
+   [
+    "آخر صفين",
+    "The last two rows"
+   ],
+   [
+    "عمودين",
+    "Two columns"
+   ],
+   [
+    "كل الصفوف",
+    "All the rows"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "الرقم 2 يعني أول صفين",
+   "The number 2 means the first two rows"
+  ],
+  "d": [
+   [
+    "Item",
+    "Qty"
+   ],
+   [
+    "Tea",
+    3
+   ],
+   [
+    "Cake",
+    2
+   ],
+   [
+    "Juice",
+    5
+   ],
+   [
+    "Milk",
+    4
+   ],
+   [
+    "Mint",
+    1
+   ]
+  ]
+ },
+ {
+  "l": 94,
+  "q": [
+   "ما معنى رقم سالب في TAKE؟",
+   "What does a negative number mean in TAKE?"
+  ],
+  "o": [
+   [
+    "نأخذ من الآخر",
+    "Take from the end"
+   ],
+   [
+    "نأخذ من الأول",
+    "Take from the start"
+   ],
+   [
+    "خطأ",
+    "An error"
+   ],
+   [
+    "لا معنى له",
+    "It means nothing"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "الرقم السالب يعكس الاتجاه ويأخذ من النهاية",
+   "A negative number flips the direction and takes from the end"
+  ]
+ },
+ {
+  "l": 95,
+  "q": [
+   "ما نتيجة =DROP(A2:B6,2) في الجدول؟",
+   "What does =DROP(A2:B6,2) return for the table?"
+  ],
+  "o": [
+   [
+    "ثلاثة صفوف تبدأ من الصف الثالث",
+    "Three rows starting from the third row"
+   ],
+   [
+    "أربعة صفوف",
+    "Four rows"
+   ],
+   [
+    "صفان",
+    "Two rows"
+   ],
+   [
+    "كل الصفوف",
+    "All the rows"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "DROP شالت أول صفين فبقت ثلاثة صفوف",
+   "DROP removed the first two rows, so three rows are left"
+  ],
+  "d": [
+   [
+    "Item",
+    "Qty"
+   ],
+   [
+    "Tea",
+    3
+   ],
+   [
+    "Cake",
+    2
+   ],
+   [
+    "Juice",
+    5
+   ],
+   [
+    "Milk",
+    4
+   ],
+   [
+    "Mint",
+    1
+   ]
+  ]
+ },
+ {
+  "l": 95,
+  "q": [
+   "DROP تُزيل من الأول ولا من الآخر؟",
+   "Does DROP cut from the start or from the end?"
+  ],
+  "o": [
+   [
+    "من الأول، ومن الآخر لو الرقم سالب",
+    "From the start, and from the end with a negative number"
+   ],
+   [
+    "من الآخر دايمًا",
+    "Always from the end"
+   ],
+   [
+    "من الأول دايمًا",
+    "Always from the start"
+   ],
+   [
+    "من الوسط",
+    "From the middle"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "الرقم الموجب من الأول والسالب من الآخر",
+   "A positive number cuts from the start and a negative from the end"
+  ]
+ },
+ {
+  "l": 96,
+  "q": [
+   "ما نتيجة =TEXTSPLIT(A2,\",\") إلى نص tea,juice,mint؟",
+   "What does =TEXTSPLIT(A2,\",\") return for the text tea,juice,mint?"
+  ],
+  "o": [
+   [
+    "أي نص، مثل فاصلة أو مسافة",
+    "Any text, like a comma or a space"
+   ],
+   [
+    "رقم فقط",
+    "A number only"
+   ],
+   [
+    "حرف واحد فقط",
+    "A single letter only"
+   ],
+   [
+    "يجب أن يكون مسافة",
+    "It must be a space"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "النص انقسم إلى ثلاثة أجزاء عند الفاصلة",
+   "The text split into three parts at the comma"
+  ]
+ },
+ {
+  "l": 96,
+  "q": [
+   "الفاصل في TEXTSPLIT ممكن يكون أي نص؟",
+   "What can the delimiter in TEXTSPLIT be?"
+  ],
+  "o": [
+   [
+    "أي نص، مثل فاصلة أو مسافة",
+    "Any text, like a comma or a space"
+   ],
+   [
+    "رقم فقط",
+    "A number only"
+   ],
+   [
+    "حرف واحد فقط",
+    "A single letter only"
+   ],
+   [
+    "يجب أن يكون مسافة",
+    "It must be a space"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "الفاصل أي نص تختاره",
+   "The delimiter is any text you choose"
+  ]
+ },
+ {
+  "l": 97,
+  "q": [
+   "ما نتيجة =TRANSLATE(\"ab\",\"ab\",\"12\")؟",
+   "What does =TRANSLATE(\"ab\",\"ab\",\"12\") return?"
+  ],
+  "o": [
+   "12",
+   "ab",
+   "21",
+   "#VALUE!"
+  ],
+  "a": 0,
+  "x": [
+   "a أصبحت 1 وb أصبحت 2",
+   "a became 1 and b became 2"
+  ]
+ },
+ {
+  "l": 97,
+  "q": [
+   "ما نتيجة =ARRAYTOTEXT(A2:A3) في الجدول؟",
+   "What does =ARRAYTOTEXT(A2:A3) return for the table?"
+  ],
+  "o": [
+   [
+    "Tea, Cake",
+    "Tea, Cake"
+   ],
+   [
+    "TeaCake",
+    "TeaCake"
+   ],
+   [
+    "Tea | Cake",
+    "Tea | Cake"
+   ],
+   [
+    "Tea, Cake, ",
+    "Tea, Cake, "
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "الشكل المختصر يجمع القيم في نص واحد بينها فاصلة ومسافة",
+   "The concise form joins the values into one text with a comma and a space between them"
+  ],
+  "d": [
+   [
+    "Item"
+   ],
+   [
+    "Tea"
+   ],
+   [
+    "Cake"
+   ]
+  ]
+ },
+ {
+  "l": 98,
+  "q": [
+   "ما نتيجة =REGEXEXTRACT(\"Ref A-77\",\"\\\\d+\")؟",
+   "What does =REGEXEXTRACT(\"Ref A-77\",\"\\\\d+\") return?"
+  ],
+  "o": [
+   [
+    "77",
+    "77"
+   ],
+   [
+    "A-77",
+    "A-77"
+   ],
+   [
+    "Ref",
+    "Ref"
+   ],
+   [
+    "#N/A",
+    "#N/A"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "النمط بطلّع الأرقام، فالناتج 77",
+   "The pattern pulls out the digits, so the result is 77"
+  ]
+ },
+ {
+  "l": 98,
+  "q": [
+   "ما نتيجة =REGEXREPLACE(\"x9y8\",\"\\\\d\",\"#\")؟",
+   "What does =REGEXREPLACE(\"x9y8\",\"\\\\d\",\"#\") return?"
+  ],
+  "o": [
+   [
+    "x#y#",
+    "x#y#"
+   ],
+   "xy89",
+   "x9y8",
+   [
+    "#x#y",
+    "#x#y"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "كل رقم استُبدل بعلامة #",
+   "Every digit was replaced with a #"
+  ]
+ },
+ {
+  "l": 99,
+  "q": [
+   "ما نتيجة =UNICHAR(65)؟",
+   "What does =UNICHAR(65) return?"
+  ],
+  "o": [
+   [
+    "A",
+    "A"
+   ],
+   [
+    "a",
+    "a"
+   ],
+   [
+    "65",
+    "65"
+   ],
+   [
+    "#N/A",
+    "#N/A"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "الرقم 65 هو الحرف A",
+   "The number 65 is the letter A"
+  ]
+ },
+ {
+  "l": 99,
+  "q": [
+   "ما نتيجة =UNICODE(\"€\")؟",
+   "What does =UNICODE(\"€\") return?"
+  ],
+  "o": [
+   "8364",
+   "€",
+   "65",
+   "#N/A"
+  ],
+  "a": 0,
+  "x": [
+   "UNICODE أرجعت رقم علامة اليورو وهو 8364",
+   "UNICODE returned the code of the euro sign, which is 8364"
+  ]
+ },
+ {
+  "l": 100,
+  "q": [
+   "ما عنوان العمود في ناتج =CHOOSECOLS(A1:C4,2) في الجدول؟",
+   "Which header does =CHOOSECOLS(A1:C4,2) return for the table?"
+  ],
+  "o": [
+   [
+    "Qty",
+    "Qty"
+   ],
+   [
+    "Item",
+    "Item"
+   ],
+   [
+    "Price",
+    "Price"
+   ],
+   [
+    "3",
+    "3"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "اختارنا العمود الثاني فقط",
+   "We picked the second column only"
+  ],
+  "d": [
+   [
+    "Item",
+    "Qty",
+    "Price"
+   ],
+   [
+    "Tea",
+    3,
+    10
+   ],
+   [
+    "Cake",
+    2,
+    20
+   ],
+   [
+    "Juice",
+    5,
+    30
+   ]
+  ]
+ },
+ {
+  "l": 100,
+  "q": [
+   "ما اسم الصنف في الصف الذي يرجعه =CHOOSEROWS(A1:C4,3) في الجدول؟",
+   "Which item is in the row that =CHOOSEROWS(A1:C4,3) returns for the table?"
+  ],
+  "o": [
+   [
+    "Cake",
+    "Cake"
+   ],
+   [
+    "Tea",
+    "Tea"
+   ],
+   [
+    "Juice",
+    "Juice"
+   ],
+   [
+    "Item",
+    "Item"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "الصف الثالث في المدى A1:C4 هو Cake",
+   "The third row of the range A1:C4 is Cake"
+  ],
+  "d": [
+   [
+    "Item",
+    "Qty",
+    "Price"
+   ],
+   [
+    "Tea",
+    3,
+    10
+   ],
+   [
+    "Cake",
+    2,
+    20
+   ],
+   [
+    "Juice",
+    5,
+    30
+   ]
+  ]
+ },
+ {
+  "l": 101,
+  "q": [
+   "ما نتيجة =TOCOL(A1:B2) في الجدول؟",
+   "What does =TOCOL(A1:B2) return for the table?"
+  ],
+  "o": [
+   [
+    "Tea ثم Cake ثم 3 ثم 2، كل قيمة في صف",
+    "Tea then Cake then 3 then 2, each in its own row"
+   ],
+   [
+    "Tea وCake في صف، و3 و2 في صف آخر",
+    "Tea and Cake in one row and 3 and 2 in another"
+   ],
+   [
+    "Tea وCake و3 و2 في صف واحد",
+    "Tea, Cake, 3, 2 in one row"
+   ],
+   [
+    "خلية واحدة فيها كل شيء",
+    "One cell with everything"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "كل الخلاية رتبت في عمود واحد",
+   "All the cells were lined up in one column"
+  ],
+  "d": [
+   [
+    "Tea",
+    "Cake"
+   ],
+   [
+    3,
+    2
+   ]
+  ]
+ },
+ {
+  "l": 101,
+  "q": [
+   "ما نتيجة =TOROW(A1:B2) في الجدول؟",
+   "What does =TOROW(A1:B2) return for the table?"
+  ],
+  "o": [
+   [
+    "Tea وCake و3 و2 في صف واحد",
+    "Tea, Cake, 3, 2 in one row"
+   ],
+   [
+    "Tea ثم Cake ثم 3 ثم 2، كل قيمة في صف",
+    "Tea then Cake then 3 then 2, each in its own row"
+   ],
+   [
+    "Tea و3 في صف، وCake و2 في صف آخر",
+    "Tea and 3 in one row and Cake and 2 in another"
+   ],
+   [
+    "خلية واحدة فيها كل شيء",
+    "One cell with everything"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "كل الخلاية رتبت في صف واحد",
+   "All the cells were lined up in one row"
+  ],
+  "d": [
+   [
+    "Tea",
+    "Cake"
+   ],
+   [
+    3,
+    2
+   ]
+  ]
+ },
+ {
+  "l": 102,
+  "q": [
+   "ما نتيجة =WRAPCOLS(A1:A4,2) في الجدول؟",
+   "What does =WRAPCOLS(A1:A4,2) return for the table?"
+  ],
+  "o": [
+   [
+    "A وC في الصف الأول وB وD في الثاني",
+    "A and C in the first row and B and D in the second"
+   ],
+   [
+    "A وB في الصف الأول وC وD في الثاني",
+    "A and B in the first row and C and D in the second"
+   ],
+   [
+    "A وB وC وD في صف واحد",
+    "A, B, C, D in one row"
+   ],
+   [
+    "A ثم B ثم C ثم D",
+    "A then B then C then D"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "WRAPCOLS تملأ بالأعمدة: العمود الأول A وB والثاني C وD",
+   "WRAPCOLS fills by columns: the first column is A, B and the second is C, D"
+  ],
+  "d": [
+   [
+    "A"
+   ],
+   [
+    "B"
+   ],
+   [
+    "C"
+   ],
+   [
+    "D"
+   ]
+  ]
+ },
+ {
+  "l": 102,
+  "q": [
+   "ما نتيجة =WRAPROWS(A1:D1,2) في الجدول؟",
+   "What does =WRAPROWS(A1:D1,2) return for the table?"
+  ],
+  "o": [
+   [
+    "A وB في الصف الأول، وC وD في الثاني",
+    "A,B in the first row and C,D in the second"
+   ],
+   [
+    "A وB وC وD في صف واحد",
+    "A,B,C,D in one row"
+   ],
+   [
+    "A ثم B ثم C ثم D",
+    "A then B then C then D"
+   ],
+   [
+    "عمود واحد من أربع خلايا",
+    "One column of four"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "انقسم الصف إلى صفوف من قيمتين",
+   "The row was split into rows of two"
+  ],
+  "d": [
+   [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  ]
+ },
+ {
+  "l": 103,
+  "q": [
+   "ماذا تفعل TRIMRANGE؟",
+   "What does TRIMRANGE do?"
+  ],
+  "o": [
+   [
+    "تقصّ الفراغات على حواف المدى",
+    "It trims the blanks off the edges of the range"
+   ],
+   [
+    "تمسح الفراغات داخل النص",
+    "It removes the blanks inside the text"
+   ],
+   [
+    "تحذف الصفوف كلها",
+    "It deletes every row"
+   ],
+   [
+    "تنسخ المدى",
+    "It copies the range"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "تقصّ الأطراف الفارغة",
+   "It cuts the empty edges off"
+  ]
+ },
+ {
+  "l": 103,
+  "q": [
+   "ما نتيجة =TRIMRANGE(A1:C3) في الجدول؟",
+   "What does =TRIMRANGE(A1:C3) return for the table?"
+  ],
+  "o": [
+   [
+    "Tea فقط",
+    "Tea only"
+   ],
+   [
+    "Tea ومعها الصفوف الفارغة حولها",
+    "Tea with the empty rows around it"
+   ],
+   [
+    "الجدول كما هو",
+    "The table as it is"
+   ],
+   [
+    "خلية فارغة",
+    "An empty cell"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "بعد قص الحواف الفارغة لم يتبقَّ إلا Tea",
+   "After trimming the empty edges only Tea is left"
+  ],
+  "d": [
+   [
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Tea",
+    ""
+   ],
+   [
+    "",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "l": 104,
+  "q": [
+   "ماذا تفعل GROUPBY؟",
+   "What does GROUPBY do?"
+  ],
+  "o": [
+   [
+    "تجمع الصفوف حسب عمود وتحسب دالة على كل مجموعة",
+    "It groups the rows by a column and runs a function on each group"
+   ],
+   [
+    "تحذف الصفوف المكررة",
+    "It deletes duplicate rows"
+   ],
+   [
+    "ترتّب الأسماء",
+    "It sorts the names"
+   ],
+   [
+    "تبني Pivot",
+    "It builds a Pivot"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "تختصر الجدول في صف لكل مجموعة",
+   "It shortens the table to one row per group"
+  ]
+ },
+ {
+  "l": 104,
+  "q": [
+   "ما نتيجة =GROUPBY(B2:B5,C2:C5,SUM) في الجدول؟",
+   "What does =GROUPBY(B2:B5,C2:C5,SUM) return for the table?"
+  ],
+  "o": [
+   [
+    "Cairo 180 وGiza 200",
+    "Cairo 180 and Giza 200"
+   ],
+   [
+    "Cairo 100 وGiza 120",
+    "Cairo 100 and Giza 120"
+   ],
+   [
+    "Tea 100 وCake 120",
+    "Tea 100 and Cake 120"
+   ],
+   [
+    "صف لكل صف في الجدول",
+    "One row for every row of the table"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "GROUPBY جمعت المبيعات لكل منطقة: Cairo = 100 + 80 وGiza = 120 + 80",
+   "GROUPBY totalled the sales per region: Cairo = 100 + 80 and Giza = 120 + 80"
+  ],
+  "d": [
+   [
+    "Item",
+    "Region",
+    "Sales"
+   ],
+   [
+    "Tea",
+    "Cairo",
+    100
+   ],
+   [
+    "Cake",
+    "Giza",
+    120
+   ],
+   [
+    "Juice",
+    "Cairo",
+    80
+   ],
+   [
+    "Milk",
+    "Giza",
+    80
+   ]
+  ]
+ },
+ {
+  "l": 105,
+  "q": [
+   "GETPIVOTDATA تعمل مع ماذا؟",
+   "What does GETPIVOTDATA work with?"
+  ],
+  "o": [
+   [
+    "جدول محوري موجود في الملف",
+    "A PivotTable already in the file"
+   ],
+   [
+    "جدول عادي",
+    "A plain table"
+   ],
+   [
+    "ملف نصي",
+    "A text file"
+   ],
+   [
+    "صورة",
+    "An image"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "يجب أن يكون الجدول المحوري موجودًا في الملف أولًا",
+   "There must be a PivotTable in the file already"
+  ]
+ },
+ {
+  "l": 105,
+  "q": [
+   "GETPIVOTDATA تعمل مع ما؟",
+   "What does GETPIVOTDATA work with?"
+  ],
+  "o": [
+   [
+    "الجدول المحوري موجود في الملف",
+    "A PivotTable already in the file"
+   ],
+   [
+    "جدول عادي",
+    "A plain table"
+   ],
+   [
+    "ملف نصي",
+    "A text file"
+   ],
+   [
+    "صورة",
+    "An image"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "يجب أن يكون الجدول المحوري موجودًا في الملف أولًا",
+   "There must be a PivotTable in the file already"
+  ]
+ },
+ {
+  "l": 106,
+  "q": [
+   "ما نتيجة =NOT(TRUE)؟",
+   "What does =NOT(TRUE) return?"
+  ],
+  "o": [
+   [
+    "FALSE",
+    "FALSE"
+   ],
+   [
+    "TRUE",
+    "TRUE"
+   ],
+   [
+    "0",
+    "0"
+   ],
+   [
+    "#VALUE!",
+    "#VALUE!"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "NOT عكست TRUE إلى FALSE",
+   "NOT flipped TRUE into FALSE"
+  ]
+ },
+ {
+  "l": 106,
+  "q": [
+   "ما نتيجة =NOT(5>3)؟",
+   "What does =NOT(5>3) return?"
+  ],
+  "o": [
+   [
+    "FALSE",
+    "FALSE"
+   ],
+   [
+    "TRUE",
+    "TRUE"
+   ],
+   [
+    "5",
+    "5"
+   ],
+   [
+    "#VALUE!",
+    "#VALUE!"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "الشرط 5>3 محقق، وNOT عكسته إلى FALSE",
+   "The condition 5>3 holds, and NOT flipped it to FALSE"
+  ]
+ },
+ {
+  "l": 107,
+  "q": [
+   "ما نتيجة =XOR(FALSE,FALSE)؟",
+   "What does =XOR(FALSE,FALSE) return?"
+  ],
+  "o": [
+   [
+    "FALSE",
+    "FALSE"
+   ],
+   [
+    "TRUE",
+    "TRUE"
+   ],
+   [
+    "0",
+    "0"
+   ],
+   [
+    "#VALUE!",
+    "#VALUE!"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "لا شرط محقق، والعدد صفر زوجي، فأرجعت XOR القيمة FALSE",
+   "No condition holds, and zero is even, so XOR returned FALSE"
+  ]
+ },
+ {
+  "l": 107,
+  "q": [
+   "ما نتيجة =XOR(TRUE,FALSE,TRUE)؟",
+   "What does =XOR(TRUE,FALSE,TRUE) return?"
+  ],
+  "o": [
+   [
+    "FALSE",
+    "FALSE"
+   ],
+   [
+    "TRUE",
+    "TRUE"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "#VALUE!",
+    "#VALUE!"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "شرطان محققان والعدد زوجي، فأرجعت XOR القيمة FALSE",
+   "Two conditions hold and the count is even, so XOR returned FALSE"
+  ]
+ },
+ {
+  "l": 108,
+  "q": [
+   "ما نتيجة =MAP(A2:A3,LAMBDA(x,x+1)) في الجدول؟",
+   "What does =MAP(A2:A3,LAMBDA(x,x+1)) return for the table?"
+  ],
+  "o": [
+   [
+    "5 · 8",
+    "5 · 8"
+   ],
+   [
+    "4 · 7",
+    "4 · 7"
+   ],
+   [
+    "5 · 7",
+    "5 · 7"
+   ],
+   [
+    "#VALUE!",
+    "#VALUE!"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "MAP أضافت 1 إلى كل قيمة فأرجعت 5 و8",
+   "MAP added 1 to every value and returned 5 and 8"
+  ],
+  "d": [
+   [
+    "Value"
+   ],
+   [
+    4
+   ],
+   [
+    7
+   ]
+  ]
+ },
+ {
+  "l": 108,
+  "q": [
+   "أي جزء في =MAP(A2:A4,LAMBDA(x,x*2)) يحدّد ما يحدث لكل عنصر؟",
+   "Which part of =MAP(A2:A4,LAMBDA(x,x*2)) decides what happens to each element?"
+  ],
+  "o": [
+   [
+    "x*2 داخل LAMBDA",
+    "x*2 inside the LAMBDA"
+   ],
+   [
+    "A2:A4",
+    "A2:A4"
+   ],
+   [
+    "اسم الدالة MAP",
+    "The function name MAP"
+   ],
+   [
+    "القوسان الأخيران",
+    "The last two brackets"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "LAMBDA هي التي تحدّد العملية التي تُطبّق على كل عنصر",
+   "The LAMBDA holds the operation applied to every element"
+  ]
+ },
+ {
+  "l": 109,
+  "q": [
+   "ما نتيجة =REDUCE(1,A2:A3,LAMBDA(acc,v,acc*v)) في الجدول؟",
+   "What does =REDUCE(1,A2:A3,LAMBDA(acc,v,acc*v)) return for the table?"
+  ],
+  "o": [
+   [
+    "10",
+    "10"
+   ],
+   [
+    "7",
+    "7"
+   ],
+   [
+    "2",
+    "2"
+   ],
+   [
+    "1",
+    "1"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "المتراكم بدأ من 1 ثم ضُرِب في 2 ثم في 5 فوصل إلى 10",
+   "The accumulator started at 1, multiplied by 2 then by 5, reaching 10"
+  ],
+  "d": [
+   [
+    "Value"
+   ],
+   [
+    2
+   ],
+   [
+    5
+   ]
+  ]
+ },
+ {
+  "l": 109,
+  "q": [
+   "ما نتيجة =SCAN(0,A2:A3,LAMBDA(acc,v,acc+v)) في الجدول؟",
+   "What does =SCAN(0,A2:A3,LAMBDA(acc,v,acc+v)) return for the table?"
+  ],
+  "o": [
+   [
+    "4 · 10",
+    "4 · 10"
+   ],
+   [
+    "10",
+    "10"
+   ],
+   [
+    "4 · 6",
+    "4 · 6"
+   ],
+   [
+    "0 · 10",
+    "0 · 10"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "SCAN عرضت المتراكم بعد كل عنصر: 4 ثم 10",
+   "SCAN showed the accumulator after each element: 4 then 10"
+  ],
+  "d": [
+   [
+    "Value"
+   ],
+   [
+    4
+   ],
+   [
+    6
+   ]
+  ]
+ },
+ {
+  "l": 110,
+  "q": [
+   "ما نتيجة =BYROW(A2:B2,LAMBDA(r,MAX(r))) في الجدول؟",
+   "What does =BYROW(A2:B2,LAMBDA(r,MAX(r))) return for the table?"
+  ],
+  "o": [
+   [
+    "9",
+    "9"
+   ],
+   [
+    "4",
+    "4"
+   ],
+   [
+    "13",
+    "13"
+   ],
+   [
+    "36",
+    "36"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "BYROW طبّقت MAX على الصف الواحد، وأكبر قيمة فيه 9",
+   "BYROW applied MAX to the single row, whose largest value is 9"
+  ],
+  "d": [
+   [
+    "A",
+    "B"
+   ],
+   [
+    4,
+    9
+   ]
+  ]
+ },
+ {
+  "l": 110,
+  "q": [
+   "ما نتيجة =BYCOL(A2:A3,LAMBDA(c,SUM(c))) في الجدول؟",
+   "What does =BYCOL(A2:A3,LAMBDA(c,SUM(c))) return for the table?"
+  ],
+  "o": [
+   [
+    "10",
+    "10"
+   ],
+   [
+    "6",
+    "6"
+   ],
+   [
+    "4",
+    "4"
+   ],
+   [
+    "6 · 4",
+    "6 · 4"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "BYCOL جمعت العمود الواحد فأرجعت قيمة واحدة هي 10",
+   "BYCOL added the single column and returned the one value 10"
+  ],
+  "d": [
+   [
+    "Value"
+   ],
+   [
+    6
+   ],
+   [
+    4
+   ]
+  ]
+ },
+ {
+  "l": 111,
+  "q": [
+   "ما نتيجة =MAKEARRAY(2,3,LAMBDA(r,c,r))؟",
+   "What does =MAKEARRAY(2,3,LAMBDA(r,c,r)) return?"
+  ],
+  "o": [
+   [
+    "صفان: 1 1 1 ثم 2 2 2",
+    "Two rows: 1 1 1 then 2 2 2"
+   ],
+   [
+    "صف واحد فيه 1 2 3",
+    "One row holding 1 2 3"
+   ],
+   [
+    "ثلاثة أعمدة فيها 1 1 ثم 2 2",
+    "Three columns with 1 1 then 2 2"
+   ],
+   [
+    "ستة صفوف فيها 1",
+    "Six rows holding 1"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "الأبعاد 2 صف و3 أعمدة، وكل خلية تأخذ رقم صفها، فالصف الأول كله 1 والثاني كله 2",
+   "The size is 2 rows by 3 columns, and each cell takes its row number, so the first row is all 1 and the second all 2"
+  ]
+ },
+ {
+  "l": 111,
+  "q": [
+   "ما نتيجة =MAKEARRAY(1,2,LAMBDA(r,c,c*2))؟",
+   "What does =MAKEARRAY(1,2,LAMBDA(r,c,c*2)) return?"
+  ],
+  "o": [
+   [
+    "2 · 4",
+    "2 · 4"
+   ],
+   [
+    "1 · 2",
+    "1 · 2"
+   ],
+   [
+    "2 · 2",
+    "2 · 2"
+   ],
+   [
+    "4 · 2",
+    "4 · 2"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "صف واحد وعمودان، وكل خلية تأخذ رقم عمودها مضروبًا في 2: 2 و4",
+   "One row and two columns, and each cell takes its column number times 2: 2 and 4"
+  ]
+ },
+ {
+  "l": 112,
+  "q": [
+   "ما نتيجة =TAKE(A1:A10,3)؟",
+   "What does =TAKE(A1:A10,3) return?"
+  ],
+  "o": [
+   [
+    "أول 3 صفوف من المدى",
+    "The first 3 rows of the range"
+   ],
+   [
+    "آخر 3 صفوف من المدى",
+    "The last 3 rows of the range"
+   ],
+   [
+    "3 أعمدة من المدى",
+    "3 columns of the range"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "TAKE بعدد موجب تأخذ الصفوف من بداية المدى",
+   "TAKE with a positive number takes rows from the start of the range"
+  ]
+ },
+ {
+  "l": 112,
+  "q": [
+   "ماذا تُرجع الدالة XMATCH؟",
+   "What does the XMATCH function return?"
+  ],
+  "o": [
+   [
+    "موضع القيمة داخل المدى",
+    "The position of the value in the range"
+   ],
+   [
+    "القيمة نفسها",
+    "The value itself"
+   ],
+   [
+    "عدد مرات تكرارها",
+    "How many times it repeats"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "XMATCH تعطي رقم موضع القيمة، وليس القيمة",
+   "XMATCH gives the position number, not the value itself"
+  ]
+ }
+]

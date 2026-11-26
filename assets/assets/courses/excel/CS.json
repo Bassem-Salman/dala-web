@@ -1,0 +1,33 @@
+[
+ {
+  "id": "cs1",
+  "k": "fz",
+  "e": "❄️",
+  "n": [
+   "تجميد السلسلة",
+   "Streak freeze"
+  ],
+  "d": [
+   "تحمي سلسلتك إذا فاتك يوم واحد",
+   "Protects your streak if you miss one day"
+  ],
+  "p": 80,
+  "max": 3
+ },
+ {
+  "id": "cs2",
+  "k": "bx",
+  "e": "🪙",
+  "n": [
+   "مضاعفة العملات",
+   "Coin multiplier"
+  ],
+  "d": [
+   "تضاعف عملات الدروس الثلاثة القادمة",
+   "Doubles the coins of your next 3 lessons"
+  ],
+  "p": 60,
+  "max": 9,
+  "add": 3
+ }
+]

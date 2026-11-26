@@ -1,0 +1,550 @@
+{
+  "FIND": [
+    "تحدّد موضع حرف أو كلمة داخل النص، وتفرّق بين الحروف الكبيرة والصغيرة",
+    "Finds where text sits inside text, case-sensitive"
+  ],
+  "SEARCH": [
+    "مثل FIND لكنها لا تفرّق بين الحروف الكبيرة والصغيرة",
+    "Like FIND but ignores case"
+  ],
+  "SUBSTITUTE": [
+    "تستبدل نصًا معيّنًا بنص آخر",
+    "Swaps specific text for other text"
+  ],
+  "REPLACE": [
+    "تستبدل حروفًا حسب موضعها",
+    "Swaps characters by position"
+  ],
+  "TEXT": [
+    "تحوّل رقمًا أو تاريخًا إلى نص بالتنسيق الذي تختاره",
+    "Turns a number or date into text in a chosen format"
+  ],
+  "DAY": [
+    "رقم اليوم من التاريخ",
+    "Day number of a date"
+  ],
+  "MONTH": [
+    "رقم الشهر من التاريخ",
+    "Month number of a date"
+  ],
+  "DATE": [
+    "تبني تاريخًا من سنة وشهر ويوم",
+    "Builds a date from year, month and day"
+  ],
+  "WEEKDAY": [
+    "رقم اليوم في الأسبوع",
+    "Day of the week as a number"
+  ],
+  "ISNUMBER": [
+    "تفحص هل الخلية تحتوي على رقم",
+    "Checks if a cell is a number"
+  ],
+  "ISBLANK": [
+    "تفحص هل الخلية فارغة",
+    "Checks if a cell is empty"
+  ],
+  "ISTEXT": [
+    "تفحص هل الخلية تحتوي على نص",
+    "Checks if a cell is text"
+  ],
+  "UPPER": [
+    "تحوّل الحروف إلى حروف كبيرة",
+    "Turns letters into capitals"
+  ],
+  "LOWER": [
+    "تحوّل الحروف إلى حروف صغيرة",
+    "Turns letters into lowercase"
+  ],
+  "SUM": [
+    "تجمع الأرقام",
+    "Adds numbers"
+  ],
+  "AVERAGE": [
+    "تحسب المتوسط",
+    "Calculates the average"
+  ],
+  "MAX": [
+    "أكبر قيمة في المجموعة",
+    "Largest value in a range"
+  ],
+  "MIN": [
+    "أصغر قيمة في المجموعة",
+    "Smallest value in a range"
+  ],
+  "COUNT": [
+    "تعدّ الخلايا التي تحتوي على أرقام",
+    "Counts cells with numbers"
+  ],
+  "COUNTA": [
+    "تعدّ الخلايا غير الفارغة",
+    "Counts non-empty cells"
+  ],
+  "COUNTBLANK": [
+    "تعدّ الخلايا الفارغة",
+    "Counts empty cells"
+  ],
+  "ROUND": [
+    "تقرّب الرقم إلى عدد معيّن من الخانات العشرية",
+    "Rounds a number to given decimals"
+  ],
+  "ROUNDUP": [
+    "تقرّب الرقم إلى أعلى دائمًا",
+    "Always rounds a number up"
+  ],
+  "ROUNDDOWN": [
+    "تقرّب الرقم إلى أسفل دائمًا",
+    "Always rounds a number down"
+  ],
+  "ABS": [
+    "القيمة المطلقة (بدون علامة السالب)",
+    "Absolute value (no minus sign)"
+  ],
+  "IF": [
+    "تعطيك نتيجة حسب شرط",
+    "Returns a result based on a condition"
+  ],
+  "AND": [
+    "ترجع TRUE إذا تحققت كل الشروط",
+    "True if all conditions hold"
+  ],
+  "OR": [
+    "ترجع TRUE إذا تحقق شرط واحد على الأقل",
+    "True if any condition holds"
+  ],
+  "IFERROR": [
+    "تستبدل الخطأ بقيمة تختارها",
+    "Replaces an error with a value you choose"
+  ],
+  "IFS": [
+    "أكثر من شرط في معادلة واحدة",
+    "Several conditions in one formula"
+  ],
+  "SWITCH": [
+    "تقارن قيمة بقائمة احتمالات",
+    "Matches a value against a list"
+  ],
+  "SUMIF": [
+    "تجمع بشرط واحد",
+    "Adds by one condition"
+  ],
+  "SUMIFS": [
+    "تجمع بأكثر من شرط",
+    "Adds by several conditions"
+  ],
+  "COUNTIF": [
+    "تعدّ بشرط واحد",
+    "Counts by one condition"
+  ],
+  "COUNTIFS": [
+    "تعدّ بأكثر من شرط",
+    "Counts by several conditions"
+  ],
+  "AVERAGEIF": [
+    "المتوسط بشرط",
+    "Average by a condition"
+  ],
+  "XLOOKUP": [
+    "بحث حديث يعطيك القيمة المقابلة",
+    "Modern lookup that returns the matching value"
+  ],
+  "VLOOKUP": [
+    "بحث قديم في أول عمود",
+    "Classic lookup in the first column"
+  ],
+  "MATCH": [
+    "ترتيب القيمة داخل المجموعة",
+    "Position of a value in a range"
+  ],
+  "INDEX": [
+    "القيمة الموجودة في موضع معيّن",
+    "Value at a given position"
+  ],
+  "LEFT": [
+    "حروف من أول النص",
+    "Characters from the start of text"
+  ],
+  "RIGHT": [
+    "حروف من آخر النص",
+    "Characters from the end of text"
+  ],
+  "MID": [
+    "حروف من وسط النص",
+    "Characters from the middle of text"
+  ],
+  "LEN": [
+    "عدد حروف النص",
+    "Number of characters"
+  ],
+  "TRIM": [
+    "تحذف المسافات الزائدة",
+    "Removes extra spaces"
+  ],
+  "PROPER": [
+    "تجعل أول حرف في كل كلمة كبيرًا",
+    "Capitalizes each word"
+  ],
+  "DATEDIF": [
+    "الفرق بين تاريخين",
+    "Difference between two dates"
+  ],
+  "TODAY": [
+    "تاريخ اليوم",
+    "Today date"
+  ],
+  "NOW": [
+    "التاريخ والوقت الحاليان (دالة متطايرة)",
+    "Current date and time (volatile function)"
+  ],
+  "RAND": [
+    "رقم عشوائي بين 0 و1 (دالة متطايرة)",
+    "Random number between 0 and 1 (volatile function)"
+  ],
+  "YEAR": [
+    "السنة من التاريخ",
+    "Year of a date"
+  ],
+  "EOMONTH": [
+    "آخر يوم في الشهر",
+    "End of the month"
+  ],
+  "FILTER": [
+    "تعرض الصفوف التي تحقق شرطًا",
+    "Returns rows that meet a condition"
+  ],
+  "SORT": [
+    "ترتّب المجموعة",
+    "Sorts a range"
+  ],
+  "UNIQUE": [
+    "تحذف التكرار",
+    "Removes duplicates"
+  ],
+  "SUMPRODUCT": [
+    "تضرب المصفوفات وتجمع الناتج",
+    "Multiplies arrays and sums the result"
+  ],
+  "LET": [
+    "تعطي أسماءً للنتائج داخل المعادلة",
+    "Names values inside a formula"
+  ],
+  "LAMBDA": [
+    "تنشئ دالة خاصة بك",
+    "Creates a custom function"
+  ],
+  "OFFSET": [
+    "دالة متطايرة (تُعاد حسابها كثيرًا وتُبطئ الملف)",
+    "Volatile function (mentioned as a warning)"
+  ],
+  "INDIRECT": [
+    "دالة متطايرة (تُعاد حسابها كثيرًا وتُبطئ الملف)",
+    "Volatile function (mentioned as a warning)"
+  ],
+  "MEDIAN": [
+    "القيمة التي في المنتصف بعد ترتيب الأرقام",
+    "Returns the middle value after sorting the numbers"
+  ],
+  "LARGE": [
+    "الرقم رقم k من الأعلى، مثل ثاني أكبر رقم",
+    "Returns the k-th largest number, like the second largest"
+  ],
+  "SMALL": [
+    "الرقم رقم k من الأسفل، مثل ثالث أصغر رقم",
+    "Returns the k-th smallest number, like the third smallest"
+  ],
+  "RANK": [
+    "ترتيب رقم بين مجموعة أرقام",
+    "Tells you the rank of a number within a group"
+  ],
+  "IFNA": [
+    "تستبدل الخطأ #N/A فقط بقيمة تحدّدها",
+    "Replaces only the #N/A error with a value you choose"
+  ],
+  "NETWORKDAYS": [
+    "تعدّ أيام العمل بين تاريخين",
+    "Counts the working days between two dates"
+  ],
+  "XMATCH": [
+    "بحث حديث يرجع ترتيب القيمة",
+    "Modern lookup that returns the position"
+  ],
+  "SORTBY": [
+    "ترتّب البيانات حسب عمود تختاره",
+    "Sorts the data by a column you choose"
+  ],
+  "TAKE": [
+    "تأخذ أول صفوف أو آخرها",
+    "Takes the first or last rows"
+  ],
+  "DROP": [
+    "تحذف أول صفوف أو آخرها",
+    "Removes the first or last rows"
+  ],
+  "TEXTSPLIT": [
+    "تقسّم نصًا واحدًا إلى عدة خلايا",
+    "Splits one text into several cells"
+  ],
+  "HOUR": [
+    "ترجع الساعة من الوقت",
+    "Returns the hour of a time"
+  ],
+  "MINUTE": [
+    "ترجع الدقيقة من الوقت",
+    "Returns the minute of a time"
+  ],
+  "SECOND": [
+    "ترجع الثانية من الوقت",
+    "Returns the second of a time"
+  ],
+  "TIME": [
+    "تبني وقتًا من ساعة ودقيقة وثانية",
+    "Builds a time from hour, minute and second"
+  ],
+  "TIMEVALUE": [
+    "تحوّل نصًا إلى وقت",
+    "Turns text into a time"
+  ],
+  "DATEVALUE": [
+    "تحوّل نصًا إلى تاريخ",
+    "Turns text into a date"
+  ],
+  "EDATE": [
+    "ترجع تاريخًا بعد عدد من الشهور",
+    "Returns a date a number of months away"
+  ],
+  "DAYS": [
+    "ترجع عدد الأيام بين تاريخين",
+    "Returns the number of days between two dates"
+  ],
+  "WEEKNUM": [
+    "ترجع رقم الأسبوع في السنة",
+    "Returns the week number of the year"
+  ],
+  "ISOWEEKNUM": [
+    "رقم الأسبوع بمعيار ISO",
+    "Week number by the ISO rule"
+  ],
+  "WORKDAY": [
+    "ترجع تاريخًا بعد عدد من أيام العمل",
+    "Returns a date a number of working days away"
+  ],
+  "WORKDAY.INTL": [
+    "أيام العمل بعطلة أسبوعية تختارها",
+    "Working days with a custom weekend"
+  ],
+  "NETWORKDAYS.INTL": [
+    "تعدّ أيام العمل بعطلة أسبوعية تختارها",
+    "Counts working days with a custom weekend"
+  ],
+  "TEXTJOIN": [
+    "تدمج نصوص مدى بفاصل",
+    "Joins the texts of a range with a separator"
+  ],
+  "CONCAT": [
+    "تدمج النصوص معًا",
+    "Joins texts together"
+  ],
+  "VALUE": [
+    "تحوّل نصًا إلى رقم",
+    "Turns text into a number"
+  ],
+  "NUMBERVALUE": [
+    "تحوّل نصًا إلى رقم بفاصلين تحدّدهما",
+    "Turns text into a number with custom separators"
+  ],
+  "TEXTBEFORE": [
+    "ترجع النص الذي قبل علامة",
+    "Returns the text before a delimiter"
+  ],
+  "TEXTAFTER": [
+    "ترجع النص الذي بعد علامة",
+    "Returns the text after a delimiter"
+  ],
+  "REPT": [
+    "تكرّر نصًا عددًا من المرات",
+    "Repeats a text a number of times"
+  ],
+  "EXACT": [
+    "تقارن نصين حرفًا حرفًا",
+    "Compares two texts character by character"
+  ],
+  "CHAR": [
+    "ترجع الحرف من رقمه",
+    "Returns the character for a number"
+  ],
+  "CODE": [
+    "ترجع رقم الحرف",
+    "Returns the code of a character"
+  ],
+  "DOLLAR": [
+    "تنسّق مبلغًا بعملة الدولار",
+    "Formats an amount with a dollar sign"
+  ],
+  "FIXED": [
+    "تحوّل الرقم إلى نص بفاصل الآلاف",
+    "Formats a number as text with a thousands separator"
+  ],
+  "CLEAN": [
+    "تنظّف النص من المحارف غير المطبوعة",
+    "Cleans the text of stray characters"
+  ],
+  "TRANSLATE": [
+    "تستبدل مجموعة حروف",
+    "Swaps a set of characters"
+  ],
+  "ARRAYTOTEXT": [
+    "تحوّل مدى إلى نص واحد",
+    "Turns a range into one text"
+  ],
+  "REGEXEXTRACT": [
+    "تستخرج نصًا يطابق نمطًا",
+    "Extracts text by a pattern"
+  ],
+  "REGEXREPLACE": [
+    "تستبدل نصًا يطابق نمطًا",
+    "Replaces text by a pattern"
+  ],
+  "REGEXTEST": [
+    "تفحص هل النص يطابق نمطًا",
+    "Tells whether the text matches a pattern"
+  ],
+  "UNICHAR": [
+    "ترجع الرمز من رقمه",
+    "Returns the character for a Unicode number"
+  ],
+  "UNICODE": [
+    "ترجع رقم الرمز",
+    "Returns the code of a character"
+  ],
+  "ROW": [
+    "ترجع رقم صف الخلية",
+    "Returns the row number of a cell"
+  ],
+  "ROWS": [
+    "تعدّ الصفوف في المدى",
+    "Counts the rows in a range"
+  ],
+  "COLUMN": [
+    "ترجع رقم عمود الخلية",
+    "Returns the column number of a cell"
+  ],
+  "COLUMNS": [
+    "تعدّ الأعمدة في المدى",
+    "Counts the columns in a range"
+  ],
+  "HYPERLINK": [
+    "تضع رابطًا في خلية",
+    "Puts a link in a cell"
+  ],
+  "HLOOKUP": [
+    "بحث أفقي في أول صف",
+    "Horizontal lookup in the first row"
+  ],
+  "LOOKUP": [
+    "بحث مبسّط بمتجهين",
+    "Simple two-vector lookup"
+  ],
+  "TRANSPOSE": [
+    "تقلب الجدول: الصفوف تصبح أعمدة",
+    "Flips a table"
+  ],
+  "HSTACK": [
+    "تضع جدولين بجانب بعضهما",
+    "Glues two tables side by side"
+  ],
+  "VSTACK": [
+    "تضع جدولين فوق بعضهما",
+    "Glues two tables one under the other"
+  ],
+  "CHOOSE": [
+    "تختار عنصر من قائمة بالرقم",
+    "Picks an item from a list by number"
+  ],
+  "ADDRESS": [
+    "تبني عنوان خلية من رقمين",
+    "Builds a cell address from two numbers"
+  ],
+  "FORMULATEXT": [
+    "ترجع نص المعادلة في خلية",
+    "Returns the formula text of a cell"
+  ],
+  "CHOOSECOLS": [
+    "تختار أعمدة من جدول",
+    "Picks columns of a table"
+  ],
+  "CHOOSEROWS": [
+    "تختار صفوف من جدول",
+    "Picks rows of a table"
+  ],
+  "TOCOL": [
+    "تجمع المدى في عمود واحد",
+    "Gathers a range into one column"
+  ],
+  "TOROW": [
+    "تجمع المدى في صف واحد",
+    "Gathers a range into one row"
+  ],
+  "WRAPCOLS": [
+    "تقسّم صفًا أو عمودًا إلى أعمدة بطول ثابت",
+    "Wraps columns into rows"
+  ],
+  "WRAPROWS": [
+    "تقسّم صفًا أو عمودًا إلى صفوف بطول ثابت",
+    "Wraps rows into rows"
+  ],
+  "TRIMRANGE": [
+    "تقصّ الفراغات من حواف المدى",
+    "Trims the blanks off the edges of a range"
+  ],
+  "GROUPBY": [
+    "تجمّع الصفوف حسب عمود وتحسب على كل مجموعة",
+    "Groups rows by a column and aggregates them"
+  ],
+  "PIVOTBY": [
+    "تبني جدولًا محوريًا بمعادلة",
+    "Builds a Pivot table by formula"
+  ],
+  "GETPIVOTDATA": [
+    "تجلب قيمة من جدول محوري موجود",
+    "Reads a value from an existing Pivot"
+  ],
+  "TRUE": [
+    "القيمة المنطقية «صحيح»، ترجعها أي مقارنة محققة",
+    "The logical value true, returned by any condition that holds"
+  ],
+  "FALSE": [
+    "القيمة المنطقية «خطأ»، ترجعها أي مقارنة غير محققة",
+    "The logical value false, returned by any condition that fails"
+  ],
+  "NOT": [
+    "تعكس القيمة المنطقية: TRUE تصبح FALSE والعكس",
+    "Flips a logical value: TRUE becomes FALSE and the reverse"
+  ],
+  "XOR": [
+    "ترجع TRUE عندما يكون عدد الشروط المحققة فرديًا",
+    "Returns TRUE when the number of true conditions is odd"
+  ],
+  "MAP": [
+    "تطبّق LAMBDA على كل عنصر في المدى وترجع مدى بنفس الحجم",
+    "Applies a LAMBDA to every element and returns a range of the same size"
+  ],
+  "REDUCE": [
+    "تمرّ على المدى بمتراكم وترجع قيمة واحدة",
+    "Walks a range with an accumulator and returns one value"
+  ],
+  "SCAN": [
+    "مثل REDUCE لكنها تعرض المتراكم بعد كل عنصر",
+    "Like REDUCE but shows the accumulator after every element"
+  ],
+  "BYROW": [
+    "تطبّق LAMBDA على كل صف وترجع عمودًا",
+    "Applies a LAMBDA to every row and returns a column"
+  ],
+  "BYCOL": [
+    "تطبّق LAMBDA على كل عمود وترجع صفًا",
+    "Applies a LAMBDA to every column and returns a row"
+  ],
+  "MAKEARRAY": [
+    "تبني جدولًا بأبعاد تحدّدها وتولّد كل خلية بدالة LAMBDA",
+    "Builds a table of the size you choose and generates each cell with a LAMBDA"
+  ]
+}

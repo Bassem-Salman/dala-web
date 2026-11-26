@@ -1,0 +1,64 @@
+{
+  "stage_start_index": [
+    0,
+    19,
+    37,
+    54,
+    72,
+    90
+  ],
+  "total_lessons": 113,
+  "nova_stage_at_completed_lessons": [
+    19,
+    37,
+    54,
+    72,
+    90,
+    113
+  ],
+  "note": "Nova stage 2/3/4 unlocks when completed lessons >= these numbers. Compute from lessons.json, do not hard-code.",
+  "level_names": [
+    {
+      "stage": 1,
+      "ar": "أول معادلاتك",
+      "en": "First Formulas",
+      "desc_ar": "تحسب المجاميع والمتوسطات والنسب بدون آلة حاسبة",
+      "desc_en": "Total, average and percent without a calculator"
+    },
+    {
+      "stage": 2,
+      "ar": "نظّف بياناتك ولخّصها",
+      "en": "Clean & Summarize",
+      "desc_ar": "تصلح النصوص وتفرز وتفلتر، وتلخّص بياناتك بجدول محوري ومخطط",
+      "desc_en": "Fix text, sort and filter, then summarize your data with a Pivot and a chart"
+    },
+    {
+      "stage": 3,
+      "ar": "ابحث واحسب بشروط",
+      "en": "Lookup & Conditions",
+      "desc_ar": "تجلب أي قيمة من جدول، وتجمع وتعدّ حسب شرط تحدّده",
+      "desc_en": "Pull any value from a table and sum or count by a condition you set"
+    },
+    {
+      "stage": 4,
+      "ar": "التواريخ والتقارير",
+      "en": "Dates & Reports",
+      "desc_ar": "تتعامل مع التواريخ والوقت، وتبني تقريرًا بجدول محوري كامل",
+      "desc_en": "Work with dates and time, and build a report with a full Pivot"
+    },
+    {
+      "stage": 5,
+      "ar": "معادلات ذكية",
+      "en": "Smart Formulas",
+      "desc_ar": "قوائم وتقارير تتحدّث وحدها بـ FILTER وUNIQUE وLET",
+      "desc_en": "Lists and reports that update by themselves with FILTER, UNIQUE and LET"
+    },
+    {
+      "stage": 6,
+      "ar": "إكسل الحديث",
+      "en": "Modern Excel",
+      "desc_ar": "الدوال الحديثة وGROUPBY وLAMBDA لحل أي مشكلة في بياناتك",
+      "desc_en": "Modern functions, GROUPBY and LAMBDA to solve any data problem"
+    }
+  ]
+}

@@ -1,0 +1,660 @@
+{
+ "version": 1,
+ "workshops": [
+  {
+   "id": "hassan",
+   "story": 18,
+   "icon": "🏪",
+   "title": [
+    "دفتر محل العم حسن",
+    "Uncle Hassan's ledger"
+   ],
+   "intro": [
+    "المحل كبر يا بطل، وبقى فيه 6 بيّاعين! 🏪 عم حسن بعتلك الدفتر: عايز يعرف مين وصل للهدف ومين يستاهل بونص… وريني هتعملها لوحدك إزاي 💪",
+    "The shop has grown — six sellers now! 🏪 Uncle Hassan sent you his ledger: he wants to know who hit the goal and who earns a bonus… show me you can do it yourself 💪"
+   ],
+   "sheets": [
+    {
+     "id": "hassan_sales",
+     "icon": "💰",
+     "title": [
+      "مبيعات البيّاعين",
+      "Sellers' sales"
+     ],
+     "cols": 10,
+     "rows": 12,
+     "data": {
+      "A1": "Seller",
+      "B1": "Week 1",
+      "C1": "Week 2",
+      "D1": "Week 3",
+      "E1": "Week 4",
+      "F1": "Total",
+      "G1": "Average",
+      "H1": "Met?",
+      "I1": "Bonus",
+      "J1": "Share",
+      "A8": "Weekly Total",
+      "A10": "Goal",
+      "B10": 34000,
+      "A11": "Highest",
+      "A12": "Lowest",
+      "A2": "Saeed",
+      "B2": 9550,
+      "C2": 9230,
+      "D2": 8500,
+      "E2": 8965,
+      "A3": "Hoda",
+      "B3": 5975,
+      "C3": 6900,
+      "D3": 8500,
+      "E3": 10100,
+      "A4": "Mahmoud",
+      "B4": 7425,
+      "C4": 8580,
+      "D4": 9910,
+      "E4": 7512,
+      "A5": "Nour",
+      "B5": 9560,
+      "C5": 10150,
+      "D5": 10200,
+      "E5": 9795,
+      "A6": "Tarek",
+      "B6": 7892,
+      "C6": 7695,
+      "D6": 9520,
+      "E6": 10252,
+      "A7": "Reem",
+      "B7": 8120,
+      "C7": 8460,
+      "D7": 9050,
+      "E7": 8370
+     },
+     "variant": {
+      "B10": 34500,
+      "B2": 8100,
+      "C2": 7900,
+      "D2": 8800,
+      "E2": 9100,
+      "B3": 9900,
+      "C3": 9700,
+      "D3": 8800,
+      "E3": 9600,
+      "B4": 7000,
+      "C4": 7200,
+      "D4": 6900,
+      "E4": 7300,
+      "B5": 8500,
+      "C5": 8500,
+      "D5": 8500,
+      "E5": 8500,
+      "B6": 9999,
+      "C6": 8001,
+      "D6": 9000,
+      "E6": 7500,
+      "B7": 6500,
+      "C7": 9100,
+      "D7": 8700,
+      "E7": 9050
+     },
+     "fmt": {
+      "B2:F8": "int",
+      "G2:G7": "0.00",
+      "I2:I7": "int",
+      "B10:B12": "int",
+      "J2:J7": "pct"
+     },
+     "tasks": [
+      {
+       "id": "hs1",
+       "cells": [
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7"
+       ],
+       "refs": [
+        "=SUM(B2:E2)",
+        "=SUM(B3:E3)",
+        "=SUM(B4:E4)",
+        "=SUM(B5:E5)",
+        "=SUM(B6:E6)",
+        "=SUM(B7:E7)"
+       ],
+       "text": [
+        "اكتب في F2 معادلة تجمع مبيعات «Saeed» في الأسابيع الأربعة، ثم اسحبها لباقي البيّاعين.",
+        "In F2, write a formula that adds Saeed's four weeks, then drag it down for the other sellers."
+       ],
+       "hint": [
+        "استخدم SUM مع المدى من B2 إلى E2.",
+        "Use SUM with the range B2 to E2."
+       ],
+       "funcs": [
+        "SUM"
+       ],
+       "fill": "down",
+       "alt": [
+        "=B2+C2+D2+E2"
+       ],
+       "ans": [
+        36245,
+        31475,
+        33427,
+        39705,
+        35359,
+        34000
+       ],
+       "ansV": [
+        33900,
+        38000,
+        28400,
+        34000,
+        34500,
+        33350
+       ]
+      },
+      {
+       "id": "hs2",
+       "cells": [
+        "B8",
+        "C8",
+        "D8",
+        "E8"
+       ],
+       "refs": [
+        "=SUM(B2:B7)",
+        "=SUM(C2:C7)",
+        "=SUM(D2:D7)",
+        "=SUM(E2:E7)"
+       ],
+       "text": [
+        "في صف «Weekly Total» اجمع مبيعات كل أسبوع لكل البيّاعين: اكتب في B8 ثم اسحب يمينًا.",
+        "In the Weekly Total row, add each week for all sellers: write in B8, then drag right."
+       ],
+       "hint": [
+        "المدى عمودي هذه المرة: من B2 إلى B7.",
+        "This time the range is vertical: B2 to B7."
+       ],
+       "funcs": [
+        "SUM"
+       ],
+       "fill": "right",
+       "ans": [
+        48522,
+        51015,
+        55680,
+        54994
+       ],
+       "ansV": [
+        49999,
+        50401,
+        50700,
+        51050
+       ]
+      },
+      {
+       "id": "hs3",
+       "cells": [
+        "G2",
+        "G3",
+        "G4",
+        "G5",
+        "G6",
+        "G7"
+       ],
+       "refs": [
+        "=AVERAGE(B2:E2)",
+        "=AVERAGE(B3:E3)",
+        "=AVERAGE(B4:E4)",
+        "=AVERAGE(B5:E5)",
+        "=AVERAGE(B6:E6)",
+        "=AVERAGE(B7:E7)"
+       ],
+       "text": [
+        "احسب متوسط مبيعات كل بيّاع في الأسبوع.",
+        "Work out each seller's weekly average."
+       ],
+       "hint": [
+        "AVERAGE على نفس مدى الأسابيع B2:E2.",
+        "AVERAGE over the same weeks, B2:E2."
+       ],
+       "funcs": [
+        "AVERAGE"
+       ],
+       "fill": "down",
+       "alt": [
+        "=F2/4"
+       ],
+       "ans": [
+        9061.25,
+        7868.75,
+        8356.75,
+        9926.25,
+        8839.75,
+        8500
+       ],
+       "ansV": [
+        8475,
+        9500,
+        7100,
+        8500,
+        8625,
+        8337.5
+       ]
+      },
+      {
+       "id": "hs4",
+       "cells": [
+        "B11",
+        "B12"
+       ],
+       "refs": [
+        "=MAX(F2:F7)",
+        "=MIN(F2:F7)"
+       ],
+       "text": [
+        "أعلى إجمالي في B11، وأقل إجمالي في B12.",
+        "The highest total in B11 and the lowest in B12."
+       ],
+       "hint": [
+        "MAX وMIN على عمود الإجمالي F2:F7.",
+        "MAX and MIN over the Total column, F2:F7."
+       ],
+       "funcs": [
+        "MAX",
+        "MIN"
+       ],
+       "ans": [
+        39705,
+        31475
+       ],
+       "ansV": [
+        38000,
+        28400
+       ]
+      },
+      {
+       "id": "hs5",
+       "cells": [
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "H6",
+        "H7"
+       ],
+       "refs": [
+        "=IF(F2>=$B$10,\"Yes\",\"No\")",
+        "=IF(F3>=$B$10,\"Yes\",\"No\")",
+        "=IF(F4>=$B$10,\"Yes\",\"No\")",
+        "=IF(F5>=$B$10,\"Yes\",\"No\")",
+        "=IF(F6>=$B$10,\"Yes\",\"No\")",
+        "=IF(F7>=$B$10,\"Yes\",\"No\")"
+       ],
+       "text": [
+        "هل وصل كل بيّاع للهدف الشهري المكتوب في B10؟ اكتب Yes أو No، ثم اسحب.",
+        "Did each seller reach the monthly goal in B10? Show Yes or No, then drag down."
+       ],
+       "hint": [
+        "IF مع >=، وثبّت خلية الهدف بـ $B$10 قبل السحب.",
+        "IF with >=, and lock the goal cell as $B$10 before dragging."
+       ],
+       "funcs": [
+        "IF"
+       ],
+       "fill": "down",
+       "ans": [
+        "Yes",
+        "No",
+        "No",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "ansV": [
+        "No",
+        "Yes",
+        "No",
+        "No",
+        "Yes",
+        "No"
+       ]
+      },
+      {
+       "id": "hs6",
+       "cells": [
+        "I2",
+        "I3",
+        "I4",
+        "I5",
+        "I6",
+        "I7"
+       ],
+       "refs": [
+        "=IF(F2>=$B$10,ROUND(F2*5%,0),0)",
+        "=IF(F3>=$B$10,ROUND(F3*5%,0),0)",
+        "=IF(F4>=$B$10,ROUND(F4*5%,0),0)",
+        "=IF(F5>=$B$10,ROUND(F5*5%,0),0)",
+        "=IF(F6>=$B$10,ROUND(F6*5%,0),0)",
+        "=IF(F7>=$B$10,ROUND(F7*5%,0),0)"
+       ],
+       "text": [
+        "البونص: 5% من الإجمالي لمن وصل للهدف (مقرّبًا لأقرب جنيه)، و0 لغيره.",
+        "Bonus: 5% of the total for those who reached the goal (rounded to the pound), otherwise 0."
+       ],
+       "hint": [
+        "IF، وداخلها ROUND(F2*5%,0).",
+        "IF, with ROUND(F2*5%,0) inside it."
+       ],
+       "funcs": [
+        "IF",
+        "ROUND"
+       ],
+       "fill": "down",
+       "ans": [
+        1812,
+        0,
+        0,
+        1985,
+        1768,
+        1700
+       ],
+       "ansV": [
+        0,
+        1900,
+        0,
+        0,
+        1725,
+        0
+       ]
+      },
+      {
+       "id": "hs7",
+       "cells": [
+        "J2",
+        "J3",
+        "J4",
+        "J5",
+        "J6",
+        "J7"
+       ],
+       "refs": [
+        "=F2/SUM($F$2:$F$7)",
+        "=F3/SUM($F$2:$F$7)",
+        "=F4/SUM($F$2:$F$7)",
+        "=F5/SUM($F$2:$F$7)",
+        "=F6/SUM($F$2:$F$7)",
+        "=F7/SUM($F$2:$F$7)"
+       ],
+       "text": [
+        "نصيب كل بيّاع من مبيعات المحل: إجماليه مقسومًا على مجموع الإجماليات.",
+        "Each seller's share of the shop's sales: their total divided by the sum of all totals."
+       ],
+       "hint": [
+        "ثبّت مدى المجموع: SUM($F$2:$F$7).",
+        "Lock the total range: SUM($F$2:$F$7)."
+       ],
+       "funcs": [
+        "SUM"
+       ],
+       "fill": "down",
+       "ans": [
+        0.172421995,
+        0.1497305089,
+        0.1590164168,
+        0.1888816475,
+        0.1682071823,
+        0.1617422495
+       ],
+       "ansV": [
+        0.1676972545,
+        0.1879792233,
+        0.1404897353,
+        0.1681919367,
+        0.1706653475,
+        0.1649765026
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hassan_days",
+     "icon": "📅",
+     "title": [
+      "حضور البيّاعين",
+      "Sellers' attendance"
+     ],
+     "cols": 4,
+     "rows": 15,
+     "data": {
+      "A1": "Seller",
+      "B1": "Days",
+      "C1": "Achieved?",
+      "D1": "Short by",
+      "A13": "Target",
+      "B13": 25,
+      "A14": "No record",
+      "A15": "Recorded",
+      "A2": "Saeed",
+      "B2": 25,
+      "A3": "Hoda",
+      "B3": 22,
+      "A4": "Mahmoud",
+      "B4": 26,
+      "A5": "Nour",
+      "A6": "Tarek",
+      "B6": 25,
+      "A7": "Reem",
+      "B7": 18,
+      "A8": "Ali",
+      "B8": 27,
+      "A9": "Yara",
+      "B9": 24,
+      "A10": "Omar",
+      "A11": "Hany",
+      "B11": 20
+     },
+     "variant": {
+      "B13": 24,
+      "B2": 24,
+      "B3": null,
+      "B4": 23,
+      "B5": 26,
+      "B6": 21,
+      "B7": 24,
+      "B8": null,
+      "B9": null,
+      "B10": 25,
+      "B11": 19
+     },
+     "fmt": {},
+     "tasks": [
+      {
+       "id": "hd1",
+       "cells": [
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11"
+       ],
+       "refs": [
+        "=IF(B2>=$B$13,\"YES\",\"NO\")",
+        "=IF(B3>=$B$13,\"YES\",\"NO\")",
+        "=IF(B4>=$B$13,\"YES\",\"NO\")",
+        "=IF(B5>=$B$13,\"YES\",\"NO\")",
+        "=IF(B6>=$B$13,\"YES\",\"NO\")",
+        "=IF(B7>=$B$13,\"YES\",\"NO\")",
+        "=IF(B8>=$B$13,\"YES\",\"NO\")",
+        "=IF(B9>=$B$13,\"YES\",\"NO\")",
+        "=IF(B10>=$B$13,\"YES\",\"NO\")",
+        "=IF(B11>=$B$13,\"YES\",\"NO\")"
+       ],
+       "text": [
+        "هل حقق كل بيّاع هدف الحضور المكتوب في B13؟ اكتب YES أو NO.",
+        "Did each seller hit the attendance target in B13? Show YES or NO."
+       ],
+       "hint": [
+        "IF مع >= وثبّت الهدف $B$13. من حضر 26 أو 27 يومًا حقق الهدف أيضًا.",
+        "IF with >= and lock the target $B$13. Someone with 26 or 27 days hit it too."
+       ],
+       "funcs": [
+        "IF"
+       ],
+       "fill": "down",
+       "ans": [
+        "YES",
+        "NO",
+        "YES",
+        "NO",
+        "YES",
+        "NO",
+        "YES",
+        "NO",
+        "NO",
+        "NO"
+       ],
+       "ansV": [
+        "YES",
+        "NO",
+        "NO",
+        "YES",
+        "NO",
+        "YES",
+        "NO",
+        "NO",
+        "YES",
+        "NO"
+       ]
+      },
+      {
+       "id": "hd2",
+       "cells": [
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "D7",
+        "D8",
+        "D9",
+        "D10",
+        "D11"
+       ],
+       "refs": [
+        "=IF(B2>=$B$13,0,$B$13-B2)",
+        "=IF(B3>=$B$13,0,$B$13-B3)",
+        "=IF(B4>=$B$13,0,$B$13-B4)",
+        "=IF(B5>=$B$13,0,$B$13-B5)",
+        "=IF(B6>=$B$13,0,$B$13-B6)",
+        "=IF(B7>=$B$13,0,$B$13-B7)",
+        "=IF(B8>=$B$13,0,$B$13-B8)",
+        "=IF(B9>=$B$13,0,$B$13-B9)",
+        "=IF(B10>=$B$13,0,$B$13-B10)",
+        "=IF(B11>=$B$13,0,$B$13-B11)"
+       ],
+       "text": [
+        "كم يومًا ينقص كل بيّاع عن الهدف؟ (0 لمن حققه)",
+        "How many days is each seller short of the target? (0 if they hit it)"
+       ],
+       "hint": [
+        "IF: لو حقق ⇒ 0، وإلا الهدف ناقص أيامه.",
+        "IF: hit it ⇒ 0, otherwise target minus their days."
+       ],
+       "funcs": [
+        "IF"
+       ],
+       "fill": "down",
+       "ans": [
+        0,
+        3,
+        0,
+        25,
+        0,
+        7,
+        0,
+        1,
+        25,
+        5
+       ],
+       "ansV": [
+        0,
+        24,
+        1,
+        0,
+        3,
+        0,
+        24,
+        24,
+        0,
+        5
+       ]
+      },
+      {
+       "id": "hd3",
+       "cells": [
+        "B14"
+       ],
+       "refs": [
+        "=COUNTBLANK(B2:B11)"
+       ],
+       "text": [
+        "كم بيّاعًا لم يُسجَّل حضوره (خانة الأيام فاضية)؟",
+        "How many sellers have no attendance recorded (empty Days cell)?"
+       ],
+       "hint": [
+        "COUNTBLANK بتعدّ الخلايا الفاضية.",
+        "COUNTBLANK counts the empty cells."
+       ],
+       "funcs": [
+        "COUNTBLANK"
+       ],
+       "ans": [
+        2
+       ],
+       "ansV": [
+        3
+       ]
+      },
+      {
+       "id": "hd4",
+       "cells": [
+        "B15"
+       ],
+       "refs": [
+        "=COUNT(B2:B11)"
+       ],
+       "text": [
+        "وكم بيّاعًا سُجّل حضوره؟",
+        "And how many sellers have their attendance recorded?"
+       ],
+       "hint": [
+        "COUNT بتعدّ الخلايا اللي فيها أرقام.",
+        "COUNT counts the cells that hold numbers."
+       ],
+       "funcs": [
+        "COUNT"
+       ],
+       "alt": [
+        "=COUNTA(B2:B11)"
+       ],
+       "ans": [
+        8
+       ],
+       "ansV": [
+        7
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

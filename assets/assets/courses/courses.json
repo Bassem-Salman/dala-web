@@ -1,0 +1,12 @@
+[
+  {
+    "id": "excel",
+    "name": ["إكسل", "Excel"],
+    "icon": "▦",
+    "lessonsFile": "lessons.json",
+    "stagesFile": "stages.json",
+    "stageTitlesFile": "SGT.json",
+    "ranksFile": "RK.json",
+    "status": "live"
+  }
+]
