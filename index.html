@@ -52,6 +52,59 @@
     <span dir="ltr">Tap Share ⬆️ then “Add to Home Screen” to keep your progress.</span>
   </div>
   <script>
+    // +78 — دخول جوجل (الصفحة بتروح لجوجل وترجع). لازم يشتغل قبل Flutter عشان
+    // ياخد الصلاحية من آخر اللينك وينضّفه. بيتنادى من lib/web_gate_web.dart.
+    window.dalaAuth = (function () {
+      var TK = 'dala_gtok', ST = 'dala_gstate', CID = 'dala_gcid', HN = 'dala_ghint';
+      var SCOPE = 'openid email profile https://www.googleapis.com/auth/drive.appdata';
+      function ls(k, v) {
+        try { if (v === undefined) return localStorage.getItem(k) || '';
+              if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) {}
+        return '';
+      }
+      function back() { return new URL('.', document.baseURI).href; }
+      function start(cid, hint, silent) {
+        var state = Math.random().toString(36).slice(2) + Date.now().toString(36);
+        ls(ST, state + (silent ? ':s' : ':i'));
+        if (cid) ls(CID, cid);
+        var h = hint || ls(HN);
+        var q = {
+          client_id: cid || ls(CID), redirect_uri: back(), response_type: 'token',
+          scope: SCOPE, include_granted_scopes: 'true', state: state,
+          prompt: silent ? 'none' : 'select_account'
+        };
+        if (h) q.login_hint = h;
+        location.href = 'https://accounts.google.com/o/oauth2/v2/auth?' + new URLSearchParams(q).toString();
+      }
+      // راجعين من جوجل؟
+      var hash = location.hash || '';
+      if (hash.indexOf('access_token=') >= 0 || hash.indexOf('error=') >= 0) {
+        var p = new URLSearchParams(hash.slice(1));
+        var saved = ls(ST).split(':');
+        var ok = p.get('state') && p.get('state') === saved[0];
+        try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
+        ls(ST, null);
+        if (ok && p.get('access_token')) {
+          var sec = parseInt(p.get('expires_in') || '3600', 10);
+          ls(TK, JSON.stringify({ t: p.get('access_token'), x: Date.now() + (sec - 120) * 1000 }));
+        } else if (ok && saved[1] === 's' && p.get('error') !== 'access_denied') {
+          // التجديد الصامت محتاج اختيار الحساب ⇒ نعرض شاشة جوجل عادي.
+          start('', '', false);
+        }
+      }
+      return {
+        start: start,
+        token: function () {
+          try { var o = JSON.parse(ls(TK) || 'null');
+                if (o && o.t && o.x > Date.now()) return o.t; } catch (e) {}
+          return null;
+        },
+        clear: function () { ls(TK, null); ls(HN, null); },
+        hint: function (e) { if (e) ls(HN, e); }
+      };
+    })();
+  </script>
+  <script>
     (function () {
       var ios = /iphone|ipad|ipod/i.test(navigator.userAgent) ||
         (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
