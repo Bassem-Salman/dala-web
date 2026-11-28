@@ -50,14 +50,14 @@
       "stage": 5,
       "ar": "معادلات ذكية",
       "en": "Smart Formulas",
-      "desc_ar": "قوائم وتقارير تتحدّث وحدها بـ FILTER وUNIQUE وLET",
+      "desc_ar": "قوائم وتقارير تتحدّث وحدها بـ FILTER · UNIQUE · LET",
       "desc_en": "Lists and reports that update by themselves with FILTER, UNIQUE and LET"
     },
     {
       "stage": 6,
       "ar": "إكسل الحديث",
       "en": "Modern Excel",
-      "desc_ar": "الدوال الحديثة وGROUPBY وLAMBDA لحل أي مشكلة في بياناتك",
+      "desc_ar": "الدوال الحديثة (GROUPBY · LAMBDA) لحل أي مشكلة في بياناتك",
       "desc_en": "Modern functions, GROUPBY and LAMBDA to solve any data problem"
     }
   ]
