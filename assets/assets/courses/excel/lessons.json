@@ -12510,6 +12510,88 @@
      "«Column Chart» في مجموعة «Charts» ينشئ أعمدة تقارن بين القيم. وبجواره الخطي «Line Chart» والدائري «Pie Chart».",
      "Column Chart in the Charts group creates bars that compare values. Next to it are Line Chart and Pie Chart."
     ]
+   },
+   {
+    "t": "ins",
+    "q": [
+     "اصنع المخطط بنفسك كما في إكسل: حدّد جدول مبيعات الفروع ← Insert ← Column، ثم أضف Data Labels من تبويب التصميم",
+     "Build it yourself like Excel: select the branch sales table → Insert → Column, then add Data Labels from Chart Design"
+    ],
+    "d": [
+     [
+      "Branch",
+      "Sales"
+     ],
+     [
+      "Cairo",
+      300
+     ],
+     [
+      "Giza",
+      150
+     ],
+     [
+      "Alex",
+      250
+     ],
+     [
+      "Tanta",
+      100
+     ]
+    ],
+    "o": [
+     "col",
+     "bar",
+     "line",
+     "pie"
+    ],
+    "a": "col",
+    "el": [
+     "dl"
+    ],
+    "x": [
+     "أنشأت Column Chart بالخطوات الحقيقية: التحديد ← Insert ← النوع ← Data Labels",
+     "That's a real Column chart: select → Insert → type → Data Labels"
+    ]
+   },
+   {
+    "t": "ins",
+    "q": [
+     "مصروفاتك الشهرية: اصنع Pie Chart يوضّح نصيب كل بند، وأضف عنوان المخطط",
+     "Your monthly spending: make a Pie chart showing each item's share, and add a chart title"
+    ],
+    "d": [
+     [
+      "Type",
+      "Cost"
+     ],
+     [
+      "Rent",
+      50
+     ],
+     [
+      "Food",
+      30
+     ],
+     [
+      "Fun",
+      20
+     ]
+    ],
+    "o": [
+     "col",
+     "bar",
+     "line",
+     "pie"
+    ],
+    "a": "pie",
+    "el": [
+     "ti"
+    ],
+    "x": [
+     "Pie للنِّسَب، والعنوان يوضّح موضوع المخطط",
+     "Pie for shares, and the title says what it's about"
+    ]
    }
   ]
  },
@@ -29355,6 +29437,50 @@
      "الخط يصل بين النقاط فيظهر التغير عبر الزمن",
      "A line connects the points, so the change over time appears"
     ]
+   },
+   {
+    "t": "ins",
+    "q": [
+     "منتجات بأسماء طويلة: اصنع Bar Chart، وأضف عنوانًا، ثم اختر النمط الأزرق (الثاني) من أنماط المخطط في تبويب التصميم",
+     "Long product names: make a Bar chart, add a title, and switch to the blue look in Chart Styles (the 2nd)"
+    ],
+    "d": [
+     [
+      "Product",
+      "Units"
+     ],
+     [
+      "Wireless Headphones",
+      90
+     ],
+     [
+      "Smart Watch",
+      70
+     ],
+     [
+      "Phone Case",
+      55
+     ],
+     [
+      "USB Cable",
+      35
+     ]
+    ],
+    "o": [
+     "col",
+     "bar",
+     "line",
+     "pie"
+    ],
+    "a": "bar",
+    "el": [
+     "ti"
+    ],
+    "st": 1,
+    "x": [
+     "Bar يناسب الأسماء الطويلة، والنمط يتغيّر من تبويب التصميم",
+     "Bar fits long names, and the look changes from Chart Design → Chart Styles"
+    ]
    }
   ]
  },
@@ -36713,6 +36839,59 @@
     "x": [
      "Scatter تضع نقطة لكل زوج من القيم فيظهر الاتجاه",
      "Scatter places a point for each pair of values, so the pattern shows"
+    ]
+   },
+   {
+    "t": "ins",
+    "q": [
+     "هل تزيد الإعلانات المبيعات؟ حدّد الجدول ← Insert ← Scatter، وأضف عناوين المحاور",
+     "Do ads lift sales? Select the table → Insert → Scatter, and add the axis titles"
+    ],
+    "d": [
+     [
+      "Store",
+      "Ads",
+      "Sales"
+     ],
+     [
+      "A",
+      10,
+      40
+     ],
+     [
+      "B",
+      20,
+      55
+     ],
+     [
+      "C",
+      30,
+      80
+     ],
+     [
+      "D",
+      40,
+      95
+     ],
+     [
+      "E",
+      50,
+      130
+     ]
+    ],
+    "o": [
+     "col",
+     "line",
+     "sct",
+     "pie"
+    ],
+    "a": "sct",
+    "el": [
+     "ax"
+    ],
+    "x": [
+     "Scatter يوضّح العلاقة بين رقمين، وعناوين المحاور تحدّد معنى كل محور",
+     "Scatter shows how two numbers relate, and axis titles name each axis"
     ]
    }
   ]

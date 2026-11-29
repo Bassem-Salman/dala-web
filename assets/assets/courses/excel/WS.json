@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "workshops": [
   {
    "id": "hassan",
@@ -1743,6 +1743,25 @@
        "ansV": [
         4800
        ]
+      },
+      {
+       "id": "ks7",
+       "kind": "pivot",
+       "cells": [],
+       "refs": [],
+       "text": [
+        "بـ PivotTable: إجمالي مبيعات كل فرع (Branch في Rows وSales في Values).",
+        "With a PivotTable: total sales per branch (Branch in Rows, Sales in Values)."
+       ],
+       "hint": [
+        "حدد الجدول كله A1:D19 ← Insert ← PivotTable ← Branch في Rows وSales في Values (Sum).",
+        "Select the whole table A1:D19 → Insert → PivotTable → Branch to Rows, Sales to Values (Sum)."
+       ],
+       "funcs": [],
+       "range": "A1:D19",
+       "rows": "Branch",
+       "val": "Sales",
+       "agg": "sum"
       }
      ]
     },
@@ -2219,6 +2238,27 @@
         "01127182818",
         "01250506060",
         "01070071001"
+       ]
+      },
+      {
+       "id": "kc4",
+       "kind": "chart",
+       "cells": [],
+       "refs": [],
+       "text": [
+        "اعمل Column Chart لمصروفات العملا، وضيف عنوان المخطط والأرقام فوق الأعمدة.",
+        "Make a Column chart of client spending, with a chart title and the values on the bars."
+       ],
+       "hint": [
+        "حدد A1:B9 ← Insert ← Column ← من Chart Design: + Chart Title و Data Labels.",
+        "Select A1:B9 → Insert → Column → in Chart Design: + Chart Title and Data Labels."
+       ],
+       "funcs": [],
+       "range": "A1:B9",
+       "type": "col",
+       "el": [
+        "ti",
+        "dl"
        ]
       }
      ]
@@ -2818,6 +2858,26 @@
        ],
        "ansV": [
         "Apr, May, Jun"
+       ]
+      },
+      {
+       "id": "sr5",
+       "kind": "chart",
+       "cells": [],
+       "refs": [],
+       "text": [
+        "اعمل Line Chart لإجمالي كل شهر (D1:E4) بعنوان.",
+        "Make a Line chart of each month's total (D1:E4) with a title."
+       ],
+       "hint": [
+        "حدد D1:E4 ← Insert ← Line ← + Chart Title.",
+        "Select D1:E4 → Insert → Line → + Chart Title."
+       ],
+       "funcs": [],
+       "range": "D1:E4",
+       "type": "line",
+       "el": [
+        "ti"
        ]
       }
      ]
@@ -3910,6 +3970,1767 @@
         "GIZ",
         "CAI"
        ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "interviews": [
+  {
+   "id": "E1",
+   "story": 53,
+   "icon": "📋",
+   "title": [
+    "E1 · المعادلات الأساسية",
+    "E1 · Basic formulas"
+   ],
+   "intro": [
+    "أسئلة بتتسأل في أي إنترفيو: عدد ومتوسط ومجموع بشرط. من غير تلميحات ⏱️",
+    "Questions every interview asks: counts, averages and conditional sums. No hints ⏱️"
+   ],
+   "time": 300,
+   "free": true,
+   "sheets": [
+    {
+     "id": "e1_basics",
+     "icon": "📋",
+     "title": [
+      "المعادلات الأساسية",
+      "Basic formulas"
+     ],
+     "cols": 7,
+     "rows": 11,
+     "data": {
+      "A1": "Name",
+      "B1": "Hours",
+      "C1": "Score",
+      "D1": "Days",
+      "F1": "Question",
+      "G1": "Answer",
+      "F2": "Employees",
+      "F3": "Avg hours",
+      "F4": "Score > 80%",
+      "F5": "Hours over 170",
+      "F6": "Top score",
+      "F7": "Lowest score",
+      "F8": "Days ≥ 25",
+      "A2": "Saeed",
+      "B2": 168,
+      "C2": 0.82,
+      "D2": 25,
+      "A3": "Hoda",
+      "B3": 176,
+      "C3": 0.91,
+      "D3": 26,
+      "A4": "Mahmoud",
+      "B4": 150,
+      "C4": 0.74,
+      "D4": 21,
+      "A5": "Nour",
+      "B5": 182,
+      "C5": 0.88,
+      "D5": 27,
+      "A6": "Tarek",
+      "B6": 160,
+      "C6": 0.79,
+      "D6": 24,
+      "A7": "Reem",
+      "B7": 171,
+      "C7": 0.95,
+      "D7": 25,
+      "A8": "Ali",
+      "B8": 145,
+      "C8": 0.68,
+      "D8": 20,
+      "A9": "Yara",
+      "B9": 178,
+      "C9": 0.84,
+      "D9": 26,
+      "A10": "Omar",
+      "B10": 165,
+      "C10": 0.8,
+      "D10": 23,
+      "A11": "Hany",
+      "B11": 174,
+      "C11": 0.77,
+      "D11": 25
+     },
+     "variant": {
+      "B2": 172,
+      "C2": 0.86,
+      "D2": 26,
+      "B3": 158,
+      "C3": 0.72,
+      "D3": 22,
+      "B4": 181,
+      "C4": 0.93,
+      "D4": 27,
+      "B5": 166,
+      "C5": 0.81,
+      "D5": 24,
+      "B6": 175,
+      "C6": 0.9,
+      "D6": 25,
+      "B7": 149,
+      "C7": 0.7,
+      "D7": 20,
+      "B8": 177,
+      "C8": 0.85,
+      "D8": 26,
+      "B9": 162,
+      "C9": 0.78,
+      "D9": 23,
+      "B10": 184,
+      "C10": 0.97,
+      "D10": 28,
+      "B11": 155,
+      "C11": 0.76,
+      "D11": 22
+     },
+     "fmt": {
+      "C2:C11": "pct",
+      "G3:G3": "0.00",
+      "G6:G7": "pct"
+     },
+     "tasks": [
+      {
+       "id": "e1a",
+       "cells": [
+        "G2"
+       ],
+       "refs": [
+        "=COUNTA(A2:A11)"
+       ],
+       "text": [
+        "كام موظف في الجدول؟",
+        "How many employees are in the table?"
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "COUNTA"
+       ],
+       "alt": [
+        "=COUNT(B2:B11)",
+        "=ROWS(A2:A11)"
+       ],
+       "ans": [
+        10
+       ],
+       "ansV": [
+        10
+       ]
+      },
+      {
+       "id": "e1b",
+       "cells": [
+        "G3"
+       ],
+       "refs": [
+        "=AVERAGE(B2:B11)"
+       ],
+       "text": [
+        "متوسط ساعات الشغل.",
+        "The average working hours."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "AVERAGE"
+       ],
+       "ans": [
+        166.9
+       ],
+       "ansV": [
+        167.9
+       ]
+      },
+      {
+       "id": "e1c",
+       "cells": [
+        "G4"
+       ],
+       "refs": [
+        "=COUNTIF(C2:C11,\">0.8\")"
+       ],
+       "text": [
+        "كام موظف السكور بتاعه أكبر من 80%؟",
+        "How many employees scored above 80%?"
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "COUNTIF"
+       ],
+       "ans": [
+        5
+       ],
+       "ansV": [
+        6
+       ]
+      },
+      {
+       "id": "e1d",
+       "cells": [
+        "G5"
+       ],
+       "refs": [
+        "=SUMIF(B2:B11,\">170\")"
+       ],
+       "text": [
+        "مجموع الساعات للي اشتغلوا أكتر من 170 ساعة بس.",
+        "Total hours of those who worked more than 170 hours only."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "SUMIF"
+       ],
+       "ans": [
+        881
+       ],
+       "ansV": [
+        889
+       ]
+      },
+      {
+       "id": "e1e",
+       "cells": [
+        "G6"
+       ],
+       "refs": [
+        "=MAX(C2:C11)"
+       ],
+       "text": [
+        "أعلى سكور.",
+        "The top score."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "MAX"
+       ],
+       "alt": [
+        "=LARGE(C2:C11,1)"
+       ],
+       "ans": [
+        0.95
+       ],
+       "ansV": [
+        0.97
+       ]
+      },
+      {
+       "id": "e1f",
+       "cells": [
+        "G7"
+       ],
+       "refs": [
+        "=MIN(C2:C11)"
+       ],
+       "text": [
+        "أقل سكور.",
+        "The lowest score."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "MIN"
+       ],
+       "alt": [
+        "=SMALL(C2:C11,1)"
+       ],
+       "ans": [
+        0.68
+       ],
+       "ansV": [
+        0.7
+       ]
+      },
+      {
+       "id": "e1g",
+       "cells": [
+        "G8"
+       ],
+       "refs": [
+        "=COUNTIF(D2:D11,\">=25\")"
+       ],
+       "text": [
+        "كام موظف حقّق 25 يوم شغل أو أكتر؟",
+        "How many employees achieved 25 working days or more?"
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "COUNTIF"
+       ],
+       "ans": [
+        6
+       ],
+       "ansV": [
+        5
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "E2",
+   "story": 53,
+   "icon": "🎧",
+   "title": [
+    "E2 · الكول سنتر",
+    "E2 · Call center"
+   ],
+   "intro": [
+    "شيت مكالمات حقيقي الشكل: إجماليات وترتيب وأحسن وكيل.",
+    "A realistic calls log: totals, ranking and the best agent."
+   ],
+   "time": 480,
+   "free": false,
+   "sheets": [
+    {
+     "id": "e2_calls",
+     "icon": "🎧",
+     "title": [
+      "الكول سنتر",
+      "Call center"
+     ],
+     "cols": 10,
+     "rows": 13,
+     "data": {
+      "A1": "Agent",
+      "B1": "Day",
+      "C1": "Calls",
+      "D1": "Talk",
+      "E1": "Data entry",
+      "G1": "Agent",
+      "H1": "Calls",
+      "I1": "Days",
+      "J1": "Rank",
+      "G7": "Total calls",
+      "G8": "Total talk",
+      "G9": "Total data entry",
+      "G10": "Avg talk",
+      "G11": "Top agent",
+      "A2": "Saeed",
+      "B2": "Sun",
+      "C2": 48,
+      "D2": 210,
+      "E2": 12,
+      "A3": "Hoda",
+      "B3": "Sun",
+      "C3": 55,
+      "D3": 236,
+      "E3": 9,
+      "A4": "Nour",
+      "B4": "Sun",
+      "C4": 41,
+      "D4": 198,
+      "E4": 15,
+      "A5": "Tarek",
+      "B5": "Sun",
+      "C5": 50,
+      "D5": 221,
+      "E5": 11,
+      "A6": "Saeed",
+      "B6": "Mon",
+      "C6": 52,
+      "D6": 230,
+      "E6": 10,
+      "A7": "Hoda",
+      "B7": "Mon",
+      "C7": 60,
+      "D7": 251,
+      "E7": 8,
+      "A8": "Tarek",
+      "B8": "Mon",
+      "C8": 46,
+      "D8": 205,
+      "E8": 13,
+      "A9": "Saeed",
+      "B9": "Tue",
+      "C9": 45,
+      "D9": 202,
+      "E9": 14,
+      "A10": "Nour",
+      "B10": "Tue",
+      "C10": 49,
+      "D10": 219,
+      "E10": 12,
+      "A11": "Hoda",
+      "B11": "Tue",
+      "C11": 58,
+      "D11": 244,
+      "E11": 10,
+      "A12": "Tarek",
+      "B12": "Tue",
+      "C12": 51,
+      "D12": 226,
+      "E12": 9,
+      "A13": "Nour",
+      "B13": "Wed",
+      "C13": 47,
+      "D13": 207,
+      "E13": 11,
+      "G2": "Saeed",
+      "G3": "Hoda",
+      "G4": "Nour",
+      "G5": "Tarek"
+     },
+     "variant": {
+      "A2": "Hoda",
+      "B2": "Sun",
+      "C2": 51,
+      "D2": 220,
+      "E2": 10,
+      "A3": "Saeed",
+      "B3": "Sun",
+      "C3": 62,
+      "D3": 260,
+      "E3": 7,
+      "A4": "Nour",
+      "B4": "Sun",
+      "C4": 44,
+      "D4": 199,
+      "E4": 14,
+      "A5": "Saeed",
+      "B5": "Mon",
+      "C5": 59,
+      "D5": 248,
+      "E5": 9,
+      "A6": "Tarek",
+      "B6": "Mon",
+      "C6": 47,
+      "D6": 209,
+      "E6": 12,
+      "A7": "Hoda",
+      "B7": "Mon",
+      "C7": 50,
+      "D7": 218,
+      "E7": 11,
+      "A8": "Nour",
+      "B8": "Mon",
+      "C8": 46,
+      "D8": 203,
+      "E8": 13,
+      "A9": "Saeed",
+      "B9": "Tue",
+      "C9": 57,
+      "D9": 240,
+      "E9": 8,
+      "A10": "Tarek",
+      "B10": "Tue",
+      "C10": 43,
+      "D10": 196,
+      "E10": 15,
+      "A11": "Hoda",
+      "B11": "Tue",
+      "C11": 49,
+      "D11": 214,
+      "E11": 10,
+      "A12": "Saeed",
+      "B12": "Wed",
+      "C12": 61,
+      "D12": 255,
+      "E12": 9,
+      "A13": "Nour",
+      "B13": "Wed",
+      "C13": 42,
+      "D13": 190,
+      "E13": 12
+     },
+     "fmt": {
+      "H10:H10": "0.00"
+     },
+     "tasks": [
+      {
+       "id": "e2a",
+       "cells": [
+        "H7",
+        "H8",
+        "H9"
+       ],
+       "refs": [
+        "=SUM(C2:C13)",
+        "=SUM(D2:D13)",
+        "=SUM(E2:E13)"
+       ],
+       "text": [
+        "إجمالي المكالمات (H7) ووقت الكلام (H8) والـ Data entry (H9).",
+        "Total calls (H7), talk time (H8) and data entry (H9)."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "SUM"
+       ],
+       "ans": [
+        602,
+        2649,
+        134
+       ],
+       "ansV": [
+        611,
+        2652,
+        130
+       ]
+      },
+      {
+       "id": "e2b",
+       "cells": [
+        "H2",
+        "H3",
+        "H4",
+        "H5"
+       ],
+       "refs": [
+        "=SUMIF($A$2:$A$13,G2,$C$2:$C$13)",
+        "=SUMIF($A$2:$A$13,G3,$C$2:$C$13)",
+        "=SUMIF($A$2:$A$13,G4,$C$2:$C$13)",
+        "=SUMIF($A$2:$A$13,G5,$C$2:$C$13)"
+       ],
+       "text": [
+        "مكالمات كل وكيل في عمود H.",
+        "Each agent's calls in column H."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "SUMIF"
+       ],
+       "fill": "down",
+       "ans": [
+        145,
+        173,
+        137,
+        147
+       ],
+       "ansV": [
+        239,
+        150,
+        132,
+        90
+       ]
+      },
+      {
+       "id": "e2c",
+       "cells": [
+        "I2",
+        "I3",
+        "I4",
+        "I5"
+       ],
+       "refs": [
+        "=COUNTIF($A$2:$A$13,G2)",
+        "=COUNTIF($A$2:$A$13,G3)",
+        "=COUNTIF($A$2:$A$13,G4)",
+        "=COUNTIF($A$2:$A$13,G5)"
+       ],
+       "text": [
+        "كام يوم حضر كل وكيل؟ (عمود I)",
+        "How many days did each agent attend? (column I)"
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "COUNTIF"
+       ],
+       "fill": "down",
+       "ans": [
+        3,
+        3,
+        3,
+        3
+       ],
+       "ansV": [
+        4,
+        3,
+        3,
+        2
+       ]
+      },
+      {
+       "id": "e2d",
+       "cells": [
+        "H10"
+       ],
+       "refs": [
+        "=AVERAGE(D2:D13)"
+       ],
+       "text": [
+        "متوسط وقت الكلام في اليوم.",
+        "The average talk time per day."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "AVERAGE"
+       ],
+       "ans": [
+        220.75
+       ],
+       "ansV": [
+        221
+       ]
+      },
+      {
+       "id": "e2e",
+       "cells": [
+        "J2",
+        "J3",
+        "J4",
+        "J5"
+       ],
+       "refs": [
+        "=RANK(H2,$H$2:$H$5)",
+        "=RANK(H3,$H$2:$H$5)",
+        "=RANK(H4,$H$2:$H$5)",
+        "=RANK(H5,$H$2:$H$5)"
+       ],
+       "text": [
+        "ترتيب كل وكيل بعدد مكالماته (الأكتر = 1).",
+        "Rank each agent by calls (most = 1)."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "RANK"
+       ],
+       "fill": "down",
+       "ans": [
+        3,
+        1,
+        4,
+        2
+       ],
+       "ansV": [
+        1,
+        2,
+        3,
+        4
+       ]
+      },
+      {
+       "id": "e2f",
+       "cells": [
+        "H11"
+       ],
+       "refs": [
+        "=XLOOKUP(MAX(H2:H5),H2:H5,G2:G5)"
+       ],
+       "text": [
+        "مين الوكيل اللي عمل أكتر مكالمات؟ (اكتب اسمه بمعادلة)",
+        "Which agent made the most calls? (get the name with a formula)"
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "XLOOKUP",
+        "MAX"
+       ],
+       "ans": [
+        "Hoda"
+       ],
+       "ansV": [
+        "Saeed"
+       ]
+      },
+      {
+       "id": "e2g",
+       "kind": "pivot",
+       "cells": [],
+       "refs": [],
+       "text": [
+        "بـ PivotTable: إجمالي مكالمات كل وكيل.",
+        "With a PivotTable: total calls per agent."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [],
+       "range": "A1:E13",
+       "rows": "Agent",
+       "val": "Calls",
+       "agg": "sum"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "E3",
+   "story": 53,
+   "icon": "🔎",
+   "title": [
+    "E3 · البحث",
+    "E3 · Lookup"
+   ],
+   "intro": [
+    "دليل موظفين: هات البيانات بالاسم، وخلي بالك من الاسم اللي مش موجود 😉",
+    "A staff directory: fetch data by name — and watch out for the missing one 😉"
+   ],
+   "time": 420,
+   "free": false,
+   "sheets": [
+    {
+     "id": "e3_lookup",
+     "icon": "🔎",
+     "title": [
+      "البحث في دليل الموظفين",
+      "Staff directory lookup"
+     ],
+     "cols": 9,
+     "rows": 12,
+     "data": {
+      "A1": "Name",
+      "B1": "Staff ID",
+      "C1": "Login",
+      "D1": "Route",
+      "E1": "Age",
+      "G1": "Find",
+      "H1": "Staff ID",
+      "I1": "Route",
+      "G2": "Nour",
+      "G3": "Omar",
+      "G4": "Karim",
+      "G5": "Hoda",
+      "G7": "Route",
+      "H7": "Staff",
+      "G8": "North",
+      "G9": "South",
+      "G10": "East",
+      "G12": "Ali",
+      "F12": "Age of",
+      "A2": "Saeed",
+      "B2": "ST-1021",
+      "C2": "saeed.k",
+      "D2": "North",
+      "E2": 29,
+      "A3": "Hoda",
+      "B3": "ST-1034",
+      "C3": "hoda.m",
+      "D3": "South",
+      "E3": 33,
+      "A4": "Mahmoud",
+      "B4": "ST-1047",
+      "C4": "mahmoud.a",
+      "D4": "East",
+      "E4": 41,
+      "A5": "Nour",
+      "B5": "ST-1052",
+      "C5": "nour.s",
+      "D5": "North",
+      "E5": 26,
+      "A6": "Tarek",
+      "B6": "ST-1068",
+      "C6": "tarek.h",
+      "D6": "South",
+      "E6": 38,
+      "A7": "Reem",
+      "B7": "ST-1073",
+      "C7": "reem.f",
+      "D7": "North",
+      "E7": 31,
+      "A8": "Ali",
+      "B8": "ST-1089",
+      "C8": "ali.r",
+      "D8": "East",
+      "E8": 45,
+      "A9": "Yara",
+      "B9": "ST-1094",
+      "C9": "yara.n",
+      "D9": "South",
+      "E9": 24,
+      "A10": "Omar",
+      "B10": "ST-1102",
+      "C10": "omar.t",
+      "D10": "North",
+      "E10": 35,
+      "A11": "Hany",
+      "B11": "ST-1115",
+      "C11": "hany.g",
+      "D11": "East",
+      "E11": 28
+     },
+     "variant": {
+      "B2": "ST-2011",
+      "C2": "saeed.k",
+      "D2": "South",
+      "E2": 30,
+      "B3": "ST-2026",
+      "C3": "hoda.m",
+      "D3": "North",
+      "E3": 27,
+      "B4": "ST-2038",
+      "C4": "mahmoud.a",
+      "D4": "North",
+      "E4": 44,
+      "B5": "ST-2041",
+      "C5": "nour.s",
+      "D5": "East",
+      "E5": 25,
+      "B6": "ST-2057",
+      "C6": "tarek.h",
+      "D6": "North",
+      "E6": 39,
+      "B7": "ST-2063",
+      "C7": "reem.f",
+      "D7": "South",
+      "E7": 32,
+      "B8": "ST-2079",
+      "C8": "ali.r",
+      "D8": "North",
+      "E8": 47,
+      "B9": "ST-2084",
+      "C9": "yara.n",
+      "D9": "East",
+      "E9": 23,
+      "B10": "ST-2090",
+      "C10": "omar.t",
+      "D10": "South",
+      "E10": 36,
+      "B11": "ST-2105",
+      "C11": "hany.g",
+      "D11": "North",
+      "E11": 29
+     },
+     "tasks": [
+      {
+       "id": "e3a",
+       "cells": [
+        "H2",
+        "H3",
+        "H4",
+        "H5"
+       ],
+       "refs": [
+        "=XLOOKUP(G2,$A$2:$A$11,$B$2:$B$11,\"Not found\")",
+        "=XLOOKUP(G3,$A$2:$A$11,$B$2:$B$11,\"Not found\")",
+        "=XLOOKUP(G4,$A$2:$A$11,$B$2:$B$11,\"Not found\")",
+        "=XLOOKUP(G5,$A$2:$A$11,$B$2:$B$11,\"Not found\")"
+       ],
+       "text": [
+        "هات الـ Staff ID لكل اسم في G — ولو الاسم مش موجود اكتب Not found.",
+        "Get the Staff ID for each name in G — if the name is missing show Not found."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "XLOOKUP"
+       ],
+       "fill": "down",
+       "alt": [
+        "=IFNA(VLOOKUP(G2,$A$2:$B$11,2,FALSE),\"Not found\")",
+        "=IFERROR(VLOOKUP(G2,$A$2:$B$11,2,FALSE),\"Not found\")"
+       ],
+       "ans": [
+        "ST-1052",
+        "ST-1102",
+        "Not found",
+        "ST-1034"
+       ],
+       "ansV": [
+        "ST-2041",
+        "ST-2090",
+        "Not found",
+        "ST-2026"
+       ]
+      },
+      {
+       "id": "e3b",
+       "cells": [
+        "I2",
+        "I3",
+        "I4",
+        "I5"
+       ],
+       "refs": [
+        "=XLOOKUP(G2,$A$2:$A$11,$D$2:$D$11,\"Not found\")",
+        "=XLOOKUP(G3,$A$2:$A$11,$D$2:$D$11,\"Not found\")",
+        "=XLOOKUP(G4,$A$2:$A$11,$D$2:$D$11,\"Not found\")",
+        "=XLOOKUP(G5,$A$2:$A$11,$D$2:$D$11,\"Not found\")"
+       ],
+       "text": [
+        "وهات الـ Route لنفس الأسامي (ونفس Not found).",
+        "And the Route for the same names (same Not found)."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "XLOOKUP"
+       ],
+       "fill": "down",
+       "alt": [
+        "=IFNA(VLOOKUP(G2,$A$2:$D$11,4,FALSE),\"Not found\")"
+       ],
+       "ans": [
+        "North",
+        "North",
+        "Not found",
+        "South"
+       ],
+       "ansV": [
+        "East",
+        "South",
+        "Not found",
+        "North"
+       ]
+      },
+      {
+       "id": "e3c",
+       "cells": [
+        "H8",
+        "H9",
+        "H10"
+       ],
+       "refs": [
+        "=COUNTIF($D$2:$D$11,G8)",
+        "=COUNTIF($D$2:$D$11,G9)",
+        "=COUNTIF($D$2:$D$11,G10)"
+       ],
+       "text": [
+        "كام موظف في كل Route؟",
+        "How many staff are on each route?"
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "COUNTIF"
+       ],
+       "fill": "down",
+       "ans": [
+        4,
+        3,
+        3
+       ],
+       "ansV": [
+        5,
+        3,
+        2
+       ]
+      },
+      {
+       "id": "e3d",
+       "cells": [
+        "H12"
+       ],
+       "refs": [
+        "=VLOOKUP(G12,A2:E11,5,FALSE)"
+       ],
+       "text": [
+        "سن الموظف اللي اسمه مكتوب في G12.",
+        "The age of the employee named in G12."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "VLOOKUP"
+       ],
+       "alt": [
+        "=XLOOKUP(G12,A2:A11,E2:E11)"
+       ],
+       "ans": [
+        45
+       ],
+       "ansV": [
+        47
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "E4",
+   "story": 71,
+   "icon": "✂️",
+   "title": [
+    "E4 · النصوص",
+    "E4 · Text"
+   ],
+   "intro": [
+    "فصل الاسم الكامل لأجزاء ودمجه تاني.",
+    "Split full names into parts and join them back."
+   ],
+   "time": 360,
+   "free": false,
+   "sheets": [
+    {
+     "id": "e4_text",
+     "icon": "✂️",
+     "title": [
+      "النصوص: فصل ودمج",
+      "Text: split and join"
+     ],
+     "cols": 6,
+     "rows": 9,
+     "data": {
+      "A1": "Full name",
+      "B1": "First",
+      "C1": "Middle",
+      "D1": "Last",
+      "E1": "Proper",
+      "F1": "Joined",
+      "A2": "ahmed ali hassan",
+      "A3": "mona samir fathy",
+      "A4": "karim adel nabil",
+      "A5": "salma omar zaki",
+      "A6": "youssef tarek amin",
+      "A7": "nadeen hany saad",
+      "A8": "hoda kamal ezz",
+      "A9": "omar fawzy galal"
+     },
+     "variant": {
+      "A2": "reem nabil said",
+      "A3": "ali hassan fouad",
+      "A4": "yara sherif lotfy",
+      "A5": "tarek mostafa adel",
+      "A6": "nour emad younes",
+      "A7": "hany samy rizk",
+      "A8": "mahmoud aly badr",
+      "A9": "eman wael shaker"
+     },
+     "tasks": [
+      {
+       "id": "e4a",
+       "cells": [
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7",
+        "B8",
+        "B9"
+       ],
+       "refs": [
+        "=TEXTBEFORE(A2,\" \")",
+        "=TEXTBEFORE(A3,\" \")",
+        "=TEXTBEFORE(A4,\" \")",
+        "=TEXTBEFORE(A5,\" \")",
+        "=TEXTBEFORE(A6,\" \")",
+        "=TEXTBEFORE(A7,\" \")",
+        "=TEXTBEFORE(A8,\" \")",
+        "=TEXTBEFORE(A9,\" \")"
+       ],
+       "text": [
+        "الاسم الأول من الاسم الكامل.",
+        "The first name from the full name."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "TEXTBEFORE"
+       ],
+       "fill": "down",
+       "alt": [
+        "=LEFT(A2,SEARCH(\" \",A2)-1)",
+        "=LEFT(A2,FIND(\" \",A2)-1)"
+       ],
+       "ans": [
+        "ahmed",
+        "mona",
+        "karim",
+        "salma",
+        "youssef",
+        "nadeen",
+        "hoda",
+        "omar"
+       ],
+       "ansV": [
+        "reem",
+        "ali",
+        "yara",
+        "tarek",
+        "nour",
+        "hany",
+        "mahmoud",
+        "eman"
+       ]
+      },
+      {
+       "id": "e4b",
+       "cells": [
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "D7",
+        "D8",
+        "D9"
+       ],
+       "refs": [
+        "=TEXTAFTER(A2,\" \",-1)",
+        "=TEXTAFTER(A3,\" \",-1)",
+        "=TEXTAFTER(A4,\" \",-1)",
+        "=TEXTAFTER(A5,\" \",-1)",
+        "=TEXTAFTER(A6,\" \",-1)",
+        "=TEXTAFTER(A7,\" \",-1)",
+        "=TEXTAFTER(A8,\" \",-1)",
+        "=TEXTAFTER(A9,\" \",-1)"
+       ],
+       "text": [
+        "الاسم الأخير (آخر كلمة).",
+        "The last name (the last word)."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "TEXTAFTER"
+       ],
+       "fill": "down",
+       "alt": [
+        "=TEXTAFTER(A2,\" \",2)"
+       ],
+       "ans": [
+        "hassan",
+        "fathy",
+        "nabil",
+        "zaki",
+        "amin",
+        "saad",
+        "ezz",
+        "galal"
+       ],
+       "ansV": [
+        "said",
+        "fouad",
+        "lotfy",
+        "adel",
+        "younes",
+        "rizk",
+        "badr",
+        "shaker"
+       ]
+      },
+      {
+       "id": "e4c",
+       "cells": [
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9"
+       ],
+       "refs": [
+        "=TEXTBEFORE(TEXTAFTER(A2,\" \"),\" \")",
+        "=TEXTBEFORE(TEXTAFTER(A3,\" \"),\" \")",
+        "=TEXTBEFORE(TEXTAFTER(A4,\" \"),\" \")",
+        "=TEXTBEFORE(TEXTAFTER(A5,\" \"),\" \")",
+        "=TEXTBEFORE(TEXTAFTER(A6,\" \"),\" \")",
+        "=TEXTBEFORE(TEXTAFTER(A7,\" \"),\" \")",
+        "=TEXTBEFORE(TEXTAFTER(A8,\" \"),\" \")",
+        "=TEXTBEFORE(TEXTAFTER(A9,\" \"),\" \")"
+       ],
+       "text": [
+        "الاسم الأوسط (الكلمة اللي في النص).",
+        "The middle name (the word in the middle)."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "TEXTBEFORE",
+        "TEXTAFTER"
+       ],
+       "fill": "down",
+       "alt": [
+        "=TEXTAFTER(TEXTBEFORE(A2,\" \",2),\" \")"
+       ],
+       "ans": [
+        "ali",
+        "samir",
+        "adel",
+        "omar",
+        "tarek",
+        "hany",
+        "kamal",
+        "fawzy"
+       ],
+       "ansV": [
+        "nabil",
+        "hassan",
+        "sherif",
+        "mostafa",
+        "emad",
+        "samy",
+        "aly",
+        "wael"
+       ]
+      },
+      {
+       "id": "e4d",
+       "cells": [
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9"
+       ],
+       "refs": [
+        "=PROPER(A2)",
+        "=PROPER(A3)",
+        "=PROPER(A4)",
+        "=PROPER(A5)",
+        "=PROPER(A6)",
+        "=PROPER(A7)",
+        "=PROPER(A8)",
+        "=PROPER(A9)"
+       ],
+       "text": [
+        "الاسم الكامل بأول حرف كابيتال في كل كلمة.",
+        "The full name with each word capitalised."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "PROPER"
+       ],
+       "fill": "down",
+       "ans": [
+        "Ahmed Ali Hassan",
+        "Mona Samir Fathy",
+        "Karim Adel Nabil",
+        "Salma Omar Zaki",
+        "Youssef Tarek Amin",
+        "Nadeen Hany Saad",
+        "Hoda Kamal Ezz",
+        "Omar Fawzy Galal"
+       ],
+       "ansV": [
+        "Reem Nabil Said",
+        "Ali Hassan Fouad",
+        "Yara Sherif Lotfy",
+        "Tarek Mostafa Adel",
+        "Nour Emad Younes",
+        "Hany Samy Rizk",
+        "Mahmoud Aly Badr",
+        "Eman Wael Shaker"
+       ]
+      },
+      {
+       "id": "e4e",
+       "cells": [
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9"
+       ],
+       "refs": [
+        "=D2&\", \"&B2",
+        "=D3&\", \"&B3",
+        "=D4&\", \"&B4",
+        "=D5&\", \"&B5",
+        "=D6&\", \"&B6",
+        "=D7&\", \"&B7",
+        "=D8&\", \"&B8",
+        "=D9&\", \"&B9"
+       ],
+       "text": [
+        "ادمج الأخير ثم الأول بفاصلة ومسافة بينهم (مثلًا: hassan, ahmed).",
+        "Join the last name then the first, with a comma and a space (e.g. hassan, ahmed)."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [],
+       "fill": "down",
+       "alt": [
+        "=CONCAT(D2,\", \",B2)",
+        "=TEXTJOIN(\", \",TRUE,D2,B2)"
+       ],
+       "ans": [
+        "hassan, ahmed",
+        "fathy, mona",
+        "nabil, karim",
+        "zaki, salma",
+        "amin, youssef",
+        "saad, nadeen",
+        "ezz, hoda",
+        "galal, omar"
+       ],
+       "ansV": [
+        "said, reem",
+        "fouad, ali",
+        "lotfy, yara",
+        "adel, tarek",
+        "younes, nour",
+        "rizk, hany",
+        "badr, mahmoud",
+        "shaker, eman"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "E5",
+   "story": 71,
+   "icon": "🎓",
+   "title": [
+    "E5 · الشامل",
+    "E5 · The final"
+   ],
+   "intro": [
+    "8 أسئلة من كل اللي فات. لو نجحت يبقى انت جاهز للإنترفيو 🎓",
+    "8 questions from everything before. Pass it and you are interview-ready 🎓"
+   ],
+   "time": 600,
+   "free": false,
+   "sheets": [
+    {
+     "id": "e5_final",
+     "icon": "🎓",
+     "title": [
+      "الامتحان الشامل",
+      "The final test"
+     ],
+     "cols": 9,
+     "rows": 11,
+     "data": {
+      "A1": "Agent",
+      "B1": "Team",
+      "C1": "Calls",
+      "D1": "Score",
+      "E1": "Hours",
+      "F1": "Star?",
+      "H1": "Question",
+      "I1": "Answer",
+      "H2": "Total calls",
+      "H3": "Avg score",
+      "H4": "Score > 80%",
+      "H5": "Alpha calls",
+      "H6": "Alpha > 80%",
+      "H7": "Top agent",
+      "H8": "Agent",
+      "I8": "Reem",
+      "H9": "Their calls",
+      "A2": "Saeed",
+      "B2": "Alpha",
+      "C2": 512,
+      "D2": 0.86,
+      "E2": 168,
+      "A3": "Hoda",
+      "B3": "Beta",
+      "C3": 604,
+      "D3": 0.92,
+      "E3": 176,
+      "A4": "Mahmoud",
+      "B4": "Alpha",
+      "C4": 455,
+      "D4": 0.74,
+      "E4": 150,
+      "A5": "Nour",
+      "B5": "Beta",
+      "C5": 530,
+      "D5": 0.81,
+      "E5": 171,
+      "A6": "Tarek",
+      "B6": "Alpha",
+      "C6": 498,
+      "D6": 0.79,
+      "E6": 160,
+      "A7": "Reem",
+      "B7": "Beta",
+      "C7": 575,
+      "D7": 0.95,
+      "E7": 174,
+      "A8": "Ali",
+      "B8": "Alpha",
+      "C8": 610,
+      "D8": 0.83,
+      "E8": 180,
+      "A9": "Yara",
+      "B9": "Beta",
+      "C9": 470,
+      "D9": 0.77,
+      "E9": 158,
+      "A10": "Omar",
+      "B10": "Alpha",
+      "C10": 520,
+      "D10": 0.9,
+      "E10": 172,
+      "A11": "Hany",
+      "B11": "Beta",
+      "C11": 488,
+      "D11": 0.7,
+      "E11": 155
+     },
+     "variant": {
+      "B2": "Beta",
+      "C2": 540,
+      "D2": 0.9,
+      "E2": 170,
+      "B3": "Alpha",
+      "C3": 480,
+      "D3": 0.78,
+      "E3": 160,
+      "B4": "Beta",
+      "C4": 620,
+      "D4": 0.85,
+      "E4": 182,
+      "B5": "Alpha",
+      "C5": 505,
+      "D5": 0.93,
+      "E5": 168,
+      "B6": "Beta",
+      "C6": 470,
+      "D6": 0.72,
+      "E6": 152,
+      "B7": "Alpha",
+      "C7": 560,
+      "D7": 0.88,
+      "E7": 175,
+      "B8": "Beta",
+      "C8": 495,
+      "D8": 0.81,
+      "E8": 164,
+      "B9": "Alpha",
+      "C9": 530,
+      "D9": 0.76,
+      "E9": 166,
+      "B10": "Beta",
+      "C10": 455,
+      "D10": 0.94,
+      "E10": 158,
+      "B11": "Alpha",
+      "C11": 515,
+      "D11": 0.8,
+      "E11": 171
+     },
+     "fmt": {
+      "D2:D11": "pct",
+      "I3:I3": "pct"
+     },
+     "tasks": [
+      {
+       "id": "e5a",
+       "cells": [
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        "F11"
+       ],
+       "refs": [
+        "=IF(D2>=0.9,\"Yes\",\"No\")",
+        "=IF(D3>=0.9,\"Yes\",\"No\")",
+        "=IF(D4>=0.9,\"Yes\",\"No\")",
+        "=IF(D5>=0.9,\"Yes\",\"No\")",
+        "=IF(D6>=0.9,\"Yes\",\"No\")",
+        "=IF(D7>=0.9,\"Yes\",\"No\")",
+        "=IF(D8>=0.9,\"Yes\",\"No\")",
+        "=IF(D9>=0.9,\"Yes\",\"No\")",
+        "=IF(D10>=0.9,\"Yes\",\"No\")",
+        "=IF(D11>=0.9,\"Yes\",\"No\")"
+       ],
+       "text": [
+        "في F: Yes لو السكور 90% أو أكتر، وإلا No.",
+        "In F: Yes if the score is 90% or more, otherwise No."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "IF"
+       ],
+       "fill": "down",
+       "alt": [
+        "=IF(D2>=90%,\"Yes\",\"No\")"
+       ],
+       "ans": [
+        "No",
+        "Yes",
+        "No",
+        "No",
+        "No",
+        "Yes",
+        "No",
+        "No",
+        "Yes",
+        "No"
+       ],
+       "ansV": [
+        "Yes",
+        "No",
+        "No",
+        "Yes",
+        "No",
+        "No",
+        "No",
+        "No",
+        "Yes",
+        "No"
+       ]
+      },
+      {
+       "id": "e5b",
+       "cells": [
+        "I2"
+       ],
+       "refs": [
+        "=SUM(C2:C11)"
+       ],
+       "text": [
+        "إجمالي المكالمات.",
+        "Total calls."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "SUM"
+       ],
+       "ans": [
+        5262
+       ],
+       "ansV": [
+        5170
+       ]
+      },
+      {
+       "id": "e5c",
+       "cells": [
+        "I3"
+       ],
+       "refs": [
+        "=AVERAGE(D2:D11)"
+       ],
+       "text": [
+        "متوسط السكور.",
+        "The average score."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "AVERAGE"
+       ],
+       "ans": [
+        0.827
+       ],
+       "ansV": [
+        0.837
+       ]
+      },
+      {
+       "id": "e5d",
+       "cells": [
+        "I4"
+       ],
+       "refs": [
+        "=COUNTIF(D2:D11,\">0.8\")"
+       ],
+       "text": [
+        "كام وكيل سكوره أكبر من 80%؟",
+        "How many agents scored above 80%?"
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "COUNTIF"
+       ],
+       "ans": [
+        6
+       ],
+       "ansV": [
+        6
+       ]
+      },
+      {
+       "id": "e5e",
+       "cells": [
+        "I5"
+       ],
+       "refs": [
+        "=SUMIF(B2:B11,\"Alpha\",C2:C11)"
+       ],
+       "text": [
+        "مكالمات فريق Alpha.",
+        "Team Alpha's calls."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "SUMIF"
+       ],
+       "ans": [
+        2595
+       ],
+       "ansV": [
+        2590
+       ]
+      },
+      {
+       "id": "e5f",
+       "cells": [
+        "I6"
+       ],
+       "refs": [
+        "=COUNTIFS(B2:B11,\"Alpha\",D2:D11,\">0.8\")"
+       ],
+       "text": [
+        "كام وكيل في Alpha سكوره أكبر من 80%؟",
+        "How many Alpha agents scored above 80%?"
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "COUNTIFS"
+       ],
+       "ans": [
+        3
+       ],
+       "ansV": [
+        2
+       ]
+      },
+      {
+       "id": "e5g",
+       "cells": [
+        "I7"
+       ],
+       "refs": [
+        "=XLOOKUP(MAX(C2:C11),C2:C11,A2:A11)"
+       ],
+       "text": [
+        "اسم الوكيل صاحب أكتر مكالمات.",
+        "The name of the agent with the most calls."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "XLOOKUP",
+        "MAX"
+       ],
+       "ans": [
+        "Ali"
+       ],
+       "ansV": [
+        "Mahmoud"
+       ]
+      },
+      {
+       "id": "e5h",
+       "cells": [
+        "I9"
+       ],
+       "refs": [
+        "=XLOOKUP(I8,A2:A11,C2:C11)"
+       ],
+       "text": [
+        "مكالمات الوكيل اللي اسمه في I8.",
+        "The calls of the agent named in I8."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "XLOOKUP"
+       ],
+       "alt": [
+        "=VLOOKUP(I8,A2:C11,3,FALSE)"
+       ],
+       "ans": [
+        575
+       ],
+       "ansV": [
+        560
+       ]
+      },
+      {
+       "id": "e5i",
+       "kind": "pivot",
+       "cells": [],
+       "refs": [],
+       "text": [
+        "بـ PivotTable: إجمالي مكالمات كل فريق.",
+        "With a PivotTable: total calls per team."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [],
+       "range": "A1:E11",
+       "rows": "Team",
+       "val": "Calls",
+       "agg": "sum"
       }
      ]
     }

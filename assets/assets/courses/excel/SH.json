@@ -521,6 +521,20 @@
         "p": 120
     },
     {
+        "id": "fc6",
+        "t": "face",
+        "v": "xlglasses",
+        "e": "🤓",
+        "n": [
+            "نظارة مهندس الإكسل",
+            "Excel engineer glasses"
+        ],
+        "p": 0,
+        "ex": [
+            "ws:all"
+        ]
+    },
+    {
         "id": "nk6",
         "t": "neck",
         "v": "chain",
