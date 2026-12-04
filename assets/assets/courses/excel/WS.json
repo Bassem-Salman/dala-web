@@ -3978,12 +3978,758 @@
  ],
  "interviews": [
   {
+   "id": "N1",
+   "story": 18,
+   "icon": "🛒",
+   "title": [
+    "E1 · أول معادلاتك",
+    "E1 · First formulas"
+   ],
+   "intro": [
+    "جمع ومتوسط وتقريب وIF على فاتورة بقالة. من غير تلميحات ⏱️",
+    "Sum, average, rounding and IF on a grocery bill. No hints ⏱️"
+   ],
+   "time": 300,
+   "free": true,
+   "sheets": [
+    {
+     "id": "n1_shop",
+     "icon": "🛒",
+     "title": [
+      "حسابات البقالة",
+      "Grocery numbers"
+     ],
+     "cols": 8,
+     "rows": 9,
+     "data": {
+      "A1": "Item",
+      "B1": "Qty",
+      "C1": "Price",
+      "D1": "Total",
+      "E1": "Status",
+      "G1": "Question",
+      "H1": "Answer",
+      "G2": "Total sales",
+      "G3": "Avg price",
+      "G4": "Biggest qty",
+      "G5": "Cheapest price",
+      "G6": "Tax 14%",
+      "A2": "Tea",
+      "B2": 24,
+      "C2": 35,
+      "A3": "Sugar",
+      "B3": 40,
+      "C3": 28,
+      "A4": "Rice",
+      "B4": 15,
+      "C4": 42,
+      "A5": "Oil",
+      "B5": 12,
+      "C5": 95,
+      "A6": "Pasta",
+      "B6": 30,
+      "C6": 18,
+      "A7": "Milk",
+      "B7": 22,
+      "C7": 40,
+      "A8": "Coffee",
+      "B8": 8,
+      "C8": 160,
+      "A9": "Beans",
+      "B9": 18,
+      "C9": 30
+     },
+     "variant": {
+      "B2": 18,
+      "C2": 38,
+      "B3": 35,
+      "C3": 30,
+      "B4": 26,
+      "C4": 45,
+      "B5": 9,
+      "C5": 110,
+      "B6": 41,
+      "C6": 20,
+      "B7": 14,
+      "C7": 42,
+      "B8": 12,
+      "C8": 150,
+      "B9": 20,
+      "C9": 28
+     },
+     "fmt": {
+      "D2:D9": "int",
+      "H2:H2": "int",
+      "H3:H3": "0.00"
+     },
+     "tasks": [
+      {
+       "id": "n1a",
+       "cells": [
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "D7",
+        "D8",
+        "D9"
+       ],
+       "refs": [
+        "=B2*C2",
+        "=B3*C3",
+        "=B4*C4",
+        "=B5*C5",
+        "=B6*C6",
+        "=B7*C7",
+        "=B8*C8",
+        "=B9*C9"
+       ],
+       "text": [
+        "إجمالي كل صنف = الكمية × السعر (عمود D).",
+        "Each item's total = qty × price (column D)."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [],
+       "fill": "down",
+       "ans": [
+        840,
+        1120,
+        630,
+        1140,
+        540,
+        880,
+        1280,
+        540
+       ],
+       "ansV": [
+        684,
+        1050,
+        1170,
+        990,
+        820,
+        588,
+        1800,
+        560
+       ]
+      },
+      {
+       "id": "n1b",
+       "cells": [
+        "H2"
+       ],
+       "refs": [
+        "=SUM(D2:D9)"
+       ],
+       "text": [
+        "إجمالي المبيعات كلها.",
+        "Total sales of everything."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "SUM"
+       ],
+       "ans": [
+        6970
+       ],
+       "ansV": [
+        7662
+       ]
+      },
+      {
+       "id": "n1c",
+       "cells": [
+        "H3"
+       ],
+       "refs": [
+        "=AVERAGE(C2:C9)"
+       ],
+       "text": [
+        "متوسط سعر الصنف.",
+        "The average item price."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "AVERAGE"
+       ],
+       "ans": [
+        56
+       ],
+       "ansV": [
+        57.875
+       ]
+      },
+      {
+       "id": "n1d",
+       "cells": [
+        "H4"
+       ],
+       "refs": [
+        "=MAX(B2:B9)"
+       ],
+       "text": [
+        "أكبر كمية اتباعت.",
+        "The biggest quantity sold."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "MAX"
+       ],
+       "ans": [
+        40
+       ],
+       "ansV": [
+        41
+       ]
+      },
+      {
+       "id": "n1e",
+       "cells": [
+        "H5"
+       ],
+       "refs": [
+        "=MIN(C2:C9)"
+       ],
+       "text": [
+        "أرخص سعر.",
+        "The cheapest price."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "MIN"
+       ],
+       "ans": [
+        18
+       ],
+       "ansV": [
+        20
+       ]
+      },
+      {
+       "id": "n1f",
+       "cells": [
+        "H6"
+       ],
+       "refs": [
+        "=ROUND(H2*0.14,0)"
+       ],
+       "text": [
+        "ضريبة 14% من إجمالي المبيعات، مقرّبة لأقرب رقم صحيح.",
+        "14% tax on total sales, rounded to a whole number."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "ROUND"
+       ],
+       "alt": [
+        "=ROUND(H2*14%,0)",
+        "=ROUND(SUM(D2:D9)*0.14,0)"
+       ],
+       "ans": [
+        976
+       ],
+       "ansV": [
+        1073
+       ]
+      },
+      {
+       "id": "n1g",
+       "cells": [
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9"
+       ],
+       "refs": [
+        "=IF(B2>=20,\"Good\",\"Low\")",
+        "=IF(B3>=20,\"Good\",\"Low\")",
+        "=IF(B4>=20,\"Good\",\"Low\")",
+        "=IF(B5>=20,\"Good\",\"Low\")",
+        "=IF(B6>=20,\"Good\",\"Low\")",
+        "=IF(B7>=20,\"Good\",\"Low\")",
+        "=IF(B8>=20,\"Good\",\"Low\")",
+        "=IF(B9>=20,\"Good\",\"Low\")"
+       ],
+       "text": [
+        "لو الكمية 20 أو أكتر اكتب Good، غير كده Low (عمود E).",
+        "If the qty is 20 or more write Good, otherwise Low (column E)."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "IF"
+       ],
+       "fill": "down",
+       "ans": [
+        "Good",
+        "Good",
+        "Low",
+        "Low",
+        "Good",
+        "Good",
+        "Low",
+        "Low"
+       ],
+       "ansV": [
+        "Low",
+        "Good",
+        "Good",
+        "Low",
+        "Good",
+        "Low",
+        "Low",
+        "Good"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "N2",
+   "story": 36,
+   "icon": "🧹",
+   "title": [
+    "E2 · تنظيف النصوص",
+    "E2 · Cleaning text"
+   ],
+   "intro": [
+    "أسامي متلخبطة وأكواد: نضّف وقسّم وادمج.",
+    "Messy names and codes: clean, split and join."
+   ],
+   "time": 360,
+   "free": false,
+   "sheets": [
+    {
+     "id": "n2_text",
+     "icon": "🧹",
+     "title": [
+      "تنظيف بيانات الموظفين",
+      "Cleaning staff data"
+     ],
+     "cols": 8,
+     "rows": 9,
+     "data": {
+      "A1": "Name",
+      "B1": "Code",
+      "C1": "Clean name",
+      "D1": "City",
+      "E1": "Year",
+      "F1": "Serial",
+      "G1": "Login",
+      "H1": "Area",
+      "A2": "  ahmed SALEH",
+      "B2": "CAI-2024-0153",
+      "A3": "MONA adel ",
+      "B3": "ALX-2023-0087",
+      "A4": " karim  NABIL",
+      "B4": "GIZ-2025-0210",
+      "A5": "salma omar  ",
+      "B5": "CAI-2022-0041",
+      "A6": "YOUSSEF tarek",
+      "B6": "ASW-2024-0312",
+      "A7": "  nadeen hany ",
+      "B7": "GIZ-2023-0198",
+      "A8": "omar   fawzy",
+      "B8": "ALX-2025-0066",
+      "A9": "hoda KAMAL",
+      "B9": "CAI-2024-0275"
+     },
+     "variant": {
+      "A2": " reem NABIL ",
+      "B2": "GIZ-2021-0019",
+      "A3": "ALI hassan",
+      "B3": "CAI-2025-0402",
+      "A4": "yara  sherif ",
+      "B4": "ASW-2022-0130",
+      "A5": "  TAREK mostafa",
+      "B5": "ALX-2024-0257",
+      "A6": "nour EMAD",
+      "B6": "CAI-2023-0088",
+      "A7": " hany   samy",
+      "B7": "GIZ-2025-0311",
+      "A8": "MAHMOUD aly ",
+      "B8": "ALX-2022-0045",
+      "A9": "eman wael",
+      "B9": "CAI-2024-0199"
+     },
+     "tasks": [
+      {
+       "id": "n2a",
+       "cells": [
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9"
+       ],
+       "refs": [
+        "=PROPER(TRIM(A2))",
+        "=PROPER(TRIM(A3))",
+        "=PROPER(TRIM(A4))",
+        "=PROPER(TRIM(A5))",
+        "=PROPER(TRIM(A6))",
+        "=PROPER(TRIM(A7))",
+        "=PROPER(TRIM(A8))",
+        "=PROPER(TRIM(A9))"
+       ],
+       "text": [
+        "الاسم نضيف: من غير مسافات زيادة، وأول حرف كابيتال في كل كلمة.",
+        "A clean name: no extra spaces, and each word capitalised."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "PROPER",
+        "TRIM"
+       ],
+       "fill": "down",
+       "ans": [
+        "Ahmed Saleh",
+        "Mona Adel",
+        "Karim Nabil",
+        "Salma Omar",
+        "Youssef Tarek",
+        "Nadeen Hany",
+        "Omar Fawzy",
+        "Hoda Kamal"
+       ],
+       "ansV": [
+        "Reem Nabil",
+        "Ali Hassan",
+        "Yara Sherif",
+        "Tarek Mostafa",
+        "Nour Emad",
+        "Hany Samy",
+        "Mahmoud Aly",
+        "Eman Wael"
+       ]
+      },
+      {
+       "id": "n2b",
+       "cells": [
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "D7",
+        "D8",
+        "D9"
+       ],
+       "refs": [
+        "=LEFT(B2,3)",
+        "=LEFT(B3,3)",
+        "=LEFT(B4,3)",
+        "=LEFT(B5,3)",
+        "=LEFT(B6,3)",
+        "=LEFT(B7,3)",
+        "=LEFT(B8,3)",
+        "=LEFT(B9,3)"
+       ],
+       "text": [
+        "كود المدينة = أول 3 حروف من الكود.",
+        "The city code = the first 3 letters of the code."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "LEFT"
+       ],
+       "fill": "down",
+       "ans": [
+        "CAI",
+        "ALX",
+        "GIZ",
+        "CAI",
+        "ASW",
+        "GIZ",
+        "ALX",
+        "CAI"
+       ],
+       "ansV": [
+        "GIZ",
+        "CAI",
+        "ASW",
+        "ALX",
+        "CAI",
+        "GIZ",
+        "ALX",
+        "CAI"
+       ]
+      },
+      {
+       "id": "n2c",
+       "cells": [
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9"
+       ],
+       "refs": [
+        "=MID(B2,5,4)",
+        "=MID(B3,5,4)",
+        "=MID(B4,5,4)",
+        "=MID(B5,5,4)",
+        "=MID(B6,5,4)",
+        "=MID(B7,5,4)",
+        "=MID(B8,5,4)",
+        "=MID(B9,5,4)"
+       ],
+       "text": [
+        "السنة = 4 أرقام تبدأ من الحرف الخامس.",
+        "The year = 4 digits starting at the 5th character."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "MID"
+       ],
+       "fill": "down",
+       "ans": [
+        "2024",
+        "2023",
+        "2025",
+        "2022",
+        "2024",
+        "2023",
+        "2025",
+        "2024"
+       ],
+       "ansV": [
+        "2021",
+        "2025",
+        "2022",
+        "2024",
+        "2023",
+        "2025",
+        "2022",
+        "2024"
+       ]
+      },
+      {
+       "id": "n2d",
+       "cells": [
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9"
+       ],
+       "refs": [
+        "=RIGHT(B2,4)",
+        "=RIGHT(B3,4)",
+        "=RIGHT(B4,4)",
+        "=RIGHT(B5,4)",
+        "=RIGHT(B6,4)",
+        "=RIGHT(B7,4)",
+        "=RIGHT(B8,4)",
+        "=RIGHT(B9,4)"
+       ],
+       "text": [
+        "الرقم المسلسل = آخر 4 أرقام.",
+        "The serial = the last 4 digits."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "RIGHT"
+       ],
+       "fill": "down",
+       "ans": [
+        "0153",
+        "0087",
+        "0210",
+        "0041",
+        "0312",
+        "0198",
+        "0066",
+        "0275"
+       ],
+       "ansV": [
+        "0019",
+        "0402",
+        "0130",
+        "0257",
+        "0088",
+        "0311",
+        "0045",
+        "0199"
+       ]
+      },
+      {
+       "id": "n2e",
+       "cells": [
+        "G2",
+        "G3",
+        "G4",
+        "G5",
+        "G6",
+        "G7",
+        "G8",
+        "G9"
+       ],
+       "refs": [
+        "=LOWER(LEFT(TRIM(A2),3))&RIGHT(B2,4)",
+        "=LOWER(LEFT(TRIM(A3),3))&RIGHT(B3,4)",
+        "=LOWER(LEFT(TRIM(A4),3))&RIGHT(B4,4)",
+        "=LOWER(LEFT(TRIM(A5),3))&RIGHT(B5,4)",
+        "=LOWER(LEFT(TRIM(A6),3))&RIGHT(B6,4)",
+        "=LOWER(LEFT(TRIM(A7),3))&RIGHT(B7,4)",
+        "=LOWER(LEFT(TRIM(A8),3))&RIGHT(B8,4)",
+        "=LOWER(LEFT(TRIM(A9),3))&RIGHT(B9,4)"
+       ],
+       "text": [
+        "اللوجين = أول 3 حروف من الاسم (سمول) وبعدهم آخر 4 أرقام من الكود، زي ahm0153.",
+        "The login = the first 3 letters of the name (lowercase) then the last 4 digits of the code, like ahm0153."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "LOWER",
+        "LEFT",
+        "TRIM",
+        "RIGHT"
+       ],
+       "fill": "down",
+       "alt": [
+        "=LOWER(LEFT(TRIM(A2),3)&RIGHT(B2,4))"
+       ],
+       "ans": [
+        "ahm0153",
+        "mon0087",
+        "kar0210",
+        "sal0041",
+        "you0312",
+        "nad0198",
+        "oma0066",
+        "hod0275"
+       ],
+       "ansV": [
+        "ree0019",
+        "ali0402",
+        "yar0130",
+        "tar0257",
+        "nou0088",
+        "han0311",
+        "mah0045",
+        "ema0199"
+       ]
+      },
+      {
+       "id": "n2f",
+       "cells": [
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "H6",
+        "H7",
+        "H8",
+        "H9"
+       ],
+       "refs": [
+        "=IF(OR(LEFT(B2,3)=\"CAI\",LEFT(B2,3)=\"GIZ\"),\"Greater Cairo\",\"Outside\")",
+        "=IF(OR(LEFT(B3,3)=\"CAI\",LEFT(B3,3)=\"GIZ\"),\"Greater Cairo\",\"Outside\")",
+        "=IF(OR(LEFT(B4,3)=\"CAI\",LEFT(B4,3)=\"GIZ\"),\"Greater Cairo\",\"Outside\")",
+        "=IF(OR(LEFT(B5,3)=\"CAI\",LEFT(B5,3)=\"GIZ\"),\"Greater Cairo\",\"Outside\")",
+        "=IF(OR(LEFT(B6,3)=\"CAI\",LEFT(B6,3)=\"GIZ\"),\"Greater Cairo\",\"Outside\")",
+        "=IF(OR(LEFT(B7,3)=\"CAI\",LEFT(B7,3)=\"GIZ\"),\"Greater Cairo\",\"Outside\")",
+        "=IF(OR(LEFT(B8,3)=\"CAI\",LEFT(B8,3)=\"GIZ\"),\"Greater Cairo\",\"Outside\")",
+        "=IF(OR(LEFT(B9,3)=\"CAI\",LEFT(B9,3)=\"GIZ\"),\"Greater Cairo\",\"Outside\")"
+       ],
+       "text": [
+        "لو المدينة CAI أو GIZ اكتب Greater Cairo، غير كده Outside.",
+        "If the city is CAI or GIZ write Greater Cairo, otherwise Outside."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "IF",
+        "OR"
+       ],
+       "fill": "down",
+       "alt": [
+        "=IF(OR(D2=\"CAI\",D2=\"GIZ\"),\"Greater Cairo\",\"Outside\")"
+       ],
+       "ans": [
+        "Greater Cairo",
+        "Outside",
+        "Greater Cairo",
+        "Greater Cairo",
+        "Outside",
+        "Greater Cairo",
+        "Outside",
+        "Greater Cairo"
+       ],
+       "ansV": [
+        "Greater Cairo",
+        "Greater Cairo",
+        "Outside",
+        "Outside",
+        "Greater Cairo",
+        "Greater Cairo",
+        "Outside",
+        "Greater Cairo"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "E1",
    "story": 53,
    "icon": "📋",
    "title": [
-    "E1 · المعادلات الأساسية",
-    "E1 · Basic formulas"
+    "E3 · المعادلات الأساسية",
+    "E3 · Basic formulas"
    ],
    "intro": [
     "أسئلة بتتسأل في أي إنترفيو: عدد ومتوسط ومجموع بشرط. من غير تلميحات ⏱️",
@@ -4295,8 +5041,8 @@
    "story": 53,
    "icon": "🎧",
    "title": [
-    "E2 · الكول سنتر",
-    "E2 · Call center"
+    "E4 · الكول سنتر",
+    "E4 · Call center"
    ],
    "intro": [
     "شيت مكالمات حقيقي الشكل: إجماليات وترتيب وأحسن وكيل.",
@@ -4692,8 +5438,8 @@
    "story": 53,
    "icon": "🔎",
    "title": [
-    "E3 · البحث",
-    "E3 · Lookup"
+    "E5 · البحث",
+    "E5 · Lookup"
    ],
    "intro": [
     "دليل موظفين: هات البيانات بالاسم، وخلي بالك من الاسم اللي مش موجود 😉",
@@ -4983,8 +5729,8 @@
    "story": 71,
    "icon": "✂️",
    "title": [
-    "E4 · النصوص",
-    "E4 · Text"
+    "E6 · النصوص",
+    "E6 · Text"
    ],
    "intro": [
     "فصل الاسم الكامل لأجزاء ودمجه تاني.",
@@ -5326,12 +6072,12 @@
    "story": 71,
    "icon": "🎓",
    "title": [
-    "E5 · الشامل",
-    "E5 · The final"
+    "E7 · الشامل",
+    "E7 · The final"
    ],
    "intro": [
-    "8 أسئلة من كل اللي فات. لو نجحت يبقى انت جاهز للإنترفيو 🎓",
-    "8 questions from everything before. Pass it and you are interview-ready 🎓"
+    "9 أسئلة من كل اللي فات، وبتتغيّر كل مرة. لو نجحت يبقى انت جاهز للإنترفيو 🎓",
+    "9 questions from everything before, different every time. Pass it and you are interview-ready 🎓"
    ],
    "time": 600,
    "free": false,
@@ -5351,18 +6097,18 @@
       "C1": "Calls",
       "D1": "Score",
       "E1": "Hours",
-      "F1": "Star?",
+      "F1": "Check",
       "H1": "Question",
       "I1": "Answer",
-      "H2": "Total calls",
-      "H3": "Avg score",
-      "H4": "Score > 80%",
-      "H5": "Alpha calls",
-      "H6": "Alpha > 80%",
-      "H7": "Top agent",
+      "H2": "Q2",
+      "H3": "Q3",
+      "H4": "Q4",
+      "H5": "Q5",
+      "H6": "Q6",
+      "H7": "Q7",
       "H8": "Agent",
       "I8": "Reem",
-      "H9": "Their calls",
+      "H9": "Q8",
       "A2": "Saeed",
       "B2": "Alpha",
       "C2": 512,
@@ -5456,6 +6202,7 @@
       "D11": 0.8,
       "E11": 171
      },
+     "bank": true,
      "fmt": {
       "D2:D11": "pct",
       "I3:I3": "pct"
@@ -5488,8 +6235,8 @@
         "=IF(D11>=0.9,\"Yes\",\"No\")"
        ],
        "text": [
-        "في F: Yes لو السكور 90% أو أكتر، وإلا No.",
-        "In F: Yes if the score is 90% or more, otherwise No."
+        "Q1 · في F: Yes لو السكور 90% أو أكتر، وإلا No.",
+        "Q1 · In F: Yes if the score is 90% or more, otherwise No."
        ],
        "hint": [
         "",
@@ -5502,6 +6249,7 @@
        "alt": [
         "=IF(D2>=90%,\"Yes\",\"No\")"
        ],
+       "topic": 1,
        "ans": [
         "No",
         "Yes",
@@ -5525,6 +6273,70 @@
         "No",
         "Yes",
         "No"
+       ]
+      },
+      {
+       "id": "e5a2",
+       "cells": [
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        "F11"
+       ],
+       "refs": [
+        "=IF(C2>=550,\"High\",\"Normal\")",
+        "=IF(C3>=550,\"High\",\"Normal\")",
+        "=IF(C4>=550,\"High\",\"Normal\")",
+        "=IF(C5>=550,\"High\",\"Normal\")",
+        "=IF(C6>=550,\"High\",\"Normal\")",
+        "=IF(C7>=550,\"High\",\"Normal\")",
+        "=IF(C8>=550,\"High\",\"Normal\")",
+        "=IF(C9>=550,\"High\",\"Normal\")",
+        "=IF(C10>=550,\"High\",\"Normal\")",
+        "=IF(C11>=550,\"High\",\"Normal\")"
+       ],
+       "text": [
+        "Q1 · في F: High لو المكالمات 550 أو أكتر، وإلا Normal.",
+        "Q1 · In F: High if calls are 550 or more, otherwise Normal."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "IF"
+       ],
+       "fill": "down",
+       "topic": 1,
+       "ans": [
+        "Normal",
+        "High",
+        "Normal",
+        "Normal",
+        "Normal",
+        "High",
+        "High",
+        "Normal",
+        "Normal",
+        "Normal"
+       ],
+       "ansV": [
+        "Normal",
+        "Normal",
+        "High",
+        "Normal",
+        "Normal",
+        "High",
+        "Normal",
+        "Normal",
+        "Normal",
+        "Normal"
        ]
       },
       {
@@ -5536,8 +6348,8 @@
         "=SUM(C2:C11)"
        ],
        "text": [
-        "إجمالي المكالمات.",
-        "Total calls."
+        "Q2 · إجمالي المكالمات.",
+        "Q2 · Total calls."
        ],
        "hint": [
         "",
@@ -5546,11 +6358,39 @@
        "funcs": [
         "SUM"
        ],
+       "topic": 2,
        "ans": [
         5262
        ],
        "ansV": [
         5170
+       ]
+      },
+      {
+       "id": "e5b2",
+       "cells": [
+        "I2"
+       ],
+       "refs": [
+        "=SUM(E2:E11)"
+       ],
+       "text": [
+        "Q2 · إجمالي ساعات الشغل.",
+        "Q2 · Total working hours."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "SUM"
+       ],
+       "topic": 2,
+       "ans": [
+        1664
+       ],
+       "ansV": [
+        1666
        ]
       },
       {
@@ -5562,8 +6402,8 @@
         "=AVERAGE(D2:D11)"
        ],
        "text": [
-        "متوسط السكور.",
-        "The average score."
+        "Q3 · متوسط السكور.",
+        "Q3 · The average score."
        ],
        "hint": [
         "",
@@ -5572,11 +6412,42 @@
        "funcs": [
         "AVERAGE"
        ],
+       "topic": 3,
        "ans": [
         0.827
        ],
        "ansV": [
         0.837
+       ]
+      },
+      {
+       "id": "e5c2",
+       "cells": [
+        "I3"
+       ],
+       "refs": [
+        "=MIN(D2:D11)"
+       ],
+       "text": [
+        "Q3 · أقل سكور.",
+        "Q3 · The lowest score."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "MIN"
+       ],
+       "alt": [
+        "=SMALL(D2:D11,1)"
+       ],
+       "topic": 3,
+       "ans": [
+        0.7
+       ],
+       "ansV": [
+        0.72
        ]
       },
       {
@@ -5588,8 +6459,8 @@
         "=COUNTIF(D2:D11,\">0.8\")"
        ],
        "text": [
-        "كام وكيل سكوره أكبر من 80%؟",
-        "How many agents scored above 80%?"
+        "Q4 · كام وكيل سكوره أكبر من 80%؟",
+        "Q4 · How many agents scored above 80%?"
        ],
        "hint": [
         "",
@@ -5598,11 +6469,39 @@
        "funcs": [
         "COUNTIF"
        ],
+       "topic": 4,
        "ans": [
         6
        ],
        "ansV": [
         6
+       ]
+      },
+      {
+       "id": "e5d2",
+       "cells": [
+        "I4"
+       ],
+       "refs": [
+        "=COUNTIF(E2:E11,\">=170\")"
+       ],
+       "text": [
+        "Q4 · كام وكيل اشتغل 170 ساعة أو أكتر؟",
+        "Q4 · How many agents worked 170 hours or more?"
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "COUNTIF"
+       ],
+       "topic": 4,
+       "ans": [
+        5
+       ],
+       "ansV": [
+        4
        ]
       },
       {
@@ -5614,8 +6513,8 @@
         "=SUMIF(B2:B11,\"Alpha\",C2:C11)"
        ],
        "text": [
-        "مكالمات فريق Alpha.",
-        "Team Alpha's calls."
+        "Q5 · مكالمات فريق Alpha.",
+        "Q5 · Team Alpha's calls."
        ],
        "hint": [
         "",
@@ -5624,11 +6523,39 @@
        "funcs": [
         "SUMIF"
        ],
+       "topic": 5,
        "ans": [
         2595
        ],
        "ansV": [
         2590
+       ]
+      },
+      {
+       "id": "e5e2",
+       "cells": [
+        "I5"
+       ],
+       "refs": [
+        "=SUMIF(B2:B11,\"Beta\",E2:E11)"
+       ],
+       "text": [
+        "Q5 · ساعات فريق Beta.",
+        "Q5 · Team Beta's hours."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "SUMIF"
+       ],
+       "topic": 5,
+       "ans": [
+        834
+       ],
+       "ansV": [
+        826
        ]
       },
       {
@@ -5640,8 +6567,8 @@
         "=COUNTIFS(B2:B11,\"Alpha\",D2:D11,\">0.8\")"
        ],
        "text": [
-        "كام وكيل في Alpha سكوره أكبر من 80%؟",
-        "How many Alpha agents scored above 80%?"
+        "Q6 · كام وكيل في Alpha سكوره أكبر من 80%؟",
+        "Q6 · How many Alpha agents scored above 80%?"
        ],
        "hint": [
         "",
@@ -5650,6 +6577,34 @@
        "funcs": [
         "COUNTIFS"
        ],
+       "topic": 6,
+       "ans": [
+        3
+       ],
+       "ansV": [
+        2
+       ]
+      },
+      {
+       "id": "e5f2",
+       "cells": [
+        "I6"
+       ],
+       "refs": [
+        "=COUNTIFS(B2:B11,\"Beta\",C2:C11,\">500\")"
+       ],
+       "text": [
+        "Q6 · كام وكيل في Beta مكالماته أكتر من 500؟",
+        "Q6 · How many Beta agents made more than 500 calls?"
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "COUNTIFS"
+       ],
+       "topic": 6,
        "ans": [
         3
        ],
@@ -5666,8 +6621,8 @@
         "=XLOOKUP(MAX(C2:C11),C2:C11,A2:A11)"
        ],
        "text": [
-        "اسم الوكيل صاحب أكتر مكالمات.",
-        "The name of the agent with the most calls."
+        "Q7 · اسم الوكيل صاحب أكتر مكالمات.",
+        "Q7 · The name of the agent with the most calls."
        ],
        "hint": [
         "",
@@ -5677,11 +6632,40 @@
         "XLOOKUP",
         "MAX"
        ],
+       "topic": 7,
        "ans": [
         "Ali"
        ],
        "ansV": [
         "Mahmoud"
+       ]
+      },
+      {
+       "id": "e5g2",
+       "cells": [
+        "I7"
+       ],
+       "refs": [
+        "=XLOOKUP(MAX(D2:D11),D2:D11,A2:A11)"
+       ],
+       "text": [
+        "Q7 · اسم الوكيل صاحب أعلى سكور.",
+        "Q7 · The name of the agent with the top score."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "XLOOKUP",
+        "MAX"
+       ],
+       "topic": 7,
+       "ans": [
+        "Reem"
+       ],
+       "ansV": [
+        "Omar"
        ]
       },
       {
@@ -5693,8 +6677,8 @@
         "=XLOOKUP(I8,A2:A11,C2:C11)"
        ],
        "text": [
-        "مكالمات الوكيل اللي اسمه في I8.",
-        "The calls of the agent named in I8."
+        "Q8 · مكالمات الوكيل اللي اسمه في I8.",
+        "Q8 · The calls of the agent named in I8."
        ],
        "hint": [
         "",
@@ -5706,6 +6690,7 @@
        "alt": [
         "=VLOOKUP(I8,A2:C11,3,FALSE)"
        ],
+       "topic": 8,
        "ans": [
         575
        ],
@@ -5714,13 +6699,43 @@
        ]
       },
       {
+       "id": "e5h2",
+       "cells": [
+        "I9"
+       ],
+       "refs": [
+        "=XLOOKUP(I8,A2:A11,B2:B11)"
+       ],
+       "text": [
+        "Q8 · فريق الوكيل اللي اسمه في I8.",
+        "Q8 · The team of the agent named in I8."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "XLOOKUP"
+       ],
+       "alt": [
+        "=VLOOKUP(I8,A2:B11,2,FALSE)"
+       ],
+       "topic": 8,
+       "ans": [
+        "Beta"
+       ],
+       "ansV": [
+        "Alpha"
+       ]
+      },
+      {
        "id": "e5i",
        "kind": "pivot",
        "cells": [],
        "refs": [],
        "text": [
-        "بـ PivotTable: إجمالي مكالمات كل فريق.",
-        "With a PivotTable: total calls per team."
+        "Q9 · بـ PivotTable: إجمالي مكالمات كل فريق.",
+        "Q9 · With a PivotTable: total calls per team."
        ],
        "hint": [
         "",
@@ -5730,7 +6745,746 @@
        "range": "A1:E11",
        "rows": "Team",
        "val": "Calls",
-       "agg": "sum"
+       "agg": "sum",
+       "topic": 9
+      },
+      {
+       "id": "e5i2",
+       "kind": "pivot",
+       "cells": [],
+       "refs": [],
+       "text": [
+        "Q9 · بـ PivotTable: عدد الوكلاء في كل فريق.",
+        "Q9 · With a PivotTable: the number of agents in each team."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [],
+       "range": "A1:E11",
+       "rows": "Team",
+       "val": "Agent",
+       "agg": "count",
+       "topic": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "N5",
+   "story": 89,
+   "icon": "🧠",
+   "title": [
+    "E8 · المعادلات الذكية",
+    "E8 · Smart formulas"
+   ],
+   "intro": [
+    "IFS وUNIQUE وINDEX/MATCH وFILTER على شيت مخزن.",
+    "IFS, UNIQUE, INDEX/MATCH and FILTER on a stock sheet."
+   ],
+   "time": 480,
+   "free": false,
+   "sheets": [
+    {
+     "id": "n5_smart",
+     "icon": "🧠",
+     "title": [
+      "مخزن بمعادلات ذكية",
+      "A smart stock sheet"
+     ],
+     "cols": 9,
+     "rows": 24,
+     "data": {
+      "A1": "Item",
+      "B1": "Category",
+      "C1": "Stock",
+      "D1": "Price",
+      "E1": "Level",
+      "F1": "Categories",
+      "H1": "Item",
+      "I1": "Coffee",
+      "H2": "Price",
+      "H4": "Category",
+      "I4": "Food",
+      "H5": "Its stock",
+      "A13": "Below 20",
+      "A2": "Tea",
+      "B2": "Drinks",
+      "C2": 45,
+      "D2": 35,
+      "A3": "Juice",
+      "B3": "Drinks",
+      "C3": 12,
+      "D3": 20,
+      "A4": "Rice",
+      "B4": "Food",
+      "C4": 60,
+      "D4": 42,
+      "A5": "Pasta",
+      "B5": "Food",
+      "C5": 8,
+      "D5": 18,
+      "A6": "Soap",
+      "B6": "Cleaning",
+      "C6": 25,
+      "D6": 15,
+      "A7": "Coffee",
+      "B7": "Drinks",
+      "C7": 5,
+      "D7": 160,
+      "A8": "Beans",
+      "B8": "Food",
+      "C8": 33,
+      "D8": 30,
+      "A9": "Bleach",
+      "B9": "Cleaning",
+      "C9": 14,
+      "D9": 22,
+      "A10": "Milk",
+      "B10": "Drinks",
+      "C10": 52,
+      "D10": 40,
+      "A11": "Oil",
+      "B11": "Food",
+      "C11": 17,
+      "D11": 95
+     },
+     "variant": {
+      "I1": "Milk",
+      "I4": "Drinks",
+      "C2": 18,
+      "D2": 38,
+      "C3": 40,
+      "D3": 22,
+      "C4": 9,
+      "D4": 45,
+      "C5": 55,
+      "D5": 20,
+      "C6": 6,
+      "D6": 16,
+      "C7": 30,
+      "D7": 150,
+      "C8": 12,
+      "D8": 28,
+      "C9": 48,
+      "D9": 25,
+      "C10": 15,
+      "D10": 42,
+      "C11": 70,
+      "D11": 99
+     },
+     "tasks": [
+      {
+       "id": "n5a",
+       "cells": [
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "E11"
+       ],
+       "refs": [
+        "=IFS(C2<10,\"Critical\",C2<20,\"Low\",TRUE,\"OK\")",
+        "=IFS(C3<10,\"Critical\",C3<20,\"Low\",TRUE,\"OK\")",
+        "=IFS(C4<10,\"Critical\",C4<20,\"Low\",TRUE,\"OK\")",
+        "=IFS(C5<10,\"Critical\",C5<20,\"Low\",TRUE,\"OK\")",
+        "=IFS(C6<10,\"Critical\",C6<20,\"Low\",TRUE,\"OK\")",
+        "=IFS(C7<10,\"Critical\",C7<20,\"Low\",TRUE,\"OK\")",
+        "=IFS(C8<10,\"Critical\",C8<20,\"Low\",TRUE,\"OK\")",
+        "=IFS(C9<10,\"Critical\",C9<20,\"Low\",TRUE,\"OK\")",
+        "=IFS(C10<10,\"Critical\",C10<20,\"Low\",TRUE,\"OK\")",
+        "=IFS(C11<10,\"Critical\",C11<20,\"Low\",TRUE,\"OK\")"
+       ],
+       "text": [
+        "حالة المخزون: أقل من 10 Critical، أقل من 20 Low، غير كده OK.",
+        "Stock level: under 10 Critical, under 20 Low, otherwise OK."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "IFS"
+       ],
+       "fill": "down",
+       "alt": [
+        "=IF(C2<10,\"Critical\",IF(C2<20,\"Low\",\"OK\"))"
+       ],
+       "ans": [
+        "OK",
+        "Low",
+        "OK",
+        "Critical",
+        "OK",
+        "Critical",
+        "OK",
+        "Low",
+        "OK",
+        "Low"
+       ],
+       "ansV": [
+        "Low",
+        "OK",
+        "Critical",
+        "OK",
+        "Critical",
+        "OK",
+        "Low",
+        "OK",
+        "Low",
+        "OK"
+       ]
+      },
+      {
+       "id": "n5b",
+       "cells": [
+        "F2"
+       ],
+       "refs": [
+        "=UNIQUE(B2:B11)"
+       ],
+       "text": [
+        "في F2: قايمة الأقسام من غير تكرار.",
+        "In F2: the list of categories without repeats."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "UNIQUE"
+       ],
+       "spill": true,
+       "ans": [
+        [
+         [
+          "Drinks"
+         ],
+         [
+          "Food"
+         ],
+         [
+          "Cleaning"
+         ]
+        ]
+       ],
+       "ansV": [
+        [
+         [
+          "Drinks"
+         ],
+         [
+          "Food"
+         ],
+         [
+          "Cleaning"
+         ]
+        ]
+       ]
+      },
+      {
+       "id": "n5c",
+       "cells": [
+        "I2"
+       ],
+       "refs": [
+        "=INDEX(D2:D11,MATCH(I1,A2:A11,0))"
+       ],
+       "text": [
+        "سعر الصنف المكتوب في I1.",
+        "The price of the item written in I1."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "INDEX",
+        "MATCH"
+       ],
+       "alt": [
+        "=XLOOKUP(I1,A2:A11,D2:D11)",
+        "=VLOOKUP(I1,A2:D11,4,FALSE)"
+       ],
+       "ans": [
+        160
+       ],
+       "ansV": [
+        42
+       ]
+      },
+      {
+       "id": "n5d",
+       "cells": [
+        "I5"
+       ],
+       "refs": [
+        "=SUM(FILTER(C2:C11,B2:B11=I4))"
+       ],
+       "text": [
+        "مجموع مخزون القسم المكتوب في I4.",
+        "The total stock of the category written in I4."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "SUM",
+        "FILTER"
+       ],
+       "alt": [
+        "=SUMIF(B2:B11,I4,C2:C11)"
+       ],
+       "ans": [
+        118
+       ],
+       "ansV": [
+        103
+       ]
+      },
+      {
+       "id": "n5e",
+       "cells": [
+        "A14"
+       ],
+       "refs": [
+        "=SORT(FILTER(A2:C11,C2:C11<20),3,1)"
+       ],
+       "text": [
+        "في A14: الأصناف اللي مخزونها أقل من 20 (الصنف والقسم والمخزون)، من الأقل للأكتر.",
+        "In A14: items with stock under 20 (item, category, stock), lowest first."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "SORT",
+        "FILTER"
+       ],
+       "spill": true,
+       "ans": [
+        [
+         [
+          "Coffee",
+          "Drinks",
+          5
+         ],
+         [
+          "Pasta",
+          "Food",
+          8
+         ],
+         [
+          "Juice",
+          "Drinks",
+          12
+         ],
+         [
+          "Bleach",
+          "Cleaning",
+          14
+         ],
+         [
+          "Oil",
+          "Food",
+          17
+         ]
+        ]
+       ],
+       "ansV": [
+        [
+         [
+          "Soap",
+          "Cleaning",
+          6
+         ],
+         [
+          "Rice",
+          "Food",
+          9
+         ],
+         [
+          "Beans",
+          "Food",
+          12
+         ],
+         [
+          "Milk",
+          "Drinks",
+          15
+         ],
+         [
+          "Tea",
+          "Drinks",
+          18
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "N6",
+   "story": 112,
+   "icon": "🚀",
+   "title": [
+    "E9 · الدوال الحديثة",
+    "E9 · Modern functions"
+   ],
+   "intro": [
+    "XMATCH وTEXTSPLIT وTAKE وFILTER وأيام الشغل.",
+    "XMATCH, TEXTSPLIT, TAKE, FILTER and working days."
+   ],
+   "time": 480,
+   "free": false,
+   "sheets": [
+    {
+     "id": "n6_modern",
+     "icon": "🚀",
+     "title": [
+      "تقرير بالدوال الحديثة",
+      "A report with modern functions"
+     ],
+     "cols": 9,
+     "rows": 22,
+     "data": {
+      "A1": "Order",
+      "B1": "Date",
+      "C1": "Seller",
+      "D1": "Amount",
+      "F1": "Seller",
+      "G1": "Hoda",
+      "F2": "First order #",
+      "F3": "Last order #",
+      "F4": "Work days",
+      "F6": "Code",
+      "G6": "CAI-2026-0042",
+      "F7": "Parts",
+      "A13": "Top 3",
+      "F13": "Seller orders",
+      "A2": "O-101",
+      "B2": 46266,
+      "C2": "Hoda",
+      "D2": 1200,
+      "A3": "O-102",
+      "B3": 46268,
+      "C3": "Omar",
+      "D3": 850,
+      "A4": "O-103",
+      "B4": 46272,
+      "C4": "Reem",
+      "D4": 2300,
+      "A5": "O-104",
+      "B5": 46273,
+      "C5": "Hoda",
+      "D5": 640,
+      "A6": "O-105",
+      "B6": 46275,
+      "C6": "Ali",
+      "D6": 1750,
+      "A7": "O-106",
+      "B7": 46279,
+      "C7": "Omar",
+      "D7": 980,
+      "A8": "O-107",
+      "B8": 46280,
+      "C8": "Reem",
+      "D8": 410,
+      "A9": "O-108",
+      "B9": 46282,
+      "C9": "Hoda",
+      "D9": 1500,
+      "A10": "O-109",
+      "B10": 46286,
+      "C10": "Ali",
+      "D10": 2100,
+      "A11": "O-110",
+      "B11": 46289,
+      "C11": "Omar",
+      "D11": 760
+     },
+     "variant": {
+      "G1": "Omar",
+      "G6": "ALX-2025-0310",
+      "B2": 46299,
+      "C2": "Omar",
+      "D2": 900,
+      "B3": 46300,
+      "C3": "Reem",
+      "D3": 1650,
+      "B4": 46302,
+      "C4": "Hoda",
+      "D4": 720,
+      "B5": 46306,
+      "C5": "Ali",
+      "D5": 2400,
+      "B6": 46307,
+      "C6": "Omar",
+      "D6": 1300,
+      "B7": 46309,
+      "C7": "Hoda",
+      "D7": 560,
+      "B8": 46313,
+      "C8": "Reem",
+      "D8": 1980,
+      "B9": 46314,
+      "C9": "Ali",
+      "D9": 870,
+      "B10": 46320,
+      "C10": "Omar",
+      "D10": 1420,
+      "B11": 46323,
+      "C11": "Hoda",
+      "D11": 1100
+     },
+     "fmt": {
+      "B2:B11": "date",
+      "D2:D11": "int",
+      "B14:B16": "int",
+      "G14:G22": "int"
+     },
+     "tasks": [
+      {
+       "id": "n6a",
+       "cells": [
+        "G2"
+       ],
+       "refs": [
+        "=XMATCH(G1,C2:C11)"
+       ],
+       "text": [
+        "البيّاع اللي في G1 ظهر أول مرة في مكان رقم كام؟",
+        "Where does the seller in G1 first appear (position)?"
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "XMATCH"
+       ],
+       "alt": [
+        "=MATCH(G1,C2:C11,0)"
+       ],
+       "ans": [
+        1
+       ],
+       "ansV": [
+        1
+       ]
+      },
+      {
+       "id": "n6b",
+       "cells": [
+        "G3"
+       ],
+       "refs": [
+        "=XMATCH(G1,C2:C11,0,-1)"
+       ],
+       "text": [
+        "وآخر مرة ظهر فيها؟",
+        "And where does he appear last?"
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "XMATCH"
+       ],
+       "ans": [
+        8
+       ],
+       "ansV": [
+        9
+       ]
+      },
+      {
+       "id": "n6c",
+       "cells": [
+        "G4"
+       ],
+       "refs": [
+        "=NETWORKDAYS.INTL(B2,B11,7)"
+       ],
+       "text": [
+        "عدد أيام الشغل من أول طلب لآخر طلب (الإجازة الجمعة والسبت).",
+        "Working days from the first order to the last (Friday and Saturday off)."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "NETWORKDAYS.INTL"
+       ],
+       "alt": [
+        "=NETWORKDAYS.INTL(MIN(B2:B11),MAX(B2:B11),7)"
+       ],
+       "ans": [
+        18
+       ],
+       "ansV": [
+        19
+       ]
+      },
+      {
+       "id": "n6d",
+       "cells": [
+        "G7"
+       ],
+       "refs": [
+        "=TEXTSPLIT(G6,\"-\")"
+       ],
+       "text": [
+        "في G7: قسّم الكود اللي في G6 عند كل «-».",
+        "In G7: split the code in G6 at every \"-\"."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "TEXTSPLIT"
+       ],
+       "spill": true,
+       "ans": [
+        [
+         [
+          "CAI",
+          "2026",
+          "0042"
+         ]
+        ]
+       ],
+       "ansV": [
+        [
+         [
+          "ALX",
+          "2025",
+          "0310"
+         ]
+        ]
+       ]
+      },
+      {
+       "id": "n6e",
+       "cells": [
+        "A14"
+       ],
+       "refs": [
+        "=TAKE(SORTBY(C2:D11,D2:D11,-1),3)"
+       ],
+       "text": [
+        "في A14: أعلى 3 طلبات (البيّاع والمبلغ) من الأكبر.",
+        "In A14: the top 3 orders (seller and amount), biggest first."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "TAKE",
+        "SORTBY"
+       ],
+       "spill": true,
+       "ans": [
+        [
+         [
+          "Reem",
+          2300
+         ],
+         [
+          "Ali",
+          2100
+         ],
+         [
+          "Ali",
+          1750
+         ]
+        ]
+       ],
+       "ansV": [
+        [
+         [
+          "Ali",
+          2400
+         ],
+         [
+          "Reem",
+          1980
+         ],
+         [
+          "Reem",
+          1650
+         ]
+        ]
+       ]
+      },
+      {
+       "id": "n6f",
+       "cells": [
+        "F14"
+       ],
+       "refs": [
+        "=CHOOSECOLS(FILTER(A2:D11,C2:C11=G1),1,4)"
+       ],
+       "text": [
+        "في F14: طلبات البيّاع اللي في G1 (رقم الطلب والمبلغ بس).",
+        "In F14: the orders of the seller in G1 (order number and amount only)."
+       ],
+       "hint": [
+        "",
+        ""
+       ],
+       "funcs": [
+        "CHOOSECOLS",
+        "FILTER"
+       ],
+       "spill": true,
+       "ans": [
+        [
+         [
+          "O-101",
+          1200
+         ],
+         [
+          "O-104",
+          640
+         ],
+         [
+          "O-108",
+          1500
+         ]
+        ]
+       ],
+       "ansV": [
+        [
+         [
+          "O-101",
+          900
+         ],
+         [
+          "O-105",
+          1300
+         ],
+         [
+          "O-109",
+          1420
+         ]
+        ]
+       ]
       }
      ]
     }

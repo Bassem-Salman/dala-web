@@ -5,16 +5,18 @@
     37,
     54,
     72,
-    90
+    90,
+    113
   ],
-  "total_lessons": 113,
+  "total_lessons": 135,
   "nova_stage_at_completed_lessons": [
     19,
     37,
     54,
     72,
     90,
-    113
+    113,
+    135
   ],
   "note": "Nova stage 2/3/4 unlocks when completed lessons >= these numbers. Compute from lessons.json, do not hard-code.",
   "level_names": [
@@ -59,6 +61,13 @@
       "en": "Modern Excel",
       "desc_ar": "الدوال الحديثة (GROUPBY · LAMBDA) لحل أي مشكلة في بياناتك",
       "desc_en": "Modern functions, GROUPBY and LAMBDA to solve any data problem"
+    },
+    {
+      "stage": 7,
+      "ar": "الأتمتة والداشبورد",
+      "en": "Automation & Dashboards",
+      "desc_ar": "تقارير تجهّز نفسها: Power Query وداشبورد بمقسّمات وماكرو بزر",
+      "desc_en": "Reports that build themselves: Power Query, slicer dashboards and one-button macros"
     }
   ]
 }

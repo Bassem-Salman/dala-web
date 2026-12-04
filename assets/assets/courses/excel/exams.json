@@ -7320,6 +7320,1113 @@
      ]
     }
    ]
+  },
+  {
+   "id": "auto",
+   "stage": 7,
+   "name": {
+    "ar": "الأتمتة والداشبورد",
+    "en": "Automation & Dashboards"
+   },
+   "size": 18,
+   "pass": 0.75,
+   "max_lesson": 134,
+   "after_lesson": 134,
+   "topic_count": 18,
+   "card": {
+    "after_lesson": 134,
+    "badge": {
+     "ar": "اختبار المستوى",
+     "en": "Level test"
+    },
+    "tasks": {
+     "ar": "18 سؤالًا",
+     "en": "18 questions"
+    },
+    "locked": {
+     "ar": "خلّص دروس المرحلة الأول",
+     "en": "Finish the stage lessons first"
+    },
+    "cta": {
+     "ar": "انجح وافتح «ماسترو» 🎼",
+     "en": "Pass it to unlock Maestro 🎼"
+    },
+    "best": {
+     "ar": "أفضل نتيجة: {n} من 5",
+     "en": "Best: {n} of 5"
+    },
+    "icon": "🏆"
+   },
+   "stage_name": {
+    "ar": "الأتمتة والداشبورد",
+    "en": "Automation & Dashboards"
+   },
+   "topics": [
+    {
+     "key": "AUTOMATE",
+     "name": {
+      "ar": "فكرة الأتمتة",
+      "en": "The idea of automation"
+     },
+     "lesson": 113,
+     "count": 2
+    },
+    {
+     "key": "TABLES",
+     "name": {
+      "ar": "الجداول الذكية",
+      "en": "Smart Tables"
+     },
+     "lesson": 114,
+     "count": 2
+    },
+    {
+     "key": "DROPDOWN",
+     "name": {
+      "ar": "قائمة منسدلة للتقرير",
+      "en": "A dropdown for the report"
+     },
+     "lesson": 115,
+     "count": 2
+    },
+    {
+     "key": "DYNAMIC",
+     "name": {
+      "ar": "معادلات تتحدّث وحدها",
+      "en": "Self-updating formulas"
+     },
+     "lesson": 116,
+     "count": 2
+    },
+    {
+     "key": "CFAUTO",
+     "name": {
+      "ar": "التلوين التلقائي",
+      "en": "Automatic colours"
+     },
+     "lesson": 117,
+     "count": 2
+    },
+    {
+     "key": "PQGET",
+     "name": {
+      "ar": "استيراد البيانات",
+      "en": "Getting the data"
+     },
+     "lesson": 118,
+     "count": 2
+    },
+    {
+     "key": "PQCLEAN",
+     "name": {
+      "ar": "تنظيف البيانات",
+      "en": "Cleaning the data"
+     },
+     "lesson": 119,
+     "count": 2
+    },
+    {
+     "key": "UNPIVOT",
+     "name": {
+      "ar": "تحويل الأعمدة إلى صفوف",
+      "en": "Columns to rows"
+     },
+     "lesson": 120,
+     "count": 2
+    },
+    {
+     "key": "MERGE",
+     "name": {
+      "ar": "الدمج",
+      "en": "Merge"
+     },
+     "lesson": 121,
+     "count": 2
+    },
+    {
+     "key": "APPEND",
+     "name": {
+      "ar": "جمع الملفات",
+      "en": "Combining files"
+     },
+     "lesson": 122,
+     "count": 2
+    },
+    {
+     "key": "GROUPBY",
+     "name": {
+      "ar": "التجميع",
+      "en": "Group By"
+     },
+     "lesson": 123,
+     "count": 2
+    },
+    {
+     "key": "REFRESH",
+     "name": {
+      "ar": "التحديث بضغطة",
+      "en": "One-click refresh"
+     },
+     "lesson": 124,
+     "count": 2
+    },
+    {
+     "key": "PIVOTQ",
+     "name": {
+      "ar": "جداول محورية للأسئلة",
+      "en": "Pivots for each question"
+     },
+     "lesson": 125,
+     "count": 2
+    },
+    {
+     "key": "PCHART",
+     "name": {
+      "ar": "المخططات المحورية",
+      "en": "Pivot Charts"
+     },
+     "lesson": 127,
+     "count": 2
+    },
+    {
+     "key": "SLICER",
+     "name": {
+      "ar": "مقسّمات البيانات",
+      "en": "Slicers"
+     },
+     "lesson": 128,
+     "count": 2
+    },
+    {
+     "key": "DESIGN",
+     "name": {
+      "ar": "تصميم الداشبورد",
+      "en": "Dashboard design"
+     },
+     "lesson": 129,
+     "count": 2
+    },
+    {
+     "key": "MACRO",
+     "name": {
+      "ar": "تسجيل ماكرو",
+      "en": "Recording a macro"
+     },
+     "lesson": 131,
+     "count": 2
+    },
+    {
+     "key": "BUTTON",
+     "name": {
+      "ar": "زر الماكرو",
+      "en": "The macro button"
+     },
+     "lesson": 132,
+     "count": 2
+    }
+   ],
+   "questions": [
+    {
+     "fn": "AUTOMATE",
+     "l": 113,
+     "q": [
+      "ما الذي يتكرر وحده في التقرير المؤتمت؟",
+      "What repeats by itself in an automated report?"
+     ],
+     "o": [
+      [
+       "الخطوات على البيانات الجديدة",
+       "The steps on the new data"
+      ],
+      [
+       "كتابة البيانات يدويًا",
+       "Typing the data by hand"
+      ],
+      [
+       "تغيير اسم الملف",
+       "Renaming the file"
+      ],
+      [
+       "رسم الجدول من جديد",
+       "Redrawing the table"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "تبني الخطوات مرة واحدة، وإكسل يعيدها على كل بيانات جديدة.",
+      "You build the steps once; Excel repeats them on every new data."
+     ]
+    },
+    {
+     "fn": "AUTOMATE",
+     "l": 113,
+     "q": [
+      "أي مهمة لا تحتاج أتمتة غالبًا؟",
+      "Which task usually does not need automation?"
+     ],
+     "o": [
+      [
+       "جدول تستخدمه مرة واحدة",
+       "A table you use once"
+      ],
+      [
+       "تقرير أسبوعي ثابت الخطوات",
+       "A weekly report with fixed steps"
+      ],
+      [
+       "تجميع ملفات كل شهر",
+       "Combining files every month"
+      ],
+      [
+       "تنسيق تقرير يومي",
+       "Formatting a daily report"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "الأتمتة تستحق الجهد عندما يتكرر العمل.",
+      "Automation pays off when the work repeats."
+     ]
+    },
+    {
+     "fn": "TABLES",
+     "l": 114,
+     "q": [
+      "ما الذي يميّز «Table» عن النطاق العادي؟",
+      "What makes a Table different from a normal range?"
+     ],
+     "o": [
+      [
+       "يكبر وحده مع الصفوف الجديدة",
+       "It grows by itself with new rows"
+      ],
+      [
+       "لا يقبل الأرقام",
+       "It does not accept numbers"
+      ],
+      [
+       "لا يمكن ترتيبه",
+       "It cannot be sorted"
+      ],
+      [
+       "يُحذف عند الحفظ",
+       "It is deleted on save"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "الجدول الذكي يضم الصف الجديد ويمدّ المعادلات إليه.",
+      "A Table takes in the new row and extends formulas to it."
+     ]
+    },
+    {
+     "fn": "TABLES",
+     "l": 114,
+     "q": [
+      "أي معادلة تشمل الصفوف الجديدة تلقائيًا؟",
+      "Which formula includes new rows automatically?"
+     ],
+     "o": [
+      "=SUM(Sales[Total])",
+      "=SUM(F2:F25)",
+      "=SUM(F2)",
+      "=F2+F3"
+     ],
+     "a": 0,
+     "x": [
+      "عمود الجدول يكبر مع البيانات، أما F2:F25 فثابت.",
+      "A Table column grows with the data; F2:F25 is fixed."
+     ]
+    },
+    {
+     "fn": "DROPDOWN",
+     "l": 115,
+     "q": [
+      "ما الأداة التي تصنع قائمة منسدلة في خلية؟",
+      "Which tool makes a dropdown list in a cell?"
+     ],
+     "o": [
+      "Data Validation",
+      "Conditional Formatting",
+      "Group By",
+      "Slicer"
+     ],
+     "a": 0,
+     "x": [
+      "«Data Validation» مع «List».",
+      "Data Validation with List."
+     ]
+    },
+    {
+     "fn": "DROPDOWN",
+     "l": 115,
+     "q": [
+      "لماذا تربط المعادلة بخلية القائمة؟",
+      "Why link the formula to the dropdown cell?"
+     ],
+     "o": [
+      [
+       "ليتغيّر الناتج مع كل اختيار",
+       "So the result changes with every choice"
+      ],
+      [
+       "لتصغير الملف",
+       "To shrink the file"
+      ],
+      [
+       "لمنع الحفظ",
+       "To block saving"
+      ],
+      [
+       "لا فائدة",
+       "No benefit"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "الخلية تصبح أداة تحكّم في التقرير كله.",
+      "The cell becomes a control for the whole report."
+     ]
+    },
+    {
+     "fn": "DYNAMIC",
+     "l": 116,
+     "q": [
+      "ماذا تعني D2# في المعادلة؟",
+      "What does D2# mean in a formula?"
+     ],
+     "o": [
+      [
+       "كل نتائج القائمة المنسكبة من D2",
+       "All results spilled from D2"
+      ],
+      [
+       "خطأ",
+       "An error"
+      ],
+      [
+       "الخلية D2 فقط",
+       "Only cell D2"
+      ],
+      [
+       "رقم الصف",
+       "The row number"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "العلامة # تتبع القائمة المنسكبة مهما تغيّر طولها.",
+      "The # follows the spilled list whatever its length."
+     ]
+    },
+    {
+     "fn": "DYNAMIC",
+     "l": 116,
+     "q": [
+      "أي دالة تُخرج قائمة بدون تكرار وتكبر مع البيانات؟",
+      "Which function lists values without repeats and grows with the data?"
+     ],
+     "o": [
+      "UNIQUE",
+      "SUM",
+      "ROUND",
+      "LEN"
+     ],
+     "a": 0,
+     "x": [
+      "UNIQUE تُخرج كل قيمة مرة واحدة.",
+      "UNIQUE returns each value once."
+     ]
+    },
+    {
+     "fn": "CFAUTO",
+     "l": 117,
+     "q": [
+      "طبّقت قاعدة تلوين على عمود الجدول كله. ماذا يحدث للصف الجديد؟",
+      "You applied a colour rule to a whole Table column. What happens to a new row?"
+     ],
+     "o": [
+      [
+       "يتلوّن تلقائيًا حسب القاعدة",
+       "It is coloured automatically by the rule"
+      ],
+      [
+       "لا يتلوّن أبدًا",
+       "It is never coloured"
+      ],
+      [
+       "يُحذف",
+       "It is deleted"
+      ],
+      [
+       "يظهر خطأ",
+       "An error appears"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "القاعدة مرتبطة بالعمود فتشمل كل صف.",
+      "The rule belongs to the column, so it covers every row."
+     ]
+    },
+    {
+     "fn": "CFAUTO",
+     "l": 117,
+     "q": [
+      "أين تعدّل قواعد التلوين؟",
+      "Where do you edit the colour rules?"
+     ],
+     "o": [
+      "Manage Rules",
+      "Name Manager",
+      "Freeze Panes",
+      "Page Setup"
+     ],
+     "a": 0,
+     "x": [
+      "من «Conditional Formatting» ثم «Manage Rules».",
+      "From Conditional Formatting, then Manage Rules."
+     ]
+    },
+    {
+     "fn": "PQGET",
+     "l": 118,
+     "q": [
+      "ماذا تحفظ قائمة «Applied Steps»؟",
+      "What does Applied Steps keep?"
+     ],
+     "o": [
+      [
+       "كل خطوة بالترتيب لتُعاد عند التحديث",
+       "Every step in order, to repeat on refresh"
+      ],
+      [
+       "نسخة من الملف",
+       "A copy of the file"
+      ],
+      [
+       "كلمة المرور",
+       "The password"
+      ],
+      [
+       "الألوان فقط",
+       "Only the colours"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "الخطوات هي وصفة الاستعلام.",
+      "The steps are the query's recipe."
+     ]
+    },
+    {
+     "fn": "PQGET",
+     "l": 118,
+     "q": [
+      "ماذا يفعل «Close & Load»؟",
+      "What does Close & Load do?"
+     ],
+     "o": [
+      [
+       "يضع النتيجة في ورقة إكسل",
+       "Puts the result into an Excel sheet"
+      ],
+      [
+       "يحذف الخطوات",
+       "Deletes the steps"
+      ],
+      [
+       "يغلق إكسل",
+       "Closes Excel"
+      ],
+      [
+       "يطبع الملف",
+       "Prints the file"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "النتيجة تظهر كجدول ذكي في إكسل.",
+      "The result appears as a smart Table in Excel."
+     ]
+    },
+    {
+     "fn": "PQCLEAN",
+     "l": 119,
+     "q": [
+      "أي أمر يملأ الخلايا الفارغة بالقيمة التي فوقها؟",
+      "Which command fills empty cells with the value above?"
+     ],
+     "o": [
+      "Fill Down",
+      "Trim",
+      "Group By",
+      "Merge Queries"
+     ],
+     "a": 0,
+     "x": [
+      "«Fill Down» يكمل القيم الناقصة من الأعلى.",
+      "Fill Down completes missing values from above."
+     ]
+    },
+    {
+     "fn": "PQCLEAN",
+     "l": 119,
+     "q": [
+      "كيف تقسّم الكود TEA-CAI-001 إلى ثلاثة أعمدة؟",
+      "How do you split TEA-CAI-001 into three columns?"
+     ],
+     "o": [
+      [
+       "«Split Column» حسب الفاصل -",
+       "Split Column by the - delimiter"
+      ],
+      [
+       "«Group By»",
+       "Group By"
+      ],
+      [
+       "«Fill Down»",
+       "Fill Down"
+      ],
+      [
+       "«Sort»",
+       "Sort"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "التقسيم بالفاصل يقطع النص عند كل شَرطة.",
+      "Splitting by delimiter cuts the text at every dash."
+     ]
+    },
+    {
+     "fn": "UNPIVOT",
+     "l": 120,
+     "q": [
+      "جدول فيه عمود لكل شهر. ما الأمر الذي يجعله طويلًا مناسبًا للتحليل؟",
+      "A table has one column per month. Which command makes it long and analysis-ready?"
+     ],
+     "o": [
+      "Unpivot Other Columns",
+      "Merge Queries",
+      "Remove Columns",
+      "Data Type"
+     ],
+     "a": 0,
+     "x": [
+      "تثبّت عمود الاسم وتحوّل باقي الأعمدة إلى صفوف.",
+      "You fix the name column and turn the rest into rows."
+     ]
+    },
+    {
+     "fn": "UNPIVOT",
+     "l": 120,
+     "q": [
+      "4 أقسام و3 أشهر. كم صفًا بعد التحويل؟",
+      "4 departments and 3 months. How many rows after unpivot?"
+     ],
+     "o": [
+      "12",
+      "7",
+      "4",
+      "3"
+     ],
+     "a": 0,
+     "x": [
+      "صف لكل قسم في كل شهر.",
+      "One row per department per month."
+     ]
+    },
+    {
+     "fn": "MERGE",
+     "l": 121,
+     "q": [
+      "ما البديل في «Power Query» لكتابة XLOOKUP في كل صف؟",
+      "What replaces writing XLOOKUP in every row, in Power Query?"
+     ],
+     "o": [
+      "Merge Queries",
+      "Append Queries",
+      "Fill Down",
+      "Unpivot Columns"
+     ],
+     "a": 0,
+     "x": [
+      "«Merge» يحضر الأعمدة من جدول آخر بالعمود المشترك.",
+      "Merge brings columns from another table by the shared column."
+     ]
+    },
+    {
+     "fn": "MERGE",
+     "l": 121,
+     "q": [
+      "نوع الربط «Left Outer» يحتفظ بـ:",
+      "A Left Outer join keeps:"
+     ],
+     "o": [
+      [
+       "كل صفوف الجدول الأول",
+       "Every row of the first table"
+      ],
+      [
+       "الصفوف المشتركة فقط",
+       "Only shared rows"
+      ],
+      [
+       "صفوف الجدول الثاني فقط",
+       "Only the second table's rows"
+      ],
+      [
+       "لا شيء",
+       "Nothing"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "ولا يضيع أي صف من الجدول الأساسي.",
+      "No row of the main table is lost."
+     ]
+    },
+    {
+     "fn": "APPEND",
+     "l": 122,
+     "q": [
+      "ملفات الشهور بالأعمدة نفسها. كيف تضعها في جدول واحد؟",
+      "Monthly files with the same columns. How do you put them in one table?"
+     ],
+     "o": [
+      "Append Queries",
+      "Merge Queries",
+      "Group By",
+      "Split Column"
+     ],
+     "a": 0,
+     "x": [
+      "«Append» يضع الصفوف تحت بعضها.",
+      "Append stacks the rows under each other."
+     ]
+    },
+    {
+     "fn": "APPEND",
+     "l": 122,
+     "q": [
+      "أي طريقة تدخل الملف الجديد تلقائيًا كل شهر؟",
+      "Which way brings in the new file automatically every month?"
+     ],
+     "o": [
+      [
+       "«Get Data» ثم «From Folder»",
+       "Get Data, then From Folder"
+      ],
+      [
+       "النسخ واللصق",
+       "Copy and paste"
+      ],
+      [
+       "فتح كل ملف يدويًا",
+       "Opening each file by hand"
+      ],
+      [
+       "الطباعة",
+       "Printing"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "كل ملف يُحفظ في المجلد يدخل مع أول تحديث.",
+      "Every file saved in the folder joins on the next refresh."
+     ]
+    },
+    {
+     "fn": "GROUPBY",
+     "l": 123,
+     "q": [
+      "تريد عدد الطلبات لكل بائع. أي عملية تختار في «Group By»؟",
+      "You want the number of orders per salesperson. Which operation in Group By?"
+     ],
+     "o": [
+      "Count Rows",
+      "Sum",
+      "Max",
+      "Average"
+     ],
+     "a": 0,
+     "x": [
+      "«Count Rows» يعدّ الصفوف في كل مجموعة.",
+      "Count Rows counts the rows in each group."
+     ]
+    },
+    {
+     "fn": "GROUPBY",
+     "l": 123,
+     "q": [
+      "ماذا يُخرج «Group By» حسب المنطقة مع «Sum»؟",
+      "What does Group By region with Sum return?"
+     ],
+     "o": [
+      [
+       "صفًا لكل منطقة بإجماليها",
+       "One row per region with its total"
+      ],
+      [
+       "كل الصفوف كما هي",
+       "All rows unchanged"
+      ],
+      [
+       "مخططًا",
+       "A chart"
+      ],
+      [
+       "عمودًا جديدًا فقط",
+       "Only a new column"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "يلخّص البيانات إلى صف لكل مجموعة.",
+      "It sums the data into one row per group."
+     ]
+    },
+    {
+     "fn": "REFRESH",
+     "l": 124,
+     "q": [
+      "وصلت بيانات جديدة لتقرير مبني بـ «Power Query». ماذا تفعل؟",
+      "New data reached a Power Query report. What do you do?"
+     ],
+     "o": [
+      "Refresh All",
+      "Close & Load",
+      "Freeze Panes",
+      "Delete the query"
+     ],
+     "a": 0,
+     "x": [
+      "«Refresh All» يعيد كل الخطوات على البيانات الجديدة.",
+      "Refresh All re-runs every step on the new data."
+     ]
+    },
+    {
+     "fn": "REFRESH",
+     "l": 124,
+     "q": [
+      "هل يحذف «Refresh» الخطوات المسجّلة؟",
+      "Does Refresh delete the recorded steps?"
+     ],
+     "o": [
+      [
+       "لا، يعيد تنفيذها فقط",
+       "No, it only runs them again"
+      ],
+      [
+       "نعم دائمًا",
+       "Yes, always"
+      ],
+      [
+       "يحذف أولها",
+       "It deletes the first one"
+      ],
+      [
+       "يحذف آخرها",
+       "It deletes the last one"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "الخطوات ثابتة والبيانات فقط تتغيّر.",
+      "The steps stay; only the data changes."
+     ]
+    },
+    {
+     "fn": "PIVOTQ",
+     "l": 125,
+     "q": [
+      "لماذا نبني الجدول المحوري على «Table»؟",
+      "Why build a Pivot on a Table?"
+     ],
+     "o": [
+      [
+       "حتى يرى الصفوف الجديدة عند التحديث",
+       "So it sees new rows on refresh"
+      ],
+      [
+       "لأنه أجمل",
+       "Because it looks nicer"
+      ],
+      [
+       "لأن النطاق لا يقبل الأرقام",
+       "Because ranges cannot hold numbers"
+      ],
+      [
+       "لا سبب",
+       "No reason"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "النطاق الثابت لا يرى الصف الجديد، والجدول الذكي يكبر.",
+      "A fixed range misses new rows; a Table grows."
+     ]
+    },
+    {
+     "fn": "PIVOTQ",
+     "l": 125,
+     "q": [
+      "الداشبورد يجيب عن 4 أسئلة. كم جدولًا محوريًا نبني عادة؟",
+      "A dashboard answers 4 questions. How many Pivots do we usually build?"
+     ],
+     "o": [
+      "4",
+      "1",
+      "2",
+      "8"
+     ],
+     "a": 0,
+     "x": [
+      "جدول محوري لكل سؤال.",
+      "One Pivot per question."
+     ]
+    },
+    {
+     "fn": "PCHART",
+     "l": 127,
+     "q": [
+      "أي مخطط يناسب المبيعات عبر السنوات؟",
+      "Which chart suits sales over the years?"
+     ],
+     "o": [
+      [
+       "خطي Line",
+       "Line"
+      ],
+      [
+       "دائري Pie",
+       "Pie"
+      ],
+      [
+       "بدون مخطط",
+       "No chart"
+      ],
+      [
+       "جدول نصي",
+       "A text table"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "الخط يوضّح الاتجاه عبر الزمن.",
+      "A line shows the trend over time."
+     ]
+    },
+    {
+     "fn": "PCHART",
+     "l": 127,
+     "q": [
+      "أي مخطط يناسب نصيب كل منطقة من الإجمالي؟",
+      "Which chart suits each region's share of the total?"
+     ],
+     "o": [
+      [
+       "دائري Pie",
+       "Pie"
+      ],
+      [
+       "خطي Line",
+       "Line"
+      ],
+      [
+       "نقطي Scatter",
+       "Scatter"
+      ],
+      [
+       "شلال Waterfall",
+       "Waterfall"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "الدائري يوضّح أجزاء الكل.",
+      "A pie shows parts of a whole."
+     ]
+    },
+    {
+     "fn": "SLICER",
+     "l": 128,
+     "q": [
+      "المقسّم يفلتر مخططًا واحدًا فقط. ما الحل؟",
+      "The slicer filters only one chart. What is the fix?"
+     ],
+     "o": [
+      "Report Connections",
+      "Field Buttons",
+      "Gridlines",
+      "AutoFit"
+     ],
+     "a": 0,
+     "x": [
+      "اربط المقسّم بكل الجداول المحورية.",
+      "Connect the slicer to every Pivot."
+     ]
+    },
+    {
+     "fn": "SLICER",
+     "l": 128,
+     "q": [
+      "أي أداة تفلتر التواريخ بسحب فترة زمنية؟",
+      "Which tool filters dates by dragging a time period?"
+     ],
+     "o": [
+      "Timeline",
+      "Data Validation",
+      "Sort",
+      "Find"
+     ],
+     "a": 0,
+     "x": [
+      "«Timeline» شريط زمني للفترات.",
+      "A Timeline is a time bar for periods."
+     ]
+    },
+    {
+     "fn": "DESIGN",
+     "l": 129,
+     "q": [
+      "ما الذي نخفيه ليبدو الداشبورد نظيفًا؟",
+      "What do we hide to make the dashboard clean?"
+     ],
+     "o": [
+      [
+       "خطوط الشبكة وأزرار الحقول",
+       "Gridlines and field buttons"
+      ],
+      [
+       "العنوان",
+       "The title"
+      ],
+      [
+       "المقسّمات",
+       "The slicers"
+      ],
+      [
+       "المخططات",
+       "The charts"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "نخفي كل ما يشتّت ونُبقي المحتوى.",
+      "Hide what distracts, keep the content."
+     ]
+    },
+    {
+     "fn": "DESIGN",
+     "l": 129,
+     "q": [
+      "ما أفضل اختيار للألوان في الداشبورد؟",
+      "What is the best colour choice for a dashboard?"
+     ],
+     "o": [
+      [
+       "لون أساسي واحد ودرجاته",
+       "One main colour and its shades"
+      ],
+      [
+       "لون لكل مخطط",
+       "A colour per chart"
+      ],
+      [
+       "ألوان كثيرة زاهية",
+       "Many bright colours"
+      ],
+      [
+       "بدون ألوان",
+       "No colours"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "اللون الواحد هادئ، والمختلف للتنبيه فقط.",
+      "One colour stays calm; a different one only for warnings."
+     ]
+    },
+    {
+     "fn": "MACRO",
+     "l": 131,
+     "q": [
+      "بأي امتداد تحفظ ملفًا فيه ماكرو؟",
+      "Which extension keeps a file with a macro?"
+     ],
+     "o": [
+      "xlsm",
+      "xlsx",
+      "csv",
+      "txt"
+     ],
+     "a": 0,
+     "x": [
+      "xlsm يحتفظ بالماكرو داخله.",
+      "xlsm keeps the macro inside it."
+     ]
+    },
+    {
+     "fn": "MACRO",
+     "l": 131,
+     "q": [
+      "أي اسم صحيح للماكرو؟",
+      "Which macro name is valid?"
+     ],
+     "o": [
+      "PrepareReport",
+      "Prepare Report",
+      "2Report",
+      "Prepare-Report"
+     ],
+     "a": 0,
+     "x": [
+      "بدون مسافات أو شَرطات ولا يبدأ برقم.",
+      "No spaces or dashes, and not starting with a number."
+     ]
+    },
+    {
+     "fn": "BUTTON",
+     "l": 132,
+     "q": [
+      "كيف تربط زرًا بالماكرو؟",
+      "How do you link a button to a macro?"
+     ],
+     "o": [
+      "Assign Macro",
+      "Record Macro",
+      "Refresh All",
+      "Name Manager"
+     ],
+     "a": 0,
+     "x": [
+      "«Assign Macro» يحدد الماكرو الذي يشغّله الزر.",
+      "Assign Macro sets which macro the button runs."
+     ]
+    },
+    {
+     "fn": "BUTTON",
+     "l": 132,
+     "q": [
+      "ما اختصار قائمة الماكرو؟",
+      "What is the shortcut for the macro list?"
+     ],
+     "o": [
+      "Alt + F8",
+      "Ctrl + T",
+      "Ctrl + Z",
+      "F4"
+     ],
+     "a": 0,
+     "x": [
+      "«Alt + F8» يعرض كل الماكرو لتشغيله.",
+      "Alt + F8 shows every macro to run."
+     ]
+    }
+   ]
   }
  ]
 }

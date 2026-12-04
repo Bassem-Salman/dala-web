@@ -1,0 +1,1978 @@
+{
+ "version": 1,
+ "workshops": [
+  {
+   "id": "leila",
+   "story": 134,
+   "icon": "📞",
+   "sim": true,
+   "allFree": true,
+   "title": [
+    "تقرير ليلى الأوتوماتيك",
+    "Leila's automatic report"
+   ],
+   "intro": [
+    "ليلى عايزة التقرير يجهّز نفسه كل صبح 📞 نضّف الملف، اعمل الداشبورد، وسجّل زرار الصبح. وريها إن الشغل اللي كان بياخد 45 دقيقة بقى ضغطة 💪",
+    "Leila wants the report to build itself every morning 📞 Clean the file, build the dashboard and record the morning button. Show her 45 minutes of work became one press 💪"
+   ],
+   "sheets": [
+    {
+     "id": "leila_clean",
+     "icon": "🧹",
+     "title": [
+      "ملف مكالمات الصبح",
+      "The morning calls file"
+     ],
+     "file": {
+      "name": "Leila_Calls_Raw",
+      "sheets": {
+       "Calls": [
+        [
+         "Team",
+         "Agent",
+         "Calls",
+         "AHT",
+         "Notes"
+        ],
+        [
+         "Team A",
+         "  hala ",
+         "58",
+         "245",
+         ""
+        ],
+        [
+         null,
+         "TAREK",
+         "41",
+         "285",
+         ""
+        ],
+        [
+         null,
+         "Yara  ",
+         "54",
+         "311",
+         ""
+        ],
+        [
+         "Team B",
+         "  basel ",
+         "62",
+         "322",
+         ""
+        ],
+        [
+         null,
+         "DINA",
+         "39",
+         "313",
+         ""
+        ],
+        [
+         null,
+         "Fady  ",
+         "67",
+         "248",
+         ""
+        ],
+        [
+         "Team C",
+         "  mai ",
+         "70",
+         "246",
+         ""
+        ],
+        [
+         null,
+         "NADER",
+         "51",
+         "346",
+         "late"
+        ],
+        [
+         null,
+         "Reem  ",
+         "66",
+         "303",
+         ""
+        ]
+       ]
+      }
+     },
+     "tasks": [
+      {
+       "id": "lw1"
+      },
+      {
+       "id": "lw2"
+      }
+     ],
+     "steps": [
+      {
+       "t": "gs",
+       "kind": "pq",
+       "q": [
+        "نضّف ملف المكالمات اللي وصل الصبح",
+        "Clean the calls file that arrived this morning"
+       ],
+       "src": [
+        [
+         "Team",
+         "Agent",
+         "Calls",
+         "AHT",
+         "Notes"
+        ],
+        [
+         "Team A",
+         "  hala ",
+         "58",
+         "245",
+         ""
+        ],
+        [
+         null,
+         "TAREK",
+         "41",
+         "285",
+         ""
+        ],
+        [
+         null,
+         "Yara  ",
+         "54",
+         "311",
+         ""
+        ],
+        [
+         "Team B",
+         "  basel ",
+         "62",
+         "322",
+         ""
+        ],
+        [
+         null,
+         "DINA",
+         "39",
+         "313",
+         ""
+        ],
+        [
+         null,
+         "Fady  ",
+         "67",
+         "248",
+         ""
+        ],
+        [
+         "Team C",
+         "  mai ",
+         "70",
+         "246",
+         ""
+        ],
+        [
+         null,
+         "NADER",
+         "51",
+         "346",
+         "late"
+        ],
+        [
+         null,
+         "Reem  ",
+         "66",
+         "303",
+         ""
+        ]
+       ],
+       "ops": [
+        {
+         "say": [
+          "شيل عمود «Notes»",
+          "Remove the Notes column"
+         ],
+         "btn": "Home/Remove Columns",
+         "pick": "col:Notes",
+         "do": {
+          "op": "removeCols",
+          "cols": [
+           "Notes"
+          ]
+         },
+         "step": "Removed Columns"
+        },
+        {
+         "say": [
+          "الأسامي فيها مسافات: حدّد «Agent» ← «Format» ← «Trim»",
+          "Names have spaces: select Agent → Format → Trim"
+         ],
+         "btn": "Transform/Format",
+         "pick": "col:Agent",
+         "opts": [
+          "Trim",
+          "UPPERCASE",
+          "Clean"
+         ],
+         "opt": "Trim",
+         "do": {
+          "op": "trim",
+          "col": "Agent"
+         },
+         "step": "Trimmed Text"
+        },
+        {
+         "say": [
+          "وخلّي الأسامي بحرف كبير في الأول",
+          "And capitalise each name"
+         ],
+         "btn": "Transform/Format",
+         "pick": "col:Agent",
+         "opts": [
+          "UPPERCASE",
+          "lowercase",
+          "Capitalize Each Word"
+         ],
+         "opt": "Capitalize Each Word",
+         "do": {
+          "op": "proper",
+          "col": "Agent"
+         },
+         "step": "Capitalized Each Word"
+        },
+        {
+         "say": [
+          "«Calls» و«AHT» مكتوبين نص. حوّل «Calls» لـ «Whole Number»",
+          "Calls and AHT are text. Turn Calls into Whole Number"
+         ],
+         "btn": "Transform/Data Type",
+         "pick": "col:Calls",
+         "opts": [
+          "Text",
+          "Whole Number",
+          "Date"
+         ],
+         "opt": "Whole Number",
+         "do": {
+          "op": "type",
+          "col": "Calls",
+          "ty": "num"
+         },
+         "step": "Changed Type"
+        },
+        {
+         "say": [
+          "ونفس الكلام لـ «AHT»",
+          "Same for AHT"
+         ],
+         "btn": "Transform/Data Type",
+         "pick": "col:AHT",
+         "opts": [
+          "Text",
+          "Whole Number",
+          "Date"
+         ],
+         "opt": "Whole Number",
+         "do": {
+          "op": "type",
+          "col": "AHT",
+          "ty": "num"
+         },
+         "step": "Changed Type1"
+        },
+        {
+         "say": [
+          "الفريق مكتوب مرة واحدة: «Fill» ← «Down» على «Team»",
+          "The team is written once: Fill → Down on Team"
+         ],
+         "btn": "Transform/Fill",
+         "pick": "col:Team",
+         "opts": [
+          "Down",
+          "Up"
+         ],
+         "opt": "Down",
+         "do": {
+          "op": "fillDown",
+          "col": "Team"
+         },
+         "step": "Filled Down"
+        }
+       ],
+       "x": [
+        "الملف بقى نضيف، والخطوات الست اتسجّلت تتعاد كل صبح لوحدها.",
+        "The file is clean, and all six steps are saved to repeat every morning by themselves."
+       ],
+       "tab0": "Home",
+       "steps0": [
+        "Source"
+       ]
+      },
+      {
+       "t": "gs",
+       "kind": "pq",
+       "q": [
+        "اعمل ملخص الفرق وحمّله لإكسل",
+        "Build the team summary and load it into Excel"
+       ],
+       "src": [
+        [
+         "Team",
+         "Agent",
+         "Calls",
+         "AHT"
+        ],
+        [
+         "Team A",
+         "Hala",
+         58,
+         245
+        ],
+        [
+         "Team A",
+         "Tarek",
+         41,
+         285
+        ],
+        [
+         "Team A",
+         "Yara",
+         54,
+         311
+        ],
+        [
+         "Team B",
+         "Basel",
+         62,
+         322
+        ],
+        [
+         "Team B",
+         "Dina",
+         39,
+         313
+        ],
+        [
+         "Team B",
+         "Fady",
+         67,
+         248
+        ],
+        [
+         "Team C",
+         "Mai",
+         70,
+         246
+        ],
+        [
+         "Team C",
+         "Nader",
+         51,
+         346
+        ],
+        [
+         "Team C",
+         "Reem",
+         66,
+         303
+        ]
+       ],
+       "ops": [
+        {
+         "say": [
+          "حدّد «Team» ← «Group By» ← «Sum» على «Calls»",
+          "Select Team → Group By → Sum of Calls"
+         ],
+         "btn": "Transform/Group By",
+         "pick": "col:Team",
+         "opts": [
+          "Sum",
+          "Count Rows",
+          "Average"
+         ],
+         "opt": "Sum",
+         "do": {
+          "op": "groupBy",
+          "by": [
+           "Team"
+          ],
+          "agg": "sum",
+          "col": "Calls",
+          "as": "Total Calls"
+         },
+         "step": "Grouped Rows"
+        },
+        {
+         "say": [
+          "رتّب «Total Calls» من الكبير للصغير",
+          "Sort Total Calls largest first"
+         ],
+         "btn": "Home/Sort",
+         "pick": "col:Total Calls",
+         "opts": [
+          "Ascending",
+          "Descending"
+         ],
+         "opt": "Descending",
+         "do": {
+          "op": "sort",
+          "col": "Total Calls",
+          "desc": true
+         },
+         "step": "Sorted Rows"
+        },
+        {
+         "say": [
+          "«Close & Load»",
+          "Close & Load"
+         ],
+         "btn": "Home/Close & Load",
+         "do": {
+          "op": "load"
+         },
+         "go": "xl",
+         "tab": "Data"
+        },
+        {
+         "say": [
+          "وصل ملف بكرة. اضغط «Refresh All» وشوف التقرير يتحدّث",
+          "Tomorrow's file arrived. Press Refresh All and watch the report update"
+         ],
+         "btn": "Data/Refresh All",
+         "do": {
+          "op": "refresh",
+          "rows": [
+           [
+            "Team A",
+            "Hala",
+            41,
+            280
+           ],
+           [
+            "Team A",
+            "Tarek",
+            50,
+            210
+           ],
+           [
+            "Team A",
+            "Yara",
+            66,
+            256
+           ],
+           [
+            "Team B",
+            "Basel",
+            37,
+            233
+           ],
+           [
+            "Team B",
+            "Dina",
+            54,
+            224
+           ],
+           [
+            "Team B",
+            "Fady",
+            58,
+            315
+           ],
+           [
+            "Team C",
+            "Mai",
+            59,
+            230
+           ],
+           [
+            "Team C",
+            "Nader",
+            54,
+            275
+           ],
+           [
+            "Team C",
+            "Reem",
+            50,
+            258
+           ]
+          ]
+         }
+        }
+       ],
+       "x": [
+        "ملخص الفرق بيتحدّث بضغطة 🎉",
+        "The team summary updates with one press 🎉"
+       ],
+       "tab0": "Home",
+       "steps0": [
+        "Source",
+        "Changed Type"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "leila_dash",
+     "icon": "📊",
+     "title": [
+      "داشبورد الفرق",
+      "The teams dashboard"
+     ],
+     "file": {
+      "name": "Leila_Calls_2_Days",
+      "sheets": {
+       "Calls": [
+        [
+         "Date",
+         "Team",
+         "Agent",
+         "Calls",
+         "AHT"
+        ],
+        [
+         "29 Nov",
+         "Team A",
+         "Hala",
+         58,
+         245
+        ],
+        [
+         "29 Nov",
+         "Team A",
+         "Tarek",
+         41,
+         285
+        ],
+        [
+         "29 Nov",
+         "Team A",
+         "Yara",
+         54,
+         311
+        ],
+        [
+         "29 Nov",
+         "Team B",
+         "Basel",
+         62,
+         322
+        ],
+        [
+         "29 Nov",
+         "Team B",
+         "Dina",
+         39,
+         313
+        ],
+        [
+         "29 Nov",
+         "Team B",
+         "Fady",
+         67,
+         248
+        ],
+        [
+         "29 Nov",
+         "Team C",
+         "Mai",
+         70,
+         246
+        ],
+        [
+         "29 Nov",
+         "Team C",
+         "Nader",
+         51,
+         346
+        ],
+        [
+         "29 Nov",
+         "Team C",
+         "Reem",
+         66,
+         303
+        ],
+        [
+         "30 Nov",
+         "Team A",
+         "Hala",
+         41,
+         280
+        ],
+        [
+         "30 Nov",
+         "Team A",
+         "Tarek",
+         50,
+         210
+        ],
+        [
+         "30 Nov",
+         "Team A",
+         "Yara",
+         66,
+         256
+        ],
+        [
+         "30 Nov",
+         "Team B",
+         "Basel",
+         37,
+         233
+        ],
+        [
+         "30 Nov",
+         "Team B",
+         "Dina",
+         54,
+         224
+        ],
+        [
+         "30 Nov",
+         "Team B",
+         "Fady",
+         58,
+         315
+        ],
+        [
+         "30 Nov",
+         "Team C",
+         "Mai",
+         59,
+         230
+        ],
+        [
+         "30 Nov",
+         "Team C",
+         "Nader",
+         54,
+         275
+        ],
+        [
+         "30 Nov",
+         "Team C",
+         "Reem",
+         50,
+         258
+        ]
+       ]
+      }
+     },
+     "tasks": [
+      {
+       "id": "lw3"
+      }
+     ],
+     "steps": [
+      {
+       "t": "gs",
+       "kind": "db",
+       "q": [
+        "ابني داشبورد ليلى",
+        "Build Leila's dashboard"
+       ],
+       "src": [
+        [
+         "Date",
+         "Team",
+         "Agent",
+         "Calls",
+         "AHT"
+        ],
+        [
+         "29 Nov",
+         "Team A",
+         "Hala",
+         58,
+         245
+        ],
+        [
+         "29 Nov",
+         "Team A",
+         "Tarek",
+         41,
+         285
+        ],
+        [
+         "29 Nov",
+         "Team A",
+         "Yara",
+         54,
+         311
+        ],
+        [
+         "29 Nov",
+         "Team B",
+         "Basel",
+         62,
+         322
+        ],
+        [
+         "29 Nov",
+         "Team B",
+         "Dina",
+         39,
+         313
+        ],
+        [
+         "29 Nov",
+         "Team B",
+         "Fady",
+         67,
+         248
+        ],
+        [
+         "29 Nov",
+         "Team C",
+         "Mai",
+         70,
+         246
+        ],
+        [
+         "29 Nov",
+         "Team C",
+         "Nader",
+         51,
+         346
+        ],
+        [
+         "29 Nov",
+         "Team C",
+         "Reem",
+         66,
+         303
+        ],
+        [
+         "30 Nov",
+         "Team A",
+         "Hala",
+         41,
+         280
+        ],
+        [
+         "30 Nov",
+         "Team A",
+         "Tarek",
+         50,
+         210
+        ],
+        [
+         "30 Nov",
+         "Team A",
+         "Yara",
+         66,
+         256
+        ],
+        [
+         "30 Nov",
+         "Team B",
+         "Basel",
+         37,
+         233
+        ],
+        [
+         "30 Nov",
+         "Team B",
+         "Dina",
+         54,
+         224
+        ],
+        [
+         "30 Nov",
+         "Team B",
+         "Fady",
+         58,
+         315
+        ],
+        [
+         "30 Nov",
+         "Team C",
+         "Mai",
+         59,
+         230
+        ],
+        [
+         "30 Nov",
+         "Team C",
+         "Nader",
+         54,
+         275
+        ],
+        [
+         "30 Nov",
+         "Team C",
+         "Reem",
+         50,
+         258
+        ]
+       ],
+       "ops": [
+        {
+         "say": [
+          "«Insert» ← «PivotChart»: مكالمات كل فريق بالأعمدة",
+          "Insert → PivotChart: each team's calls as columns"
+         ],
+         "btn": "Insert/PivotChart",
+         "opts": [
+          "Column · Calls by Team",
+          "Line · Calls by Date",
+          "Pie · Calls by Agent"
+         ],
+         "opt": "Column · Calls by Team",
+         "do": {
+          "op": "chart",
+          "title": "Calls by Team",
+          "by": "Team",
+          "val": "Calls",
+          "type": "col"
+         }
+        },
+        {
+         "say": [
+          "وضيف خط المكالمات حسب اليوم",
+          "And add the calls line by day"
+         ],
+         "btn": "Insert/PivotChart",
+         "opts": [
+          "Column · Calls by Team",
+          "Line · Calls by Date",
+          "Pie · Calls by Agent"
+         ],
+         "opt": "Line · Calls by Date",
+         "do": {
+          "op": "chart",
+          "title": "Calls by Day",
+          "by": "Date",
+          "val": "Calls",
+          "type": "line"
+         }
+        },
+        {
+         "say": [
+          "«Insert Slicer» على «Team»",
+          "Insert Slicer on Team"
+         ],
+         "btn": "PivotTable Analyze/Insert Slicer",
+         "opts": [
+          "Date",
+          "Team",
+          "Agent"
+         ],
+         "opt": "Team",
+         "do": {
+          "op": "slicer",
+          "field": "Team"
+         }
+        },
+        {
+         "say": [
+          "اربطه بالمخططين: «Report Connections»",
+          "Link it to both charts: Report Connections"
+         ],
+         "btn": "Slicer/Report Connections",
+         "opts": [
+          "PivotTable1 فقط",
+          "كل الجداول المحورية"
+         ],
+         "opt": "كل الجداول المحورية",
+         "do": {
+          "op": "connect"
+         }
+        },
+        {
+         "say": [
+          "شيل خطوط الشبكة",
+          "Hide the gridlines"
+         ],
+         "btn": "View/Gridlines",
+         "do": {
+          "op": "hideGrid"
+         }
+        },
+        {
+         "say": [
+          "وشيل أزرار الحقول",
+          "And hide the field buttons"
+         ],
+         "btn": "PivotTable Analyze/Field Buttons",
+         "opts": [
+          "Show All",
+          "Hide All"
+         ],
+         "opt": "Hide All",
+         "do": {
+          "op": "hideBtns"
+         }
+        },
+        {
+         "say": [
+          "جرّب: اختار «Team B»",
+          "Try it: pick Team B"
+         ],
+         "btn": "sl:Team/Team B",
+         "do": {
+          "op": "filter",
+          "field": "Team",
+          "value": "Team B"
+         }
+        }
+       ],
+       "x": [
+        "داشبورد كامل: ليلى بتختار الفريق والمخططين بيتغيّروا مع بعض.",
+        "A full dashboard: Leila picks a team and both charts change together."
+       ],
+       "tab0": "Insert",
+       "fname": "Leila_Dashboard.xlsx"
+      }
+     ]
+    },
+    {
+     "id": "leila_macro",
+     "icon": "⚡",
+     "title": [
+      "زرار الصبح",
+      "The morning button"
+     ],
+     "file": {
+      "name": "Leila_Team_Report",
+      "sheets": {
+       "Day 1": [
+        [
+         "Agent",
+         "Team",
+         "Calls",
+         "AHT"
+        ],
+        [
+         "Hala",
+         "Team A",
+         58,
+         245
+        ],
+        [
+         "Tarek",
+         "Team A",
+         41,
+         285
+        ],
+        [
+         "Yara",
+         "Team A",
+         54,
+         311
+        ],
+        [
+         "Basel",
+         "Team B",
+         62,
+         322
+        ],
+        [
+         "Dina",
+         "Team B",
+         39,
+         313
+        ],
+        [
+         "Fady",
+         "Team B",
+         67,
+         248
+        ],
+        [
+         "Mai",
+         "Team C",
+         70,
+         246
+        ],
+        [
+         "Nader",
+         "Team C",
+         51,
+         346
+        ],
+        [
+         "Reem",
+         "Team C",
+         66,
+         303
+        ]
+       ],
+       "Day 2": [
+        [
+         "Agent",
+         "Team",
+         "Calls",
+         "AHT"
+        ],
+        [
+         "Hala",
+         "Team A",
+         41,
+         280
+        ],
+        [
+         "Tarek",
+         "Team A",
+         50,
+         210
+        ],
+        [
+         "Yara",
+         "Team A",
+         66,
+         256
+        ],
+        [
+         "Basel",
+         "Team B",
+         37,
+         233
+        ],
+        [
+         "Dina",
+         "Team B",
+         54,
+         224
+        ],
+        [
+         "Fady",
+         "Team B",
+         58,
+         315
+        ],
+        [
+         "Mai",
+         "Team C",
+         59,
+         230
+        ],
+        [
+         "Nader",
+         "Team C",
+         54,
+         275
+        ],
+        [
+         "Reem",
+         "Team C",
+         50,
+         258
+        ]
+       ]
+      }
+     },
+     "tasks": [
+      {
+       "id": "lw4"
+      },
+      {
+       "id": "lw5"
+      }
+     ],
+     "steps": [
+      {
+       "t": "gs",
+       "kind": "mc",
+       "q": [
+        "سجّل ماكرو MorningReport",
+        "Record the MorningReport macro"
+       ],
+       "src": [
+        [
+         "Agent",
+         "Team",
+         "Calls",
+         "AHT"
+        ],
+        [
+         "Hala",
+         "Team A",
+         58,
+         245
+        ],
+        [
+         "Tarek",
+         "Team A",
+         41,
+         285
+        ],
+        [
+         "Yara",
+         "Team A",
+         54,
+         311
+        ],
+        [
+         "Basel",
+         "Team B",
+         62,
+         322
+        ],
+        [
+         "Dina",
+         "Team B",
+         39,
+         313
+        ],
+        [
+         "Fady",
+         "Team B",
+         67,
+         248
+        ],
+        [
+         "Mai",
+         "Team C",
+         70,
+         246
+        ],
+        [
+         "Nader",
+         "Team C",
+         51,
+         346
+        ],
+        [
+         "Reem",
+         "Team C",
+         66,
+         303
+        ]
+       ],
+       "ops": [
+        {
+         "say": [
+          "«Developer» ← «Record Macro» واسمه MorningReport",
+          "Developer → Record Macro named MorningReport"
+         ],
+         "btn": "Developer/Record Macro",
+         "opts": [
+          "MorningReport",
+          "Morning Report"
+         ],
+         "opt": "MorningReport",
+         "do": {
+          "op": "recStart",
+          "name": "MorningReport"
+         }
+        },
+        {
+         "say": [
+          "رتّب «Calls» من الكبير للصغير",
+          "Sort Calls largest first"
+         ],
+         "btn": "Home/Sort & Filter",
+         "pick": "col:Calls",
+         "opts": [
+          "Sort A to Z",
+          "Sort Largest to Smallest"
+         ],
+         "opt": "Sort Largest to Smallest",
+         "do": {
+          "op": "sortSheet",
+          "col": "Calls",
+          "desc": true
+         }
+        },
+        {
+         "say": [
+          "لوّن «AHT» اللي أكبر من 300 بالأحمر",
+          "Colour AHT above 300 red"
+         ],
+         "btn": "Home/Conditional Formatting",
+         "pick": "col:AHT",
+         "opts": [
+          "Greater Than 300 · Red",
+          "Less Than 300 · Green"
+         ],
+         "opt": "Greater Than 300 · Red",
+         "do": {
+          "op": "cf",
+          "col": "AHT",
+          "gt": 300,
+          "color": "red"
+         }
+        },
+        {
+         "say": [
+          "العناوين: حدّد الصف 1 ← «Fill Color» ← أخضر",
+          "Headers: select row 1 → Fill Color → green"
+         ],
+         "btn": "Home/Fill Color",
+         "pick": "row:1",
+         "opts": [
+          "Green",
+          "Yellow"
+         ],
+         "opt": "Green",
+         "do": {
+          "op": "fill"
+         }
+        },
+        {
+         "say": [
+          "«AutoFit»",
+          "AutoFit"
+         ],
+         "btn": "Home/AutoFit",
+         "do": {
+          "op": "autofit"
+         }
+        },
+        {
+         "say": [
+          "«Stop Recording»",
+          "Stop Recording"
+         ],
+         "btn": "Developer/Stop Recording",
+         "do": {
+          "op": "recStop"
+         }
+        },
+        {
+         "say": [
+          "حط زرار: «Developer» ← «Insert» ← «Button»",
+          "Add a button: Developer → Insert → Button"
+         ],
+         "btn": "Developer/Insert",
+         "opts": [
+          "Button (Form Control)",
+          "Check Box"
+         ],
+         "opt": "Button (Form Control)",
+         "do": {
+          "op": "addButton"
+         }
+        }
+       ],
+       "x": [
+        "الماكرو والزرار جاهزين.",
+        "The macro and the button are ready."
+       ],
+       "tab0": "Developer",
+       "fname": "Leila_Report.xlsm"
+      },
+      {
+       "t": "gs",
+       "kind": "mc",
+       "q": [
+        "صباح جديد: شغّل زرار ليلى على ملف النهارده",
+        "A new morning: run Leila's button on today's file"
+       ],
+       "src": [
+        [
+         "Agent",
+         "Team",
+         "Calls",
+         "AHT"
+        ],
+        [
+         "Hala",
+         "Team A",
+         41,
+         280
+        ],
+        [
+         "Tarek",
+         "Team A",
+         50,
+         210
+        ],
+        [
+         "Yara",
+         "Team A",
+         66,
+         256
+        ],
+        [
+         "Basel",
+         "Team B",
+         37,
+         233
+        ],
+        [
+         "Dina",
+         "Team B",
+         54,
+         224
+        ],
+        [
+         "Fady",
+         "Team B",
+         58,
+         315
+        ],
+        [
+         "Mai",
+         "Team C",
+         59,
+         230
+        ],
+        [
+         "Nader",
+         "Team C",
+         54,
+         275
+        ],
+        [
+         "Reem",
+         "Team C",
+         50,
+         258
+        ]
+       ],
+       "ops": [
+        {
+         "say": [
+          "دوس زرار MorningReport",
+          "Press the MorningReport button"
+         ],
+         "btn": "shape",
+         "do": {
+          "op": "run"
+         }
+        }
+       ],
+       "x": [
+        "45 دقيقة بقوا ثانية واحدة. ليلى بتشكرك 💚",
+        "45 minutes became one second. Leila thanks you 💚"
+       ],
+       "recorded0": [
+        {
+         "op": "sortSheet",
+         "col": "Calls",
+         "desc": true
+        },
+        {
+         "op": "cf",
+         "col": "AHT",
+         "gt": 300,
+         "color": "red"
+        },
+        {
+         "op": "fill"
+        },
+        {
+         "op": "autofit"
+        }
+       ],
+       "macro0": "MorningReport",
+       "button0": true,
+       "tab0": "Home",
+       "fname": "Leila_Report.xlsm"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "interviews": [
+  {
+   "id": "E6",
+   "story": 134,
+   "icon": "🎓",
+   "sim": true,
+   "time": 480,
+   "free": true,
+   "title": [
+    "E10 · داشبورد وأتمتة",
+    "E10 · Dashboards & automation"
+   ],
+   "intro": [
+    "5 مهام زي اللي بتيجي في إنترفيوهات الداتا: Power Query وداشبورد وماكرو. من غير تلميحات، والدرجة على الدوسة الصح من أول مرة 🎓",
+    "5 tasks like real data interviews: Power Query, a dashboard and a macro. No hints, and you score on the right press the first time 🎓"
+   ],
+   "sheets": [
+    {
+     "id": "E6_s",
+     "icon": "🎓",
+     "title": [
+      "E10 · داشبورد وأتمتة",
+      "E10 · Dashboards & automation"
+     ],
+     "tasks": [
+      {
+       "id": "e6a"
+      },
+      {
+       "id": "e6b"
+      },
+      {
+       "id": "e6c"
+      },
+      {
+       "id": "e6d"
+      },
+      {
+       "id": "e6e"
+      }
+     ],
+     "steps": [
+      {
+       "t": "gs",
+       "kind": "pq",
+       "q": [
+        "نضّف الجدول: شيل «Notes» وخلّي «Qty» رقم",
+        "Clean the table: drop Notes and make Qty a number"
+       ],
+       "src": [
+        [
+         "Region",
+         "Customer",
+         "Product",
+         "Qty",
+         "Notes"
+        ],
+        [
+         "Cairo",
+         "Ahmed",
+         "Tea",
+         "12",
+         "x"
+        ],
+        [
+         "Giza",
+         "Mona",
+         "Cake",
+         "5",
+         ""
+        ],
+        [
+         "Alex",
+         "Omar",
+         "Juice",
+         "8",
+         "VIP"
+        ]
+       ],
+       "ops": [
+        {
+         "say": [
+          "احذف «Notes»",
+          "Remove Notes"
+         ],
+         "btn": "Home/Remove Columns",
+         "pick": "col:Notes",
+         "do": {
+          "op": "removeCols",
+          "cols": [
+           "Notes"
+          ]
+         },
+         "step": "Removed Columns"
+        },
+        {
+         "say": [
+          "«Qty» ← «Whole Number»",
+          "Qty → Whole Number"
+         ],
+         "btn": "Transform/Data Type",
+         "pick": "col:Qty",
+         "opts": [
+          "Text",
+          "Whole Number",
+          "Date"
+         ],
+         "opt": "Whole Number",
+         "do": {
+          "op": "type",
+          "col": "Qty",
+          "ty": "num"
+         },
+         "step": "Changed Type"
+        }
+       ],
+       "x": [
+        "نضيف.",
+        "Clean."
+       ],
+       "tab0": "Home",
+       "steps0": [
+        "Source"
+       ]
+      },
+      {
+       "t": "gs",
+       "kind": "pq",
+       "q": [
+        "حوّل أعمدة الشهور لصفوف (القسم يفضل ثابت)",
+        "Turn the month columns into rows (keep the department)"
+       ],
+       "src": [
+        [
+         "Department",
+         "Jan",
+         "Feb",
+         "Mar",
+         "Apr"
+        ],
+        [
+         "HR",
+         42000,
+         41500,
+         43000,
+         44200
+        ],
+        [
+         "Sales",
+         98000,
+         102500,
+         99800,
+         110300
+        ],
+        [
+         "IT",
+         65000,
+         66100,
+         64900,
+         67000
+        ],
+        [
+         "Finance",
+         51000,
+         50200,
+         52800,
+         53100
+        ]
+       ],
+       "ops": [
+        {
+         "say": [
+          "على «Department»: «Unpivot Columns» ← الاختيار الصح",
+          "On Department: Unpivot Columns → the right option"
+         ],
+         "btn": "Transform/Unpivot Columns",
+         "pick": "col:Department",
+         "opts": [
+          "Unpivot Columns",
+          "Unpivot Other Columns",
+          "Unpivot Only Selected Columns"
+         ],
+         "opt": "Unpivot Other Columns",
+         "do": {
+          "op": "unpivot",
+          "keep": [
+           "Department"
+          ],
+          "attr": "Attribute",
+          "value": "Value"
+         },
+         "step": "Unpivoted Other Columns"
+        }
+       ],
+       "x": [
+        "صح.",
+        "Right."
+       ],
+       "tab0": "Home",
+       "steps0": [
+        "Source"
+       ]
+      },
+      {
+       "t": "gs",
+       "kind": "pq",
+       "q": [
+        "هات السعر من جدول Prices واحسب الإجمالي",
+        "Bring the price from Prices and calculate the total"
+       ],
+       "src": [
+        [
+         "Order",
+         "Item",
+         "Qty"
+        ],
+        [
+         "O-101",
+         "Tea",
+         12
+        ],
+        [
+         "O-102",
+         "Cake",
+         4
+        ],
+        [
+         "O-103",
+         "Juice",
+         9
+        ],
+        [
+         "O-104",
+         "Coffee",
+         6
+        ],
+        [
+         "O-105",
+         "Tea",
+         20
+        ],
+        [
+         "O-106",
+         "Cake",
+         2
+        ]
+       ],
+       "ops": [
+        {
+         "say": [
+          "«Merge Queries» على «Item»",
+          "Merge Queries on Item"
+         ],
+         "btn": "Home/Merge Queries",
+         "pick": "col:Item",
+         "opts": [
+          "Prices",
+          "Customers"
+         ],
+         "opt": "Prices",
+         "do": {
+          "op": "merge",
+          "table": "Prices",
+          "on": "Item",
+          "add": [
+           "Price"
+          ]
+         },
+         "step": "Merged Queries"
+        },
+        {
+         "say": [
+          "عمود Total",
+          "A Total column"
+         ],
+         "btn": "Add Column/Custom Column",
+         "opts": [
+          "[Qty] * [Price]",
+          "[Qty] + [Price]",
+          "[Price] / [Qty]"
+         ],
+         "opt": "[Qty] * [Price]",
+         "do": {
+          "op": "addCol",
+          "name": "Total",
+          "a": "Qty",
+          "b": "Price",
+          "f": "mul"
+         },
+         "step": "Added Custom"
+        }
+       ],
+       "x": [
+        "صح.",
+        "Right."
+       ],
+       "tables": {
+        "Prices": [
+         [
+          "Item",
+          "Price",
+          "Category"
+         ],
+         [
+          "Tea",
+          10,
+          "Drinks"
+         ],
+         [
+          "Coffee",
+          25,
+          "Drinks"
+         ],
+         [
+          "Juice",
+          15,
+          "Drinks"
+         ],
+         [
+          "Cake",
+          40,
+          "Bakery"
+         ]
+        ],
+        "Customers": [
+         [
+          "Customer",
+          "City"
+         ],
+         [
+          "Ahmed",
+          "Cairo"
+         ],
+         [
+          "Mona",
+          "Giza"
+         ]
+        ]
+       },
+       "tab0": "Home",
+       "steps0": [
+        "Source"
+       ]
+      },
+      {
+       "t": "gs",
+       "kind": "db",
+       "q": [
+        "خلّي فلتر المنطقة يتحكّم في كل المخططات، وبعدين اختار North",
+        "Make the Region filter control every chart, then pick North"
+       ],
+       "src": [
+        [
+         "Year",
+         "Month",
+         "Region",
+         "Salesperson",
+         "Type",
+         "Sales"
+        ],
+        [
+         2015,
+         "Jan",
+         "North",
+         "Ziad",
+         "Ice Cream",
+         560
+        ],
+        [
+         2015,
+         "Feb",
+         "Central",
+         "Ziad",
+         "Frozen Yogurt",
+         1360
+        ],
+        [
+         2015,
+         "Mar",
+         "West",
+         "Ziad",
+         "Ice Cream",
+         1225
+        ],
+        [
+         2015,
+         "Apr",
+         "South",
+         "Sara",
+         "Ice Cream",
+         1085
+        ],
+        [
+         2015,
+         "May",
+         "South",
+         "Mona",
+         "Frozen Yogurt",
+         2480
+        ],
+        [
+         2015,
+         "Jul",
+         "North",
+         "Adam",
+         "Ice Cream",
+         2030
+        ],
+        [
+         2015,
+         "Aug",
+         "North",
+         "Adam",
+         "Ice Cream",
+         2625
+        ],
+        [
+         2015,
+         "Sep",
+         "North",
+         "Mona",
+         "Frozen Yogurt",
+         1840
+        ],
+        [
+         2015,
+         "Oct",
+         "Central",
+         "Mona",
+         "Frozen Yogurt",
+         2080
+        ],
+        [
+         2015,
+         "Nov",
+         "West",
+         "Adam",
+         "Tasty Treats",
+         550
+        ]
+       ],
+       "ops": [
+        {
+         "say": [
+          "مقسّم على «Region»",
+          "A slicer on Region"
+         ],
+         "btn": "PivotTable Analyze/Insert Slicer",
+         "opts": [
+          "Year",
+          "Region",
+          "Type"
+         ],
+         "opt": "Region",
+         "do": {
+          "op": "slicer",
+          "field": "Region"
+         }
+        },
+        {
+         "say": [
+          "اربطه بالكل",
+          "Link it to all"
+         ],
+         "btn": "Slicer/Report Connections",
+         "opts": [
+          "PivotTable1 فقط",
+          "كل الجداول المحورية"
+         ],
+         "opt": "كل الجداول المحورية",
+         "do": {
+          "op": "connect"
+         }
+        },
+        {
+         "say": [
+          "North",
+          "North"
+         ],
+         "btn": "sl:Region/North",
+         "do": {
+          "op": "filter",
+          "field": "Region",
+          "value": "North"
+         }
+        }
+       ],
+       "x": [
+        "صح.",
+        "Right."
+       ],
+       "charts": [
+        {
+         "title": "Type",
+         "by": "Type",
+         "val": "Sales",
+         "type": "col"
+        },
+        {
+         "title": "Salesperson",
+         "by": "Salesperson",
+         "val": "Sales",
+         "type": "col"
+        }
+       ],
+       "tab0": "Insert",
+       "fname": "Dashboard.xlsx"
+      },
+      {
+       "t": "gs",
+       "kind": "mc",
+       "q": [
+        "سجّل ماكرو بيخلّي العناوين Bold ويظبط الأعمدة، وحطّله زرار",
+        "Record a macro that bolds the headers and fits the columns, then add a button"
+       ],
+       "src": [
+        [
+         "Branch",
+         "Sales"
+        ],
+        [
+         "Cairo",
+         18500
+        ],
+        [
+         "Giza",
+         12750
+        ]
+       ],
+       "ops": [
+        {
+         "say": [
+          "ابدأ التسجيل (FormatReport)",
+          "Start recording (FormatReport)"
+         ],
+         "btn": "Developer/Record Macro",
+         "opts": [
+          "FormatReport",
+          "Format Report"
+         ],
+         "opt": "FormatReport",
+         "do": {
+          "op": "recStart",
+          "name": "FormatReport"
+         }
+        },
+        {
+         "say": [
+          "Bold للصف 1",
+          "Bold row 1"
+         ],
+         "btn": "Home/Bold",
+         "pick": "row:1",
+         "do": {
+          "op": "bold"
+         }
+        },
+        {
+         "say": [
+          "ظبط عرض الأعمدة",
+          "Fit the columns"
+         ],
+         "btn": "Home/AutoFit",
+         "do": {
+          "op": "autofit"
+         }
+        },
+        {
+         "say": [
+          "وقّف التسجيل",
+          "Stop recording"
+         ],
+         "btn": "Developer/Stop Recording",
+         "do": {
+          "op": "recStop"
+         }
+        },
+        {
+         "say": [
+          "زرار",
+          "A button"
+         ],
+         "btn": "Developer/Insert",
+         "opts": [
+          "Button (Form Control)",
+          "Check Box"
+         ],
+         "opt": "Button (Form Control)",
+         "do": {
+          "op": "addButton"
+         }
+        }
+       ],
+       "x": [
+        "صح.",
+        "Right."
+       ],
+       "tab0": "Home",
+       "fname": "Report.xlsm"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

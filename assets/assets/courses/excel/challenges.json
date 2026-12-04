@@ -5796,5 +5796,1149 @@
    "XMATCH تعطي رقم موضع القيمة، وليس القيمة",
    "XMATCH gives the position number, not the value itself"
   ]
+ },
+ {
+  "l": 113,
+  "q": [
+   "ما الفكرة الأساسية للأتمتة في إكسل؟",
+   "What is the core idea of automation in Excel?"
+  ],
+  "o": [
+   [
+    "تبني الخطوات مرة ثم تُعاد وحدها",
+    "Build the steps once, then they repeat by themselves"
+   ],
+   [
+    "تكتب البيانات أسرع",
+    "Type the data faster"
+   ],
+   [
+    "تحذف الملفات القديمة",
+    "Delete old files"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "البيانات تتغيّر، والخطوات المبنية مرة واحدة تُعاد عليها.",
+   "The data changes; steps built once run on it again."
+  ]
+ },
+ {
+  "l": 113,
+  "q": [
+   "أي زر يحدّث كل التقارير والاستعلامات في الملف؟",
+   "Which button updates every report and query in the file?"
+  ],
+  "o": [
+   [
+    "Refresh All",
+    "Refresh All"
+   ],
+   [
+    "Save As",
+    "Save As"
+   ],
+   [
+    "Undo",
+    "Undo"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "«Refresh All» في تبويب «Data».",
+   "Refresh All on the Data tab."
+  ]
+ },
+ {
+  "l": 114,
+  "q": [
+   "ماذا يحدث للمعادلة عند إضافة صف جديد إلى «Table»؟",
+   "What happens to a formula when you add a row to a Table?"
+  ],
+  "o": [
+   [
+    "تمتد إلى الصف الجديد وحدها",
+    "It extends to the new row by itself"
+   ],
+   [
+    "تُحذف",
+    "It is deleted"
+   ],
+   [
+    "تتحوّل إلى نص",
+    "It turns into text"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "الجدول الذكي يمدّ المعادلات تلقائيًا.",
+   "A smart Table extends formulas automatically."
+  ]
+ },
+ {
+  "l": 114,
+  "q": [
+   "ما اسم الخطوط الملوّنة بالتبادل في الجدول الذكي؟",
+   "What are the alternating coloured lines in a Table called?"
+  ],
+  "o": [
+   [
+    "Banded Rows",
+    "Banded Rows"
+   ],
+   [
+    "Gridlines",
+    "Gridlines"
+   ],
+   [
+    "Borders",
+    "Borders"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "«Banded Rows» تسهّل قراءة الصفوف.",
+   "Banded Rows make the rows easier to read."
+  ]
+ },
+ {
+  "l": 115,
+  "q": [
+   "في قائمة «Data Validation» من نوع «List»، كيف تفصل بين الاختيارات؟",
+   "In a List-type Data Validation, how do you separate the choices?"
+  ],
+  "o": [
+   [
+    "بفاصلة",
+    "With a comma"
+   ],
+   [
+    "بمسافة فقط",
+    "With a space only"
+   ],
+   [
+    "بنقطتين",
+    "With a colon"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "مثل Cairo,Giza,Alex.",
+   "Like Cairo,Giza,Alex."
+  ]
+ },
+ {
+  "l": 115,
+  "q": [
+   "القائمة المنسدلة في H1 والمعادلة تقرأ H1. ماذا يحدث عند تغيير الاختيار؟",
+   "The dropdown is in H1 and the formula reads H1. What happens when you change the choice?"
+  ],
+  "o": [
+   [
+    "يتغيّر الناتج وحده",
+    "The result changes by itself"
+   ],
+   [
+    "يظهر خطأ",
+    "An error appears"
+   ],
+   [
+    "لا يحدث شيء",
+    "Nothing happens"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "المعادلة مرتبطة بالخلية فتتبع الاختيار.",
+   "The formula is linked to the cell, so it follows the choice."
+  ]
+ },
+ {
+  "l": 116,
+  "q": [
+   "أي دالة تُخرج قائمة مرتبة تتحدّث وحدها؟",
+   "Which function returns a sorted list that updates by itself?"
+  ],
+  "o": [
+   [
+    "SORT",
+    "SORT"
+   ],
+   [
+    "SUM",
+    "SUM"
+   ],
+   [
+    "LEN",
+    "LEN"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "SORT تعيد ترتيب البيانات كلما تغيّرت.",
+   "SORT re-sorts the data whenever it changes."
+  ]
+ },
+ {
+  "l": 116,
+  "q": [
+   "ماذا يظهر لو كان مكان القائمة المنسكبة مشغولًا؟",
+   "What shows if the spill area is blocked?"
+  ],
+  "o": [
+   [
+    "#SPILL!",
+    "#SPILL!"
+   ],
+   [
+    "#N/A",
+    "#N/A"
+   ],
+   [
+    "#DIV/0!",
+    "#DIV/0!"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "#SPILL! يعني أن خلايا النتيجة ليست فارغة.",
+   "#SPILL! means the result cells are not empty."
+  ]
+ },
+ {
+  "l": 117,
+  "q": [
+   "تريد تلوين أعلى 3 قيم تلقائيًا. أي قائمة تستخدم؟",
+   "You want to colour the top 3 values automatically. Which menu?"
+  ],
+  "o": [
+   [
+    "Top/Bottom Rules",
+    "Top/Bottom Rules"
+   ],
+   [
+    "Data Bars",
+    "Data Bars"
+   ],
+   [
+    "Clear Rules",
+    "Clear Rules"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "«Top/Bottom Rules» ثم «Top 10 Items» وتغيّر العدد إلى 3.",
+   "Top/Bottom Rules, then Top 10 Items, and change it to 3."
+  ]
+ },
+ {
+  "l": 117,
+  "q": [
+   "أي تنسيق يرسم شريطًا داخل الخلية بطول القيمة؟",
+   "Which format draws a bar inside the cell sized by the value?"
+  ],
+  "o": [
+   [
+    "Data Bars",
+    "Data Bars"
+   ],
+   [
+    "Color Scales",
+    "Color Scales"
+   ],
+   [
+    "Icon Sets",
+    "Icon Sets"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "«Data Bars» تجعل المقارنة سريعة بالعين.",
+   "Data Bars make comparing quick at a glance."
+  ]
+ },
+ {
+  "l": 118,
+  "q": [
+   "أين تُكتب خطوات «Power Query» بلغتها الأصلية؟",
+   "Where are Power Query steps written in its own language?"
+  ],
+  "o": [
+   [
+    "Advanced Editor",
+    "Advanced Editor"
+   ],
+   [
+    "Name Box",
+    "Name Box"
+   ],
+   [
+    "Status Bar",
+    "Status Bar"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "«Advanced Editor» يعرض الكود الذي تكتبه الخطوات بلغة M.",
+   "Advanced Editor shows the M code the steps write."
+  ]
+ },
+ {
+  "l": 118,
+  "q": [
+   "ما الذي يفتح محرر «Power Query» بعد اختيار الملف؟",
+   "What opens the Power Query editor after choosing the file?"
+  ],
+  "o": [
+   [
+    "Transform Data",
+    "Transform Data"
+   ],
+   [
+    "Print",
+    "Print"
+   ],
+   [
+    "Freeze Panes",
+    "Freeze Panes"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "«Transform Data» يفتح المحرر لتنظيف البيانات قبل تحميلها.",
+   "Transform Data opens the editor to clean before loading."
+  ]
+ },
+ {
+  "l": 119,
+  "q": [
+   "عمود أرقام مكتوب كنص. ما الحل في «Power Query»؟",
+   "A number column is stored as text. What is the fix in Power Query?"
+  ],
+  "o": [
+   [
+    "تغيير «Data Type» إلى رقم",
+    "Change Data Type to a number"
+   ],
+   [
+    "حذف العمود",
+    "Delete the column"
+   ],
+   [
+    "«Fill Down»",
+    "Fill Down"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "نوع البيانات الصحيح يجعل الجمع والترتيب يعملان.",
+   "The right data type makes totals and sorting work."
+  ]
+ },
+ {
+  "l": 119,
+  "q": [
+   "أي أمر يقسم «Ahmed Saleh» إلى اسم أول واسم أخير؟",
+   "Which command splits \"Ahmed Saleh\" into first and last name?"
+  ],
+  "o": [
+   [
+    "Split Column",
+    "Split Column"
+   ],
+   [
+    "Merge Queries",
+    "Merge Queries"
+   ],
+   [
+    "Group By",
+    "Group By"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "«Split Column» حسب المسافة.",
+   "Split Column by the space."
+  ]
+ },
+ {
+  "l": 120,
+  "q": [
+   "بعد «Unpivot» ما اسم العمود الذي يحوي أسماء الأعمدة القديمة؟",
+   "After Unpivot, which column holds the old column names?"
+  ],
+  "o": [
+   [
+    "Attribute",
+    "Attribute"
+   ],
+   [
+    "Value",
+    "Value"
+   ],
+   [
+    "Index",
+    "Index"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "«Attribute» يحمل الأسماء، و«Value» يحمل الأرقام.",
+   "Attribute holds the names; Value holds the numbers."
+  ]
+ },
+ {
+  "l": 120,
+  "q": [
+   "لماذا نفضّل البيانات «الطويلة» للتحليل؟",
+   "Why do we prefer \"long\" data for analysis?"
+  ],
+  "o": [
+   [
+    "لأن الجداول المحورية والمخططات تقرؤها بسهولة",
+    "Pivots and charts read it easily"
+   ],
+   [
+    "لأنها أصغر حجمًا دائمًا",
+    "It is always smaller"
+   ],
+   [
+    "لأنها ملوّنة",
+    "It is coloured"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "عمود لكل نوع من المعلومات وصف لكل حدث.",
+   "One column per kind of fact and one row per event."
+  ]
+ },
+ {
+  "l": 121,
+  "q": [
+   "ما العمود المطلوب لدمج جدولين؟",
+   "What column do you need to merge two tables?"
+  ],
+  "o": [
+   [
+    "عمود مشترك بينهما",
+    "A column they share"
+   ],
+   [
+    "عمود فارغ",
+    "An empty column"
+   ],
+   [
+    "عمود التاريخ فقط",
+    "Only a date column"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "الدمج يطابق الصفوف على العمود المشترك.",
+   "Merging matches rows on the shared column."
+  ]
+ },
+ {
+  "l": 121,
+  "q": [
+   "بعد الدمج يظهر عمود جديد فيه جدول. ماذا تفعل؟",
+   "After merging a new column holds a table. What do you do?"
+  ],
+  "o": [
+   [
+    "توسّعه وتختار الأعمدة المطلوبة",
+    "Expand it and pick the columns you need"
+   ],
+   [
+    "تحذف الدمج",
+    "Undo the merge"
+   ],
+   [
+    "تتركه كما هو",
+    "Leave it as it is"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "زر التوسيع بجوار العنوان يُخرج الأعمدة.",
+   "The expand button by the header brings the columns out."
+  ]
+ },
+ {
+  "l": 122,
+  "q": [
+   "ماذا يحدث في «Append» لو اختلف اسم عمود في ملف؟",
+   "In Append, what happens if a column name differs in one file?"
+  ],
+  "o": [
+   [
+    "يظهر عمود جديد بقيم فارغة",
+    "A new column with empty values appears"
+   ],
+   [
+    "يُحذف الملف",
+    "The file is deleted"
+   ],
+   [
+    "يتوقف إكسل",
+    "Excel stops"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "لذلك يجب أن تتطابق أسماء الأعمدة.",
+   "That is why column names must match."
+  ]
+ },
+ {
+  "l": 122,
+  "q": [
+   "أين تضع ملفات الشهور حتى تدخل التقرير وحدها؟",
+   "Where do you keep monthly files so they join the report by themselves?"
+  ],
+  "o": [
+   [
+    "في مجلد واحد مع «From Folder»",
+    "In one folder with From Folder"
+   ],
+   [
+    "على سطح المكتب متفرقة",
+    "Scattered on the desktop"
+   ],
+   [
+    "في البريد",
+    "In email"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "كل ملف جديد في المجلد يدخل مع التحديث.",
+   "Every new file in the folder joins on refresh."
+  ]
+ },
+ {
+  "l": 123,
+  "q": [
+   "أي عملية في «Group By» تعطي متوسط مدة المكالمة لكل فريق؟",
+   "Which Group By operation gives the average call time per team?"
+  ],
+  "o": [
+   [
+    "Average",
+    "Average"
+   ],
+   [
+    "Sum",
+    "Sum"
+   ],
+   [
+    "Count Rows",
+    "Count Rows"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "«Average» على عمود المدة.",
+   "Average on the time column."
+  ]
+ },
+ {
+  "l": 123,
+  "q": [
+   "هل يمكن التجميع حسب عمودين معًا؟",
+   "Can you group by two columns together?"
+  ],
+  "o": [
+   [
+    "نعم، من «Advanced»",
+    "Yes, from Advanced"
+   ],
+   [
+    "لا أبدًا",
+    "Never"
+   ],
+   [
+    "فقط بالأرقام",
+    "Only with numbers"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "«Advanced» يسمح بأكثر من عمود وأكثر من عملية.",
+   "Advanced allows more columns and operations."
+  ]
+ },
+ {
+  "l": 124,
+  "q": [
+   "كيف يتحدّث التقرير عند فتح الملف وحده؟",
+   "How does the report update by itself when the file opens?"
+  ],
+  "o": [
+   [
+    "من خصائص الاستعلام: «Refresh data when opening the file»",
+    "Query properties: Refresh data when opening the file"
+   ],
+   [
+    "بحفظ الملف مرتين",
+    "Saving twice"
+   ],
+   [
+    "بإغلاق إكسل",
+    "Closing Excel"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "خيار في خصائص الاستعلام.",
+   "An option in the query properties."
+  ]
+ },
+ {
+  "l": 124,
+  "q": [
+   "أين ترى كل الاستعلامات في الملف؟",
+   "Where do you see all the queries in the file?"
+  ],
+  "o": [
+   [
+    "Queries & Connections",
+    "Queries & Connections"
+   ],
+   [
+    "Page Layout",
+    "Page Layout"
+   ],
+   [
+    "Comments",
+    "Comments"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "من تبويب «Data».",
+   "From the Data tab."
+  ]
+ },
+ {
+  "l": 125,
+  "q": [
+   "أين تضع الحقل الذي تريد تجميعه بالأرقام في الجدول المحوري؟",
+   "Where do you put the field you want to total in a Pivot?"
+  ],
+  "o": [
+   [
+    "Values",
+    "Values"
+   ],
+   [
+    "Rows",
+    "Rows"
+   ],
+   [
+    "Filters",
+    "Filters"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "«Values» يجمع أو يعدّ الأرقام.",
+   "Values sums or counts the numbers."
+  ]
+ },
+ {
+  "l": 125,
+  "q": [
+   "أي تبويب يظهر عند الضغط داخل الجدول المحوري؟",
+   "Which tab appears when you click inside a Pivot?"
+  ],
+  "o": [
+   [
+    "PivotTable Analyze",
+    "PivotTable Analyze"
+   ],
+   [
+    "Review",
+    "Review"
+   ],
+   [
+    "Draw",
+    "Draw"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "فيه «Refresh» و«Insert Slicer» وغيرهما.",
+   "It holds Refresh, Insert Slicer and more."
+  ]
+ },
+ {
+  "l": 126,
+  "q": [
+   "ما أفضل اسم لورقة جدول «المبيعات حسب البائع»؟",
+   "Best name for the \"sales by salesperson\" Pivot sheet?"
+  ],
+  "o": [
+   [
+    "SalesPerson",
+    "SalesPerson"
+   ],
+   [
+    "Sheet7",
+    "Sheet7"
+   ],
+   [
+    "Copy",
+    "Copy"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "اسم واضح يسهّل الوصول إلى مصدر كل مخطط.",
+   "A clear name makes each chart's source easy to find."
+  ]
+ },
+ {
+  "l": 126,
+  "q": [
+   "لماذا نفصل أوراق الجداول المحورية عن ورقة الداشبورد؟",
+   "Why keep Pivot sheets apart from the dashboard sheet?"
+  ],
+  "o": [
+   [
+    "ليبقى الداشبورد نظيفًا للعرض فقط",
+    "So the dashboard stays clean for display"
+   ],
+   [
+    "لأن إكسل يمنع غير ذلك",
+    "Excel forbids anything else"
+   ],
+   [
+    "لتصغير الخط",
+    "To shrink the font"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "الأوراق الخلفية للحساب، والداشبورد للعرض.",
+   "Back sheets calculate; the dashboard displays."
+  ]
+ },
+ {
+  "l": 127,
+  "q": [
+   "أي مخطط يناسب مقارنة مبيعات خمسة بائعين؟",
+   "Which chart suits comparing five salespeople?"
+  ],
+  "o": [
+   [
+    "أعمدة Column",
+    "Column"
+   ],
+   [
+    "دائري Pie",
+    "Pie"
+   ],
+   [
+    "خطي Line",
+    "Line"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "الأعمدة تقارن بين فئات منفصلة.",
+   "Columns compare separate categories."
+  ]
+ },
+ {
+  "l": 127,
+  "q": [
+   "من أين تنشئ «PivotChart» مباشرة؟",
+   "Where do you create a PivotChart directly?"
+  ],
+  "o": [
+   [
+    "«Insert» ثم «PivotChart»",
+    "Insert, then PivotChart"
+   ],
+   [
+    "«View» ثم «Zoom»",
+    "View, then Zoom"
+   ],
+   [
+    "«File» ثم «Print»",
+    "File, then Print"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "أو من «PivotTable Analyze» بعد إنشاء الجدول.",
+   "Or from PivotTable Analyze after building the Pivot."
+  ]
+ },
+ {
+  "l": 128,
+  "q": [
+   "ماذا يفعل المقسّم «Slicer»؟",
+   "What does a Slicer do?"
+  ],
+  "o": [
+   [
+    "يفلتر الجداول المحورية بأزرار",
+    "Filters Pivots with buttons"
+   ],
+   [
+    "يرسم مخططًا",
+    "Draws a chart"
+   ],
+   [
+    "يحذف البيانات",
+    "Deletes data"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "أزرار فلترة واضحة للداشبورد.",
+   "Clear filter buttons for the dashboard."
+  ]
+ },
+ {
+  "l": 128,
+  "q": [
+   "كيف تختار أكثر من قيمة في المقسّم؟",
+   "How do you pick more than one value in a slicer?"
+  ],
+  "o": [
+   [
+    "Multi-Select",
+    "Multi-Select"
+   ],
+   [
+    "Clear Filter",
+    "Clear Filter"
+   ],
+   [
+    "Refresh",
+    "Refresh"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "زر «Multi-Select» أعلى المقسّم أو Ctrl مع الضغط.",
+   "The Multi-Select button on the slicer, or Ctrl + click."
+  ]
+ },
+ {
+  "l": 129,
+  "q": [
+   "ما الذي يجعل الداشبورد يُقرأ بسرعة؟",
+   "What makes a dashboard quick to read?"
+  ],
+  "o": [
+   [
+    "عنوان واضح وترتيب حسب الأهمية",
+    "A clear title and order by importance"
+   ],
+   [
+    "ألوان كثيرة",
+    "Many colours"
+   ],
+   [
+    "خطوط صغيرة جدًا",
+    "Tiny fonts"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "الأهم في الأعلى والمقسّمات على الجانب.",
+   "Most important on top, slicers on the side."
+  ]
+ },
+ {
+  "l": 129,
+  "q": [
+   "من أين تخفي أزرار الحقول من المخطط المحوري؟",
+   "Where do you hide field buttons on a PivotChart?"
+  ],
+  "o": [
+   [
+    "«PivotTable Analyze» ثم «Field Buttons»",
+    "PivotTable Analyze, then Field Buttons"
+   ],
+   [
+    "«Home» ثم «Bold»",
+    "Home, then Bold"
+   ],
+   [
+    "«Data» ثم «Sort»",
+    "Data, then Sort"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "إخفاؤها يجعل المخطط أنظف.",
+   "Hiding them makes the chart cleaner."
+  ]
+ },
+ {
+  "l": 130,
+  "q": [
+   "ما أول خطوة لبناء داشبورد من ثلاثة ملفات سنوية؟",
+   "First step to build a dashboard from three yearly files?"
+  ],
+  "o": [
+   [
+    "جمعها في جدول واحد بـ «Append»",
+    "Stack them into one table with Append"
+   ],
+   [
+    "رسم المخططات",
+    "Draw the charts"
+   ],
+   [
+    "إضافة المقسّمات",
+    "Add the slicers"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "البيانات الموحّدة أساس كل ما بعدها.",
+   "Unified data is the base of everything after."
+  ]
+ },
+ {
+  "l": 130,
+  "q": [
+   "بعد إضافة سنة 2016 إلى المجلد، كيف يظهر في الداشبورد؟",
+   "After adding 2016 to the folder, how does it reach the dashboard?"
+  ],
+  "o": [
+   [
+    "Refresh All",
+    "Refresh All"
+   ],
+   [
+    "Copy and paste",
+    "Copy and paste"
+   ],
+   [
+    "New file",
+    "New file"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "التحديث يعيد كل الخطوات ويُدخل السنة الجديدة.",
+   "Refresh re-runs every step and brings the new year in."
+  ]
+ },
+ {
+  "l": 131,
+  "q": [
+   "أين يُحفظ الماكرو ليعمل في كل الملفات؟",
+   "Where is a macro saved to work in every file?"
+  ],
+  "o": [
+   [
+    "Personal Macro Workbook",
+    "Personal Macro Workbook"
+   ],
+   [
+    "This Workbook",
+    "This Workbook"
+   ],
+   [
+    "New Workbook",
+    "New Workbook"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "«Personal Macro Workbook» يجعله متاحًا دائمًا على جهازك.",
+   "Personal Macro Workbook keeps it available on your computer."
+  ]
+ },
+ {
+  "l": 131,
+  "q": [
+   "ماذا تفعل قبل تسجيل ماكرو يعمل من أي خلية؟",
+   "What do you do before recording a macro that works from any cell?"
+  ],
+  "o": [
+   [
+    "Use Relative References",
+    "Use Relative References"
+   ],
+   [
+    "Stop Recording",
+    "Stop Recording"
+   ],
+   [
+    "Freeze Panes",
+    "Freeze Panes"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "المراجع النسبية تسجّل الحركة لا العناوين الثابتة.",
+   "Relative references record the move, not fixed addresses."
+  ]
+ },
+ {
+  "l": 132,
+  "q": [
+   "كيف تغيّر النص المكتوب على زر الماكرو؟",
+   "How do you change the text on a macro button?"
+  ],
+  "o": [
+   [
+    "بالزر الأيمن ثم «Edit Text»",
+    "Right-click, then Edit Text"
+   ],
+   [
+    "بحذف الماكرو",
+    "Delete the macro"
+   ],
+   [
+    "لا يمكن",
+    "You cannot"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "اكتب اسمًا واضحًا مثل «جهّز التقرير».",
+   "Write a clear name like \"Prepare report\"."
+  ]
+ },
+ {
+  "l": 132,
+  "q": [
+   "ما الفائدة الكبرى لزر الماكرو؟",
+   "What is the big benefit of a macro button?"
+  ],
+  "o": [
+   [
+    "أي شخص يشغّل الأتمتة بضغطة",
+    "Anyone runs the automation with one press"
+   ],
+   [
+    "تكبير الملف",
+    "Making the file bigger"
+   ],
+   [
+    "تغيير اللغة",
+    "Changing the language"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "لا يحتاج المستخدم معرفة الماكرو.",
+   "The user needs no macro knowledge."
+  ]
+ },
+ {
+  "l": 133,
+  "q": [
+   "ماذا يسجّل المسجّل إذا ضغطت زرًا بالخطأ ثم تراجعت؟",
+   "What does the recorder save if you press a wrong button then undo?"
+  ],
+  "o": [
+   [
+    "يسجّل الخطأ والتراجع معًا",
+    "Both the mistake and the undo"
+   ],
+   [
+    "لا شيء",
+    "Nothing"
+   ],
+   [
+    "يتوقف وحده",
+    "It stops by itself"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "لذلك خطّط خطواتك قبل التسجيل.",
+   "So plan your steps before recording."
+  ]
+ },
+ {
+  "l": 133,
+  "q": [
+   "ما الأنسب لترتيب الموظفين من الأعلى داخل الماكرو؟",
+   "What is best for sorting staff from the top inside a macro?"
+  ],
+  "o": [
+   [
+    "Sort Largest to Smallest",
+    "Sort Largest to Smallest"
+   ],
+   [
+    "Sort A to Z",
+    "Sort A to Z"
+   ],
+   [
+    "Clear",
+    "Clear"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "الأكبر أولًا يُظهر الأفضل في الأعلى.",
+   "Largest first puts the best on top."
+  ]
+ },
+ {
+  "l": 134,
+  "q": [
+   "في قصة ليلى، ما الذي جعل ملخص الفرق يُبنى كل يوم وحده؟",
+   "In Leila's story, what rebuilt the team summary every day?"
+  ],
+  "o": [
+   [
+    "خطوات «Power Query» مع «Refresh»",
+    "Power Query steps with Refresh"
+   ],
+   [
+    "النسخ واللصق",
+    "Copy and paste"
+   ],
+   [
+    "الطباعة",
+    "Printing"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "الاستعلام يحفظ الخطوات والتحديث يعيدها.",
+   "The query keeps the steps and refresh repeats them."
+  ]
+ },
+ {
+  "l": 134,
+  "q": [
+   "كم دقيقة وفّرت ليلى كل صباح؟",
+   "How many minutes did Leila save every morning?"
+  ],
+  "o": [
+   [
+    "45",
+    "45"
+   ],
+   [
+    "5",
+    "5"
+   ],
+   [
+    "120",
+    "120"
+   ]
+  ],
+  "a": 0,
+  "x": [
+   "التقرير الذي كان يأخذ 45 دقيقة صار ضغطة.",
+   "The 45-minute report became one press."
+  ]
  }
 ]

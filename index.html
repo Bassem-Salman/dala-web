@@ -52,6 +52,17 @@
     <span dir="ltr">Tap Share ⬆️ then “Add to Home Screen” to keep your progress.</span>
   </div>
   <script>
+    // +81 — تنزيل ملف التمرين (إكسل) من غير سيرفر.
+    window.dalaDownload = function (b64, name) {
+      try {
+        var a = document.createElement('a');
+        a.href = 'data:application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;base64,' + b64;
+        a.download = name;
+        document.body.appendChild(a);
+        a.click();
+        setTimeout(function () { a.remove(); }, 500);
+      } catch (e) {}
+    };
     // +78 — دخول جوجل (الصفحة بتروح لجوجل وترجع). لازم يشتغل قبل Flutter عشان
     // ياخد الصلاحية من آخر اللينك وينضّفه. بيتنادى من lib/web_gate_web.dart.
     window.dalaAuth = (function () {
