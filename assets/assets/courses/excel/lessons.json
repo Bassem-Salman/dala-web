@@ -30704,8 +30704,8 @@
    {
     "t": "teach",
     "m": [
-     "CHOOSE تختار عنصر من قائمة بالرقم: =CHOOSE(2,\"Jan\",\"Feb\",\"Mar\") ترجع \"Feb\". الترقيم يبدأ من 1، ومن غير رقم أو رقم أكبر من عدد العناصر ترجع خطأ.",
-     "CHOOSE picks an item from a list by its number: =CHOOSE(2,\"Jan\",\"Feb\",\"Mar\") returns \"Feb\". The numbering starts at 1, and with no number or a number past the end you get an error."
+     "CHOOSE تختار عنصرًا من قائمة برقمه: =CHOOSE(2,\"Jan\",\"Feb\",\"Mar\") تُرجع \"Feb\". الترقيم يبدأ من 1، وإذا كان الرقم 0 أو أكبر من عدد العناصر تُرجع الخطأ #VALUE!.",
+     "CHOOSE picks an item from a list by its number: =CHOOSE(2,\"Jan\",\"Feb\",\"Mar\") returns \"Feb\". The numbering starts at 1, and a number of 0 or past the end of the list returns #VALUE!."
     ],
     "d": [
      [
@@ -31550,6 +31550,70 @@
       ]
      }
     ]
+   },
+   {
+    "t": "teach",
+    "m": [
+     "ما معنى Spill (الانسكاب)؟ تكتب المعادلة في خلية واحدة فقط، هنا E2، فيضع إكسل النتائج وحده في الخلايا التي تحتها: E2 ثم E3 ثم E4، دون أن تنسخ المعادلة. وإذا كانت إحدى هذه الخلايا مشغولة يظهر الخطأ #SPILL!.",
+     "What is Spill? You type the formula in one cell only, here E2, and Excel places the results by itself in the cells below it: E2, then E3, then E4, without copying the formula. If one of those cells is not empty, you get the #SPILL! error."
+    ],
+    "d": [
+     [
+      "Item",
+      "Region",
+      "Sales",
+      "",
+      ""
+     ],
+     [
+      "Tea",
+      "Cairo",
+      100,
+      "",
+      "Tea"
+     ],
+     [
+      "Cake",
+      "Giza",
+      150,
+      "",
+      "Juice"
+     ],
+     [
+      "Tea",
+      "Giza",
+      50,
+      "",
+      "Cake"
+     ],
+     [
+      "Juice",
+      "Cairo",
+      80,
+      "",
+      ""
+     ],
+     [
+      "Cake",
+      "Cairo",
+      200,
+      "",
+      ""
+     ]
+    ],
+    "h": {
+     "E2": "f",
+     "E3": "f",
+     "E4": "f"
+    },
+    "c": [
+     "=FILTER(",
+     "A2:A6",
+     ",",
+     "B2:B6=\"Cairo\"",
+     ")"
+    ],
+    "r": "Tea\nJuice\nCake"
    },
    {
     "t": "mcq",
