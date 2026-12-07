@@ -29961,7 +29961,21 @@
          "4 صفوف × عمودين ⇒ صفان × 4 أعمدة",
          "4 rows x 2 cols becomes 2 rows x 4 cols"
         ],
-        "2 x 4"
+        "2 x 4",
+        [
+         [
+          "Item",
+          "Tea",
+          "Cake",
+          "Juice"
+         ],
+         [
+          "Qty",
+          3,
+          2,
+          5
+         ]
+        ]
        ],
        [
         "=TRANSPOSE(A1:B3)",
@@ -29969,7 +29983,19 @@
          "جدول أصغر بنفس القاعدة",
          "A smaller table, same rule"
         ],
-        "2 x 3"
+        "2 x 3",
+        [
+         [
+          "Item",
+          "Tea",
+          "Cake"
+         ],
+         [
+          "Qty",
+          3,
+          2
+         ]
+        ]
        ],
        [
         "=TRANSPOSE(A2:A4)",
@@ -29977,7 +30003,14 @@
          "عمود واحد يصير صفًا",
          "One column becomes one row"
         ],
-        "1 x 3"
+        "1 x 3",
+        [
+         [
+          "Tea",
+          "Cake",
+          "Juice"
+         ]
+        ]
        ],
        [
         "=SUM(TRANSPOSE(B2:B4))",
@@ -30330,7 +30363,24 @@
          "مديان جنب بعض",
          "Two ranges side by side"
         ],
-        "3 x 3"
+        "3 x 3",
+        [
+         [
+          "Item",
+          "Qty",
+          "Price"
+         ],
+         [
+          "Tea",
+          3,
+          10
+         ],
+         [
+          "Cake",
+          2,
+          50
+         ]
+        ]
        ],
        [
         "=HSTACK(A1:A3,C1:C3)",
@@ -30338,7 +30388,21 @@
          "عمودان متفرّقان بلا نسخ ولصق",
          "Two separate columns with no copy and paste"
         ],
-        "3 x 2"
+        "3 x 2",
+        [
+         [
+          "Item",
+          "Price"
+         ],
+         [
+          "Tea",
+          10
+         ],
+         [
+          "Cake",
+          50
+         ]
+        ]
        ],
        [
         "=VSTACK(A1:C2,A3:C3)",
@@ -30346,7 +30410,24 @@
          "مديان تحت بعض",
          "Two ranges stacked underneath"
         ],
-        "3 x 3"
+        "3 x 3",
+        [
+         [
+          "Item",
+          "Qty",
+          "Price"
+         ],
+         [
+          "Tea",
+          3,
+          10
+         ],
+         [
+          "Cake",
+          2,
+          50
+         ]
+        ]
        ],
        [
         "=HSTACK(A1:A3,B1:B3,C1:C3)",
@@ -30354,7 +30435,24 @@
          "أكتر من مدى في نفس المعادلة",
          "More than two ranges in one formula"
         ],
-        "3 x 3"
+        "3 x 3",
+        [
+         [
+          "Item",
+          "Qty",
+          "Price"
+         ],
+         [
+          "Tea",
+          3,
+          10
+         ],
+         [
+          "Cake",
+          2,
+          50
+         ]
+        ]
        ],
        [
         "=SUM(VSTACK(B2:B3,C2:C3))",
@@ -31505,7 +31603,24 @@
          "جدول كامل بشرط رقمي",
          "A whole table with a number condition"
         ],
-        "3 x 3"
+        "3 x 3",
+        [
+         [
+          "Tea",
+          "Cairo",
+          100
+         ],
+         [
+          "Cake",
+          "Giza",
+          150
+         ],
+         [
+          "Cake",
+          "Cairo",
+          200
+         ]
+        ]
        ],
        [
         "=FILTER(A2:C6,B2:B6=\"Cairo\")",
@@ -31513,7 +31628,24 @@
          "شرط نصي بين علامتي تنصيص",
          "A text condition inside quotes"
         ],
-        "3 x 3"
+        "3 x 3",
+        [
+         [
+          "Tea",
+          "Cairo",
+          100
+         ],
+         [
+          "Juice",
+          "Cairo",
+          80
+         ],
+         [
+          "Cake",
+          "Cairo",
+          200
+         ]
+        ]
        ],
        [
         "=FILTER(A2:A6,B2:B6=\"Cairo\")",
@@ -31521,7 +31653,18 @@
          "عمود واحد فقط في النتيجة",
          "One column only in the result"
         ],
-        "3 x 1"
+        "3 x 1",
+        [
+         [
+          "Tea"
+         ],
+         [
+          "Juice"
+         ],
+         [
+          "Cake"
+         ]
+        ]
        ],
        [
         "=FILTER(A2:C6,C2:C6>500,\"None\")",
@@ -31537,7 +31680,19 @@
          "شرطان مضروبان في بعض",
          "Two conditions multiplied together"
         ],
-        "2 x 3"
+        "2 x 3",
+        [
+         [
+          "Tea",
+          "Cairo",
+          100
+         ],
+         [
+          "Cake",
+          "Cairo",
+          200
+         ]
+        ]
        ],
        [
         "=SUM(FILTER(C2:C6,B2:B6=\"Cairo\"))",
@@ -32315,7 +32470,24 @@
          "مدى وحده ⇒ تصاعدي بالعمود الأول",
          "A range alone: ascending by the first column"
         ],
-        "5 x 1"
+        "5 x 1",
+        [
+         [
+          "Cake"
+         ],
+         [
+          "Cake"
+         ],
+         [
+          "Juice"
+         ],
+         [
+          "Tea"
+         ],
+         [
+          "Tea"
+         ]
+        ]
        ],
        [
         "=SORT(A2:C6,3)",
@@ -32323,7 +32495,34 @@
          "العمود الثالث تصاعديًا",
          "By the third column, ascending"
         ],
-        "5 x 3"
+        "5 x 3",
+        [
+         [
+          "Tea",
+          "Giza",
+          50
+         ],
+         [
+          "Juice",
+          "Cairo",
+          80
+         ],
+         [
+          "Tea",
+          "Cairo",
+          100
+         ],
+         [
+          "Cake",
+          "Giza",
+          150
+         ],
+         [
+          "Cake",
+          "Cairo",
+          200
+         ]
+        ]
        ],
        [
         "=SORT(A2:C6,3,-1)",
@@ -32331,7 +32530,34 @@
          "العمود الثالث تنازليًا",
          "By the third column, descending"
         ],
-        "5 x 3"
+        "5 x 3",
+        [
+         [
+          "Cake",
+          "Cairo",
+          200
+         ],
+         [
+          "Cake",
+          "Giza",
+          150
+         ],
+         [
+          "Tea",
+          "Cairo",
+          100
+         ],
+         [
+          "Juice",
+          "Cairo",
+          80
+         ],
+         [
+          "Tea",
+          "Giza",
+          50
+         ]
+        ]
        ],
        [
         "=SORT(A2:C6,2)",
@@ -32339,7 +32565,34 @@
          "الترتيب بعمود نصي أبجديًا",
          "Sorting by a text column alphabetically"
         ],
-        "5 x 3"
+        "5 x 3",
+        [
+         [
+          "Tea",
+          "Cairo",
+          100
+         ],
+         [
+          "Juice",
+          "Cairo",
+          80
+         ],
+         [
+          "Cake",
+          "Cairo",
+          200
+         ],
+         [
+          "Cake",
+          "Giza",
+          150
+         ],
+         [
+          "Tea",
+          "Giza",
+          50
+         ]
+        ]
        ],
        [
         "=SORT(FILTER(A2:C6,B2:B6=\"Cairo\"),3,-1)",
@@ -32347,7 +32600,24 @@
          "ترتيب نتيجة دالة أخرى",
          "Sorting what another function returned"
         ],
-        "3 x 3"
+        "3 x 3",
+        [
+         [
+          "Cake",
+          "Cairo",
+          200
+         ],
+         [
+          "Tea",
+          "Cairo",
+          100
+         ],
+         [
+          "Juice",
+          "Cairo",
+          80
+         ]
+        ]
        ]
       ]
      }
@@ -33000,7 +33270,18 @@
          "عمود واحد بلا تكرار",
          "One column with no repeats"
         ],
-        "3 x 1"
+        "3 x 1",
+        [
+         [
+          "Tea"
+         ],
+         [
+          "Cake"
+         ],
+         [
+          "Juice"
+         ]
+        ]
        ],
        [
         "=UNIQUE(B2:B6)",
@@ -33008,15 +33289,45 @@
          "نفس القاعدة على أي عمود",
          "The same rule on any column"
         ],
-        "2 x 1"
+        "2 x 1",
+        [
+         [
+          "Cairo"
+         ],
+         [
+          "Giza"
+         ]
+        ]
        ],
        [
         "=UNIQUE(A2:B6)",
         [
-         "جدول: الصف يتكرر لو تطابق في كل الأعمدة",
-         "A table: a row repeats only if every column matches"
+         "جدول: الصف يُحذف فقط إذا تطابق في كل الأعمدة (هنا لا يوجد صف مكرر فتبقى الخمسة)",
+         "A table: a row is removed only if every column matches (no row matches here, so all five stay)"
         ],
-        "4 x 2"
+        "5 x 2",
+        [
+         [
+          "Tea",
+          "Cairo"
+         ],
+         [
+          "Cake",
+          "Giza"
+         ],
+         [
+          "Tea",
+          "Giza"
+         ],
+         [
+          "Juice",
+          "Cairo"
+         ],
+         [
+          "Cake",
+          "Cairo"
+         ]
+        ]
        ],
        [
         "=SORT(UNIQUE(A2:A6))",
@@ -33024,7 +33335,18 @@
          "بلا تكرار ثم مرتّبة",
          "No repeats, then sorted"
         ],
-        "3 x 1"
+        "3 x 1",
+        [
+         [
+          "Cake"
+         ],
+         [
+          "Juice"
+         ],
+         [
+          "Tea"
+         ]
+        ]
        ],
        [
         "=COUNTA(UNIQUE(A2:A6))",
@@ -33625,7 +33947,24 @@
          "FILTER جوّه SORT",
          "FILTER inside SORT"
         ],
-        "3 x 3"
+        "3 x 3",
+        [
+         [
+          "Cake",
+          "Cairo",
+          200
+         ],
+         [
+          "Tea",
+          "Cairo",
+          100
+         ],
+         [
+          "Juice",
+          "Cairo",
+          80
+         ]
+        ]
        ],
        [
         "=COUNTA(UNIQUE(A2:A6))",
@@ -38771,7 +39110,34 @@
          "ترتيب تنازلي بعمود المبيعات",
          "Descending by the sales column"
         ],
-        "5 x 3"
+        "5 x 3",
+        [
+         [
+          "Cake",
+          "Cairo",
+          200
+         ],
+         [
+          "Cake",
+          "Giza",
+          150
+         ],
+         [
+          "Tea",
+          "Cairo",
+          100
+         ],
+         [
+          "Juice",
+          "Cairo",
+          80
+         ],
+         [
+          "Tea",
+          "Giza",
+          50
+         ]
+        ]
        ],
        [
         "=SORTBY(A2:C6,C2:C6,1)",
@@ -38779,7 +39145,34 @@
          "تصاعدي بنفس العمود",
          "Ascending by the same column"
         ],
-        "5 x 3"
+        "5 x 3",
+        [
+         [
+          "Tea",
+          "Giza",
+          50
+         ],
+         [
+          "Juice",
+          "Cairo",
+          80
+         ],
+         [
+          "Tea",
+          "Cairo",
+          100
+         ],
+         [
+          "Cake",
+          "Giza",
+          150
+         ],
+         [
+          "Cake",
+          "Cairo",
+          200
+         ]
+        ]
        ],
        [
         "=SORTBY(A2:C6,C2:C6)",
@@ -38787,7 +39180,34 @@
          "بدون اتجاه ⇒ تصاعدي",
          "With no direction it is ascending"
         ],
-        "5 x 3"
+        "5 x 3",
+        [
+         [
+          "Tea",
+          "Giza",
+          50
+         ],
+         [
+          "Juice",
+          "Cairo",
+          80
+         ],
+         [
+          "Tea",
+          "Cairo",
+          100
+         ],
+         [
+          "Cake",
+          "Giza",
+          150
+         ],
+         [
+          "Cake",
+          "Cairo",
+          200
+         ]
+        ]
        ],
        [
         "=SORTBY(A2:A6,C2:C6,-1)",
@@ -38795,7 +39215,24 @@
          "ترتيب عمود واحد حسب عمود آخر",
          "Sorting one column by another column"
         ],
-        "5 x 1"
+        "5 x 1",
+        [
+         [
+          "Cake"
+         ],
+         [
+          "Cake"
+         ],
+         [
+          "Tea"
+         ],
+         [
+          "Juice"
+         ],
+         [
+          "Tea"
+         ]
+        ]
        ],
        [
         "=SORTBY(A2:C6,B2:B6,1,C2:C6,-1)",
@@ -38803,7 +39240,34 @@
          "مستويان: المنطقة ثم المبيعات",
          "Two levels: the region, then the sales"
         ],
-        "5 x 3"
+        "5 x 3",
+        [
+         [
+          "Cake",
+          "Cairo",
+          200
+         ],
+         [
+          "Tea",
+          "Cairo",
+          100
+         ],
+         [
+          "Juice",
+          "Cairo",
+          80
+         ],
+         [
+          "Cake",
+          "Giza",
+          150
+         ],
+         [
+          "Tea",
+          "Giza",
+          50
+         ]
+        ]
        ]
       ]
      }
@@ -39345,7 +39809,21 @@
          "أول ثلاثة صفوف",
          "The first three rows"
         ],
-        "3 x 2"
+        "3 x 2",
+        [
+         [
+          "Tea",
+          100
+         ],
+         [
+          "Cake",
+          150
+         ],
+         [
+          "Juice",
+          50
+         ]
+        ]
        ],
        [
         "=TAKE(A2:B6,-2)",
@@ -39353,7 +39831,17 @@
          "آخر صفين",
          "The last two rows"
         ],
-        "2 x 2"
+        "2 x 2",
+        [
+         [
+          "Milk",
+          80
+         ],
+         [
+          "Water",
+          20
+         ]
+        ]
        ],
        [
         "=TAKE(A2:B6,3,1)",
@@ -39361,7 +39849,18 @@
          "أول ثلاثة صفوف من أول عمود",
          "The first three rows of the first column"
         ],
-        "3 x 1"
+        "3 x 1",
+        [
+         [
+          "Tea"
+         ],
+         [
+          "Cake"
+         ],
+         [
+          "Juice"
+         ]
+        ]
        ],
        [
         "=TAKE(A2:B6,,1)",
@@ -39369,7 +39868,24 @@
          "بدون عدد صفوف ⇒ كل الصفوف، وعمود واحد",
          "With no row count: every row, one column"
         ],
-        "5 x 1"
+        "5 x 1",
+        [
+         [
+          "Tea"
+         ],
+         [
+          "Cake"
+         ],
+         [
+          "Juice"
+         ],
+         [
+          "Milk"
+         ],
+         [
+          "Water"
+         ]
+        ]
        ],
        [
         "=SUM(TAKE(B2:B6,3))",
@@ -39888,7 +40404,25 @@
          "يشيل أول صف",
          "Removes the first row"
         ],
-        "4 x 2"
+        "4 x 2",
+        [
+         [
+          "Cake",
+          150
+         ],
+         [
+          "Juice",
+          50
+         ],
+         [
+          "Milk",
+          80
+         ],
+         [
+          "Water",
+          20
+         ]
+        ]
        ],
        [
         "=DROP(A2:B6,-1)",
@@ -39896,7 +40430,25 @@
          "يشيل آخر صف",
          "Removes the last row"
         ],
-        "4 x 2"
+        "4 x 2",
+        [
+         [
+          "Tea",
+          100
+         ],
+         [
+          "Cake",
+          150
+         ],
+         [
+          "Juice",
+          50
+         ],
+         [
+          "Milk",
+          80
+         ]
+        ]
        ],
        [
         "=DROP(A2:B6,1,1)",
@@ -39904,7 +40456,21 @@
          "يشيل أول صف وأول عمود",
          "Removes the first row and the first column"
         ],
-        "4 x 1"
+        "4 x 1",
+        [
+         [
+          150
+         ],
+         [
+          50
+         ],
+         [
+          80
+         ],
+         [
+          20
+         ]
+        ]
        ],
        [
         "=DROP(A2:B6,,1)",
@@ -39912,7 +40478,24 @@
          "بدون صفوف ⇒ يشيل العمود فقط",
          "With no rows: it removes the column only"
         ],
-        "5 x 1"
+        "5 x 1",
+        [
+         [
+          100
+         ],
+         [
+          150
+         ],
+         [
+          50
+         ],
+         [
+          80
+         ],
+         [
+          20
+         ]
+        ]
        ],
        [
         "=SUM(DROP(B2:B6,1))",
@@ -40400,7 +40983,14 @@
          "فاصلة ⇒ ثلاث خلايا جنب بعض",
          "A comma gives three cells side by side"
         ],
-        "1 x 3"
+        "1 x 3",
+        [
+         [
+          "tea",
+          "juice",
+          "mint"
+         ]
+        ]
        ],
        [
         "=TEXTSPLIT(A3,\",\")",
@@ -40408,7 +40998,14 @@
          "الفاصلتان المتتاليتان تتركان خلية فارغة",
          "Two commas in a row leave an empty cell"
         ],
-        "1 x 3"
+        "1 x 3",
+        [
+         [
+          "coffee",
+          "",
+          "tea"
+         ]
+        ]
        ],
        [
         "=TEXTSPLIT(A3,\",\",,TRUE)",
@@ -40416,7 +41013,13 @@
          "الوسيط الرابع يتجاهل الفارغ",
          "The fourth argument ignores the empties"
         ],
-        "1 x 2"
+        "1 x 2",
+        [
+         [
+          "coffee",
+          "tea"
+         ]
+        ]
        ],
        [
         "=TEXTSPLIT(A2,\" \")",
@@ -40424,7 +41027,12 @@
          "الفاصل أي نص: مسافة أو شرطة",
          "The delimiter is any text: a space or a dash"
         ],
-        "1 x 1"
+        "1 x 1",
+        [
+         [
+          "tea,juice,mint"
+         ]
+        ]
        ],
        [
         "=TEXTSPLIT(A2,,\",\")",
@@ -40432,7 +41040,18 @@
          "الوسيط الثاني للصفوف ⇒ النتيجة عمود",
          "A second delimiter for rows gives a column"
         ],
-        "3 x 1"
+        "3 x 1",
+        [
+         [
+          "tea"
+         ],
+         [
+          "juice"
+         ],
+         [
+          "mint"
+         ]
+        ]
        ]
       ]
      }
@@ -41785,7 +42404,25 @@
          "عمودان بالترتيب الذي تريده",
          "Two columns in the order you want"
         ],
-        "4 x 2"
+        "4 x 2",
+        [
+         [
+          "Price",
+          "Item"
+         ],
+         [
+          10,
+          "Tea"
+         ],
+         [
+          50,
+          "Cake"
+         ],
+         [
+          30,
+          "Juice"
+         ]
+        ]
        ],
        [
         "=CHOOSECOLS(A1:C4,2)",
@@ -41793,7 +42430,21 @@
          "عمود واحد",
          "One column"
         ],
-        "4 x 1"
+        "4 x 1",
+        [
+         [
+          "Qty"
+         ],
+         [
+          3
+         ],
+         [
+          2
+         ],
+         [
+          5
+         ]
+        ]
        ],
        [
         "=CHOOSECOLS(A1:C4,-1)",
@@ -41801,7 +42452,21 @@
          "الرقم السالب: آخر عمود",
          "A negative number: the last column"
         ],
-        "4 x 1"
+        "4 x 1",
+        [
+         [
+          "Price"
+         ],
+         [
+          10
+         ],
+         [
+          50
+         ],
+         [
+          30
+         ]
+        ]
        ],
        [
         "=CHOOSEROWS(A1:C4,2)",
@@ -41809,7 +42474,14 @@
          "صف واحد",
          "One row"
         ],
-        "1 x 3"
+        "1 x 3",
+        [
+         [
+          "Tea",
+          3,
+          10
+         ]
+        ]
        ],
        [
         "=CHOOSEROWS(A1:C4,2,4)",
@@ -41817,7 +42489,19 @@
          "صفان متفرّقان",
          "Two rows that are not next to each other"
         ],
-        "2 x 3"
+        "2 x 3",
+        [
+         [
+          "Tea",
+          3,
+          10
+         ],
+         [
+          "Juice",
+          5,
+          30
+         ]
+        ]
        ]
       ]
      }
@@ -42245,7 +42929,27 @@
          "كل الخلايا في عمود واحد",
          "Every cell in one column"
         ],
-        "6 x 1"
+        "6 x 1",
+        [
+         [
+          "Tea"
+         ],
+         [
+          3
+         ],
+         [
+          "Cake"
+         ],
+         [
+          2
+         ],
+         [
+          "Juice"
+         ],
+         [
+          5
+         ]
+        ]
        ],
        [
         "=TOROW(A1:B3)",
@@ -42253,7 +42957,17 @@
          "كل الخلايا في صف واحد",
          "Every cell in one row"
         ],
-        "1 x 6"
+        "1 x 6",
+        [
+         [
+          "Tea",
+          3,
+          "Cake",
+          2,
+          "Juice",
+          5
+         ]
+        ]
        ],
        [
         "=TOCOL(A1:B3,1)",
@@ -42261,7 +42975,27 @@
          "الوسيط الثاني 1: يتجاهل الفارغ",
          "A second argument of 1 ignores the empties"
         ],
-        "6 x 1"
+        "6 x 1",
+        [
+         [
+          "Tea"
+         ],
+         [
+          3
+         ],
+         [
+          "Cake"
+         ],
+         [
+          2
+         ],
+         [
+          "Juice"
+         ],
+         [
+          5
+         ]
+        ]
        ],
        [
         "=TOCOL(A1:B3,,TRUE)",
@@ -42269,7 +43003,27 @@
          "الوسيط الثالث: يمشي بالأعمدة لا بالصفوف",
          "A third argument: it scans by column, not by row"
         ],
-        "6 x 1"
+        "6 x 1",
+        [
+         [
+          "Tea"
+         ],
+         [
+          "Cake"
+         ],
+         [
+          "Juice"
+         ],
+         [
+          3
+         ],
+         [
+          2
+         ],
+         [
+          5
+         ]
+        ]
        ],
        [
         "=SUM(TOCOL(B1:B3))",
@@ -42637,7 +43391,21 @@
          "عمود ⇒ كل 3 قيم في عمود",
          "A column: every 3 values become a column"
         ],
-        "3 x 2"
+        "3 x 2",
+        [
+         [
+          "A",
+          "D"
+         ],
+         [
+          "B",
+          "E"
+         ],
+         [
+          "C",
+          "F"
+         ]
+        ]
        ],
        [
         "=WRAPCOLS(A1:A6,2)",
@@ -42645,7 +43413,19 @@
          "نفس العمود بلفّة أصغر",
          "The same column with a smaller wrap"
         ],
-        "2 x 3"
+        "2 x 3",
+        [
+         [
+          "A",
+          "C",
+          "E"
+         ],
+         [
+          "B",
+          "D",
+          "F"
+         ]
+        ]
        ],
        [
         "=WRAPROWS(A1:A6,3)",
@@ -42653,7 +43433,19 @@
          "نفس القيم لكن في صفوف",
          "The same values but in rows"
         ],
-        "2 x 3"
+        "2 x 3",
+        [
+         [
+          "A",
+          "B",
+          "C"
+         ],
+         [
+          "D",
+          "E",
+          "F"
+         ]
+        ]
        ],
        [
         "=WRAPROWS(A1:A6,4)",
@@ -42661,7 +43453,21 @@
          "العدد لا يقسم بالتساوي ⇒ #N/A في الناقص",
          "The count does not divide evenly, so #N/A fills the gap"
         ],
-        "2 x 4"
+        "2 x 4",
+        [
+         [
+          "A",
+          "B",
+          "C",
+          "D"
+         ],
+         [
+          "E",
+          "F",
+          "#N/A",
+          "#N/A"
+         ]
+        ]
        ],
        [
         "=WRAPROWS(A1:A6,4,\"\")",
@@ -42669,7 +43475,21 @@
          "الوسيط الثالث يملأ الناقص بدل الخطأ",
          "The third argument fills the gap instead of the error"
         ],
-        "2 x 4"
+        "2 x 4",
+        [
+         [
+          "A",
+          "B",
+          "C",
+          "D"
+         ],
+         [
+          "E",
+          "F",
+          "",
+          ""
+         ]
+        ]
        ]
       ]
      }
@@ -43040,7 +43860,12 @@
          "يقصّ الفراغ من كل الحواف",
          "Trims the blank edges all round"
         ],
-        "1 x 1"
+        "1 x 1",
+        [
+         [
+          "Tea"
+         ]
+        ]
        ],
        [
         "=TRIMRANGE(A1:C3,1)",
@@ -43048,7 +43873,15 @@
          "الصفوف من البداية فقط",
          "Rows from the start only"
         ],
-        "2 x 1"
+        "2 x 1",
+        [
+         [
+          "Tea"
+         ],
+         [
+          ""
+         ]
+        ]
        ],
        [
         "=TRIMRANGE(A1:C3,2)",
@@ -43056,7 +43889,15 @@
          "الصفوف من النهاية فقط",
          "Rows from the end only"
         ],
-        "2 x 1"
+        "2 x 1",
+        [
+         [
+          ""
+         ],
+         [
+          "Tea"
+         ]
+        ]
        ],
        [
         "=TRIMRANGE(A1:C3,0,3)",
@@ -43064,7 +43905,18 @@
          "بلا قصّ للصفوف، وقصّ للأعمدة",
          "No row trim, but the columns are trimmed"
         ],
-        "3 x 1"
+        "3 x 1",
+        [
+         [
+          ""
+         ],
+         [
+          "Tea"
+         ],
+         [
+          ""
+         ]
+        ]
        ],
        [
         "=SUM(TRIMRANGE(A1:C3))",
@@ -43453,7 +44305,21 @@
          "تجميع بعمود واحد ومجموع",
          "Grouping by one column with a sum"
         ],
-        "3 x 2"
+        "3 x 2",
+        [
+         [
+          "Cairo",
+          180
+         ],
+         [
+          "Giza",
+          200
+         ],
+         [
+          "Total",
+          380
+         ]
+        ]
        ],
        [
         "=GROUPBY(A2:A5,C2:C5,AVERAGE)",
@@ -43461,7 +44327,25 @@
          "أي دالة تجميع أخرى",
          "Any other aggregation function"
         ],
-        "4 x 2"
+        "4 x 2",
+        [
+         [
+          "Cake",
+          150
+         ],
+         [
+          "Juice",
+          80
+         ],
+         [
+          "Tea",
+          75
+         ],
+         [
+          "Total",
+          95
+         ]
+        ]
        ],
        [
         "=GROUPBY(B2:B5,C2:C5,COUNT)",
@@ -43469,7 +44353,21 @@
          "العدّ بدل الجمع",
          "Counting instead of adding"
         ],
-        "3 x 2"
+        "3 x 2",
+        [
+         [
+          "Cairo",
+          2
+         ],
+         [
+          "Giza",
+          2
+         ],
+         [
+          "Total",
+          4
+         ]
+        ]
        ],
        [
         "=PIVOTBY(B2:B5,A2:A5,C2:C5,SUM)",
@@ -43477,7 +44375,37 @@
          "صفوف وأعمدة ⇒ جدول متقاطع",
          "Rows and columns: a crossed table"
         ],
-        "3 x 5"
+        "4 x 5",
+        [
+         [
+          "",
+          "Cake",
+          "Juice",
+          "Tea",
+          "Total"
+         ],
+         [
+          "Cairo",
+          "",
+          80,
+          100,
+          180
+         ],
+         [
+          "Giza",
+          150,
+          "",
+          50,
+          200
+         ],
+         [
+          "Total",
+          150,
+          80,
+          150,
+          380
+         ]
+        ]
        ],
        [
         "=PIVOTBY(A2:A5,B2:B5,C2:C5,SUM)",
@@ -43485,7 +44413,39 @@
          "اعكس الحقلين فينقلب الجدول",
          "Swap the two fields and the table flips"
         ],
-        "4 x 4"
+        "5 x 4",
+        [
+         [
+          "",
+          "Cairo",
+          "Giza",
+          "Total"
+         ],
+         [
+          "Cake",
+          "",
+          150,
+          150
+         ],
+         [
+          "Juice",
+          80,
+          "",
+          80
+         ],
+         [
+          "Tea",
+          100,
+          50,
+          150
+         ],
+         [
+          "Total",
+          180,
+          200,
+          380
+         ]
+        ]
        ]
       ]
      }
@@ -44937,7 +45897,18 @@
          "مدى واحد ⇒ مدخل واحد",
          "One range means one input"
         ],
-        "3 x 1"
+        "3 x 1",
+        [
+         [
+          6
+         ],
+         [
+          10
+         ],
+         [
+          4
+         ]
+        ]
        ],
        [
         "=MAP(A2:A4,B2:B4,LAMBDA(a,b,a*b))",
@@ -44945,7 +45916,18 @@
          "مديان ⇒ مدخلان، صفًا بصف",
          "Two ranges mean two inputs, row by row"
         ],
-        "3 x 1"
+        "3 x 1",
+        [
+         [
+          30
+         ],
+         [
+          20
+         ],
+         [
+          14
+         ]
+        ]
        ],
        [
         "=MAP(A2:A4,LAMBDA(x,IF(x>3,\"Big\",\"Small\")))",
@@ -44953,7 +45935,18 @@
          "الحساب أي شيء، حتى شرط",
          "The calculation can be anything, even a condition"
         ],
-        "3 x 1"
+        "3 x 1",
+        [
+         [
+          "Small"
+         ],
+         [
+          "Big"
+         ],
+         [
+          "Small"
+         ]
+        ]
        ],
        [
         "=SUM(MAP(A2:A4,LAMBDA(x,x*2)))",
@@ -45335,7 +46328,18 @@
          "نفس الحساب، لكن كل خطوة تظهر",
          "The same calculation, but every step shows"
         ],
-        "3 x 1"
+        "3 x 1",
+        [
+         [
+          3
+         ],
+         [
+          8
+         ],
+         [
+          10
+         ]
+        ]
        ],
        [
         "=SCAN(1,A2:A4,LAMBDA(acc,v,acc*v))",
@@ -45343,7 +46347,18 @@
          "المتراكم المضروب خطوة بخطوة",
          "A running product, step by step"
         ],
-        "3 x 1"
+        "3 x 1",
+        [
+         [
+          3
+         ],
+         [
+          15
+         ],
+         [
+          30
+         ]
+        ]
        ]
       ]
      }
@@ -45705,7 +46720,18 @@
          "مجموع كل صف ⇒ عمود بعدد الصفوف",
          "The sum of each row: a column as tall as the rows"
         ],
-        "3 x 1"
+        "3 x 1",
+        [
+         [
+          13
+         ],
+         [
+          9
+         ],
+         [
+          9
+         ]
+        ]
        ],
        [
         "=BYROW(A2:B4,LAMBDA(r,MAX(r)))",
@@ -45713,7 +46739,18 @@
          "أي دالة تلخّص الصف",
          "Any function that summarises the row"
         ],
-        "3 x 1"
+        "3 x 1",
+        [
+         [
+          10
+         ],
+         [
+          5
+         ],
+         [
+          7
+         ]
+        ]
        ],
        [
         "=BYCOL(A2:B4,LAMBDA(c,SUM(c)))",
@@ -45721,7 +46758,13 @@
          "مجموع كل عمود ⇒ صف بعدد الأعمدة",
          "The sum of each column: a row as wide as the columns"
         ],
-        "1 x 2"
+        "1 x 2",
+        [
+         [
+          10,
+          21
+         ]
+        ]
        ],
        [
         "=BYCOL(A2:B4,LAMBDA(c,AVERAGE(c)))",
@@ -45729,7 +46772,13 @@
          "نفس الشكل بدالة أخرى",
          "The same shape with another function"
         ],
-        "1 x 2"
+        "1 x 2",
+        [
+         [
+          3.3333,
+          7
+         ]
+        ]
        ],
        [
         "=SUM(BYROW(A2:B4,LAMBDA(r,SUM(r))))",
@@ -46107,7 +47156,21 @@
          "جدول أرقام من الضرب",
          "A table of numbers from a multiplication"
         ],
-        "3 x 2"
+        "3 x 2",
+        [
+         [
+          1,
+          2
+         ],
+         [
+          2,
+          4
+         ],
+         [
+          3,
+          6
+         ]
+        ]
        ],
        [
         "=MAKEARRAY(2,2,LAMBDA(r,c,r+c))",
@@ -46115,7 +47178,17 @@
          "أي عملية أخرى",
          "Any other operation"
         ],
-        "2 x 2"
+        "2 x 2",
+        [
+         [
+          2,
+          3
+         ],
+         [
+          3,
+          4
+         ]
+        ]
        ],
        [
         "=MAKEARRAY(2,2,LAMBDA(r,c,r&\"-\"&c))",
@@ -46123,7 +47196,17 @@
          "نصوص بدل الأرقام",
          "Texts instead of numbers"
         ],
-        "2 x 2"
+        "2 x 2",
+        [
+         [
+          "1-1",
+          "1-2"
+         ],
+         [
+          "2-1",
+          "2-2"
+         ]
+        ]
        ],
        [
         "=MAKEARRAY(3,1,LAMBDA(r,c,r))",
@@ -46131,7 +47214,18 @@
          "عمود واحد: رقم الصف فقط",
          "One column: the row number alone"
         ],
-        "3 x 1"
+        "3 x 1",
+        [
+         [
+          1
+         ],
+         [
+          2
+         ],
+         [
+          3
+         ]
+        ]
        ],
        [
         "=SUM(MAKEARRAY(3,2,LAMBDA(r,c,r*c)))",
