@@ -7072,6 +7072,16 @@
        "name": "Total Qty",
        "table": "Stock",
        "expr": "SUM(Stock[Qty])"
+      },
+      {
+       "name": "Items",
+       "table": "Stock",
+       "expr": "DISTINCTCOUNT(Stock[Item])"
+      },
+      {
+       "name": "Warehouses",
+       "table": "Stock",
+       "expr": "DISTINCTCOUNT(Stock[Warehouse])"
       }
      ],
      "visuals": [
@@ -7082,9 +7092,29 @@
        ]
       },
       {
+       "type": "card",
+       "fields": [
+        "Stock/Items"
+       ]
+      },
+      {
+       "type": "card",
+       "fields": [
+        "Stock/Warehouses"
+       ]
+      },
+      {
        "type": "column",
        "fields": [
         "Stock/Warehouse",
+        "Stock/Total Qty"
+       ],
+       "labels": true
+      },
+      {
+       "type": "bar",
+       "fields": [
+        "Stock/Item",
         "Stock/Total Qty"
        ],
        "labels": true
@@ -7098,10 +7128,28 @@
      },
      {
       "v": 1,
+      "total": 4
+     },
+     {
+      "v": 2,
+      "total": 3
+     },
+     {
+      "v": 3,
       "rows": {
        "North": 260,
        "South": 130,
        "East": 150
+      },
+      "total": 540
+     },
+     {
+      "v": 4,
+      "rows": {
+       "Rice": 260,
+       "Oil": 150,
+       "Sugar": 60,
+       "Tea": 70
       },
       "total": 540
      }
@@ -7171,6 +7219,16 @@
        "name": "Total Qty",
        "table": "Stock",
        "expr": "SUM(Stock[Qty])"
+      },
+      {
+       "name": "Items",
+       "table": "Stock",
+       "expr": "DISTINCTCOUNT(Stock[Item])"
+      },
+      {
+       "name": "Warehouses",
+       "table": "Stock",
+       "expr": "DISTINCTCOUNT(Stock[Warehouse])"
       }
      ],
      "visuals": [
@@ -7181,9 +7239,29 @@
        ]
       },
       {
+       "type": "card",
+       "fields": [
+        "Stock/Items"
+       ]
+      },
+      {
+       "type": "card",
+       "fields": [
+        "Stock/Warehouses"
+       ]
+      },
+      {
        "type": "column",
        "fields": [
         "Stock/Warehouse",
+        "Stock/Total Qty"
+       ],
+       "labels": true
+      },
+      {
+       "type": "bar",
+       "fields": [
+        "Stock/Item",
         "Stock/Total Qty"
        ],
        "labels": true
@@ -7217,12 +7295,12 @@
        "اختر Rice في الـ Slicer",
        "Pick Rice in the slicer"
       ],
-      "btn": "slc:2:Rice"
+      "btn": "slc:5:Rice"
      }
     ],
     "x": [
-     "البطاقة أصبحت 260، والأعمدة تعرض Rice فقط: North 120، وSouth 90، وEast 50.",
-     "The card is now 260, and the bars show Rice only: North 120, South 90, East 50."
+     "البطاقة أصبحت 260، وبطاقة Items أصبحت 1، والأعمدة تعرض Rice فقط: North 120، وSouth 90، وEast 50.",
+     "The card is now 260, the Items card is 1, and the bars show Rice only: North 120, South 90, East 50."
     ],
     "chk": [
      {
@@ -7231,12 +7309,175 @@
      },
      {
       "v": 1,
+      "total": 1
+     },
+     {
+      "v": 2,
+      "total": 3
+     },
+     {
+      "v": 3,
       "rows": {
        "North": 120,
        "South": 90,
        "East": 50
       },
       "total": 260
+     }
+    ]
+   },
+   {
+    "t": "pbg",
+    "q": [
+     "غيّر الـ Slicer إلى Oil وراقب بطاقة Warehouses",
+     "Switch the slicer to Oil and watch the Warehouses card"
+    ],
+    "pbi": {
+     "view": "report",
+     "file": "Warehouses",
+     "tables": {
+      "Stock": [
+       [
+        "Warehouse",
+        "Item",
+        "Qty"
+       ],
+       [
+        "North",
+        "Rice",
+        120
+       ],
+       [
+        "North",
+        "Oil",
+        80
+       ],
+       [
+        "North",
+        "Sugar",
+        60
+       ],
+       [
+        "South",
+        "Rice",
+        90
+       ],
+       [
+        "South",
+        "Tea",
+        40
+       ],
+       [
+        "East",
+        "Oil",
+        70
+       ],
+       [
+        "East",
+        "Tea",
+        30
+       ],
+       [
+        "East",
+        "Rice",
+        50
+       ]
+      ]
+     },
+     "home": "Stock",
+     "measures": [
+      {
+       "name": "Total Qty",
+       "table": "Stock",
+       "expr": "SUM(Stock[Qty])"
+      },
+      {
+       "name": "Items",
+       "table": "Stock",
+       "expr": "DISTINCTCOUNT(Stock[Item])"
+      },
+      {
+       "name": "Warehouses",
+       "table": "Stock",
+       "expr": "DISTINCTCOUNT(Stock[Warehouse])"
+      }
+     ],
+     "visuals": [
+      {
+       "type": "card",
+       "fields": [
+        "Stock/Total Qty"
+       ]
+      },
+      {
+       "type": "card",
+       "fields": [
+        "Stock/Items"
+       ]
+      },
+      {
+       "type": "card",
+       "fields": [
+        "Stock/Warehouses"
+       ]
+      },
+      {
+       "type": "column",
+       "fields": [
+        "Stock/Warehouse",
+        "Stock/Total Qty"
+       ],
+       "labels": true
+      },
+      {
+       "type": "bar",
+       "fields": [
+        "Stock/Item",
+        "Stock/Total Qty"
+       ],
+       "labels": true
+      },
+      {
+       "type": "slicer",
+       "fields": [
+        "Stock/Item"
+       ]
+      }
+     ]
+    },
+    "ops": [
+     {
+      "say": [
+       "اختر Oil في الـ Slicer",
+       "Pick Oil in the slicer"
+      ],
+      "btn": "slc:5:Oil"
+     }
+    ],
+    "x": [
+     "Total Qty أصبحت 150، وWarehouses أصبحت 2: مخزن South ليس فيه Oil، فاختفى من الأعمدة أيضًا (North 80، وEast 70).",
+     "Total Qty is now 150 and Warehouses is 2: the South warehouse has no Oil, so it also left the bars (North 80, East 70)."
+    ],
+    "chk": [
+     {
+      "v": 0,
+      "total": 150
+     },
+     {
+      "v": 1,
+      "total": 1
+     },
+     {
+      "v": 2,
+      "total": 2
+     },
+     {
+      "v": 3,
+      "rows": {
+       "North": 80,
+       "East": 70
+      },
+      "total": 150
      }
     ]
    },
@@ -7275,6 +7516,36 @@
     "x": [
      "الـ Slicer يضيف فلترًا إلى كل خانة في الصفحة.",
      "The slicer adds a filter to every cell on the page."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "بعد اختيار Oil، لماذا أصبحت بطاقة Warehouses تساوي 2؟",
+     "After picking Oil, why did the Warehouses card become 2?"
+    ],
+    "o": [
+     [
+      "لأن مخزن South ليس فيه Oil",
+      "Because the South warehouse has no Oil"
+     ],
+     [
+      "لأن الـ Slicer يحذف مخزنًا",
+      "Because the slicer deletes a warehouse"
+     ],
+     [
+      "لأن البطاقة لا تتأثر بالـ Slicer",
+      "Because the card ignores the slicer"
+     ],
+     [
+      "لأن DISTINCTCOUNT يعدّ الأصناف",
+      "Because DISTINCTCOUNT counts items"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "الـ Slicer فلتر على كل الصفحة: البطاقة تعدّ المخازن التي فيها Oil فقط، وهي North وEast.",
+     "The slicer filters the whole page: the card counts only warehouses that hold Oil, North and East."
     ]
    },
    {
@@ -10412,6 +10683,16 @@
        "name": "Total Parcels",
        "table": "Shipments",
        "expr": "SUM(Shipments[Parcels])"
+      },
+      {
+       "name": "Returned",
+       "table": "Shipments",
+       "expr": "CALCULATE([Total Parcels], Shipments[Status] = \"Returned\")"
+      },
+      {
+       "name": "Cities",
+       "table": "Shipments",
+       "expr": "DISTINCTCOUNT(Shipments[City])"
       }
      ],
      "visuals": [
@@ -10422,9 +10703,29 @@
        ]
       },
       {
+       "type": "card",
+       "fields": [
+        "Shipments/Returned"
+       ]
+      },
+      {
+       "type": "card",
+       "fields": [
+        "Shipments/Cities"
+       ]
+      },
+      {
        "type": "column",
        "fields": [
         "Shipments/City",
+        "Shipments/Total Parcels"
+       ],
+       "labels": true
+      },
+      {
+       "type": "bar",
+       "fields": [
+        "Shipments/Status",
         "Shipments/Total Parcels"
        ],
        "labels": true
@@ -10442,6 +10743,14 @@
      {
       "v": 0,
       "total": 390
+     },
+     {
+      "v": 1,
+      "total": 30
+     },
+     {
+      "v": 2,
+      "total": 3
      }
     ]
    },
@@ -10504,6 +10813,16 @@
        "name": "Total Parcels",
        "table": "Shipments",
        "expr": "SUM(Shipments[Parcels])"
+      },
+      {
+       "name": "Returned",
+       "table": "Shipments",
+       "expr": "CALCULATE([Total Parcels], Shipments[Status] = \"Returned\")"
+      },
+      {
+       "name": "Cities",
+       "table": "Shipments",
+       "expr": "DISTINCTCOUNT(Shipments[City])"
       }
      ],
      "visuals": [
@@ -10514,9 +10833,29 @@
        ]
       },
       {
+       "type": "card",
+       "fields": [
+        "Shipments/Returned"
+       ]
+      },
+      {
+       "type": "card",
+       "fields": [
+        "Shipments/Cities"
+       ]
+      },
+      {
        "type": "column",
        "fields": [
         "Shipments/City",
+        "Shipments/Total Parcels"
+       ],
+       "labels": true
+      },
+      {
+       "type": "bar",
+       "fields": [
+        "Shipments/Status",
         "Shipments/Total Parcels"
        ],
        "labels": true
@@ -10536,12 +10875,12 @@
        "اضغط على عمود Giza في رسم الأعمدة",
        "Click the Giza column in the column chart"
       ],
-      "btn": "pt:1:Giza"
+      "btn": "pt:3:Giza"
      }
     ],
     "x": [
-     "البطاقة أصبحت 105، والجدول يعرض Giza فقط: Delivered 90 وReturned 15.",
-     "The card is now 105, and the table shows Giza only: Delivered 90 and Returned 15."
+     "البطاقة أصبحت 105، وReturned أصبحت 15، وCities أصبحت 1، والجدول يعرض Giza فقط: Delivered 90 وReturned 15.",
+     "The card is now 105, Returned is 15, Cities is 1, and the table shows Giza only: Delivered 90 and Returned 15."
     ],
     "chk": [
      {
@@ -10549,12 +10888,172 @@
       "total": 105
      },
      {
+      "v": 1,
+      "total": 15
+     },
+     {
       "v": 2,
+      "total": 1
+     },
+     {
+      "v": 5,
       "rows": {
        "Delivered": 90,
        "Returned": 15
       },
       "total": 105
+     }
+    ]
+   },
+   {
+    "t": "pbg",
+    "q": [
+     "اضغط على شريط Returned لترى مرتجعات كل مدينة",
+     "Click the Returned bar to see each city’s returns"
+    ],
+    "pbi": {
+     "view": "report",
+     "file": "Shipping",
+     "tables": {
+      "Shipments": [
+       [
+        "City",
+        "Status",
+        "Parcels"
+       ],
+       [
+        "Cairo",
+        "Delivered",
+        120
+       ],
+       [
+        "Cairo",
+        "Returned",
+        10
+       ],
+       [
+        "Cairo",
+        "Delivered",
+        80
+       ],
+       [
+        "Giza",
+        "Delivered",
+        90
+       ],
+       [
+        "Giza",
+        "Returned",
+        15
+       ],
+       [
+        "Alexandria",
+        "Delivered",
+        70
+       ],
+       [
+        "Alexandria",
+        "Returned",
+        5
+       ]
+      ]
+     },
+     "home": "Shipments",
+     "measures": [
+      {
+       "name": "Total Parcels",
+       "table": "Shipments",
+       "expr": "SUM(Shipments[Parcels])"
+      },
+      {
+       "name": "Returned",
+       "table": "Shipments",
+       "expr": "CALCULATE([Total Parcels], Shipments[Status] = \"Returned\")"
+      },
+      {
+       "name": "Cities",
+       "table": "Shipments",
+       "expr": "DISTINCTCOUNT(Shipments[City])"
+      }
+     ],
+     "visuals": [
+      {
+       "type": "card",
+       "fields": [
+        "Shipments/Total Parcels"
+       ]
+      },
+      {
+       "type": "card",
+       "fields": [
+        "Shipments/Returned"
+       ]
+      },
+      {
+       "type": "card",
+       "fields": [
+        "Shipments/Cities"
+       ]
+      },
+      {
+       "type": "column",
+       "fields": [
+        "Shipments/City",
+        "Shipments/Total Parcels"
+       ],
+       "labels": true
+      },
+      {
+       "type": "bar",
+       "fields": [
+        "Shipments/Status",
+        "Shipments/Total Parcels"
+       ],
+       "labels": true
+      },
+      {
+       "type": "table",
+       "fields": [
+        "Shipments/Status",
+        "Shipments/Total Parcels"
+       ]
+      }
+     ]
+    },
+    "ops": [
+     {
+      "say": [
+       "اضغط على شريط Returned في رسم الحالات",
+       "Click the Returned bar in the status chart"
+      ],
+      "btn": "pt:4:Returned"
+     }
+    ],
+    "x": [
+     "كل الصفحة أصبحت للمرتجعات فقط: 30 طردًا، والأعمدة تعرض Cairo 10، وGiza 15، وAlexandria 5.",
+     "The whole page now shows returns only: 30 parcels, and the columns show Cairo 10, Giza 15, Alexandria 5."
+    ],
+    "chk": [
+     {
+      "v": 0,
+      "total": 30
+     },
+     {
+      "v": 1,
+      "total": 30
+     },
+     {
+      "v": 2,
+      "total": 3
+     },
+     {
+      "v": 3,
+      "rows": {
+       "Cairo": 10,
+       "Giza": 15,
+       "Alexandria": 5
+      },
+      "total": 30
      }
     ]
    },
@@ -10593,6 +11092,36 @@
     "x": [
      "الضغطة الثانية على العمود نفسه تلغي الاختيار.",
      "A second click on the same column clears the selection."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "بعد الضغط على Returned، أي مدينة مرتجعاتها أكثر؟",
+     "After clicking Returned, which city has the most returns?"
+    ],
+    "o": [
+     [
+      "Giza",
+      "Giza"
+     ],
+     [
+      "Cairo",
+      "Cairo"
+     ],
+     [
+      "Alexandria",
+      "Alexandria"
+     ],
+     [
+      "كلها متساوية",
+      "All the same"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "Giza فيها 15 مرتجعًا، وCairo فيها 10، وAlexandria فيها 5.",
+     "Giza has 15 returns, Cairo 10 and Alexandria 5."
     ]
    },
    {
