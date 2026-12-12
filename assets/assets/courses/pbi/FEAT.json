@@ -1,0 +1,940 @@
+[
+[
+"SUM",
+[
+"SUM",
+"SUM"
+],
+[
+"يجمع أرقام عمود",
+"Adds up a column"
+],
+"SUM(",
+"جمع مجموع",
+"fn"
+],
+[
+"AVERAGE",
+[
+"AVERAGE",
+"AVERAGE"
+],
+[
+"متوسط أرقام عمود",
+"Average of a column"
+],
+"AVERAGE(",
+"متوسط",
+"fn"
+],
+[
+"MIN",
+[
+"MIN",
+"MIN"
+],
+[
+"أصغر قيمة في عمود",
+"Smallest value in a column"
+],
+"MIN for the smallest",
+"اصغر اقل",
+"fn"
+],
+[
+"MAX",
+[
+"MAX",
+"MAX"
+],
+[
+"أكبر قيمة في عمود",
+"Largest value in a column"
+],
+"MAX(",
+"اكبر اعلى",
+"fn"
+],
+[
+"COUNT",
+[
+"COUNT",
+"COUNT"
+],
+[
+"يعدّ القيم غير الفاضية في عمود",
+"Counts non-blank values in a column"
+],
+"COUNT(",
+"عد عدد",
+"fn"
+],
+[
+"DISTINCTCOUNT",
+[
+"DISTINCTCOUNT",
+"DISTINCTCOUNT"
+],
+[
+"عدد القيم المختلفة في عمود",
+"Number of distinct values in a column"
+],
+"DISTINCTCOUNT(",
+"عد بدون تكرار مختلف",
+"fn"
+],
+[
+"COUNTROWS",
+[
+"COUNTROWS",
+"COUNTROWS"
+],
+[
+"عدد صفوف جدول",
+"Number of rows in a table"
+],
+"COUNTROWS(",
+"عد صفوف",
+"fn"
+],
+[
+"DIVIDE",
+[
+"DIVIDE",
+"DIVIDE"
+],
+[
+"قسمة آمنة: مفيش خطأ لو المقسوم عليه صفر",
+"Safe division: no error when dividing by zero"
+],
+"DIVIDE(",
+"قسمه نسبه",
+"fn"
+],
+[
+"IF",
+[
+"IF",
+"IF"
+],
+[
+"لو الشرط صح يرجّع قيمة، ولو غلط قيمة تانية",
+"Returns one value if a condition is true, another if false"
+],
+"IF(",
+"شرط لو",
+"fn"
+],
+[
+"SWITCH",
+[
+"SWITCH",
+"SWITCH"
+],
+[
+"يختار نتيجة من حالات كتير",
+"Picks a result from many cases"
+],
+"SWITCH(",
+"حالات شروط",
+"fn"
+],
+[
+"SUMX",
+[
+"SUMX",
+"SUMX"
+],
+[
+"يحسب معادلة لكل صف وبعدين يجمع",
+"Calculates an expression per row, then adds up"
+],
+"SUMX(",
+"جمع صف صف",
+"fn"
+],
+[
+"AVERAGEX",
+[
+"AVERAGEX",
+"AVERAGEX"
+],
+[
+"يحسب معادلة لكل صف وبعدين المتوسط",
+"Calculates an expression per row, then averages"
+],
+"AVERAGEX",
+"متوسط صف",
+"fn"
+],
+[
+"RELATED",
+[
+"RELATED",
+"RELATED"
+],
+[
+"يجيب قيمة من جدول مربوط",
+"Fetches a value from a related table"
+],
+"RELATED(",
+"ربط جدول تاني",
+"fn"
+],
+[
+"CALCULATE",
+[
+"CALCULATE",
+"CALCULATE"
+],
+[
+"يحسب رقم بعد ما يغيّر الفلاتر",
+"Calculates a value after changing the filters"
+],
+"CALCULATE(",
+"فلتر شرط تغيير",
+"fn"
+],
+[
+"ALL",
+[
+"ALL",
+"ALL"
+],
+[
+"يتجاهل الفلاتر (للنسبة من الإجمالي)",
+"Ignores filters (for share of total)"
+],
+"ALL(",
+"نسبه اجمالي",
+"fn"
+],
+[
+"FILTER",
+[
+"FILTER",
+"FILTER"
+],
+[
+"يرجّع جدول بالصفوف اللي بتحقق شرط",
+"Returns a table of the rows that meet a condition"
+],
+"FILTER(",
+"فلتر شرط",
+"fn"
+],
+[
+"VALUES",
+[
+"VALUES",
+"VALUES"
+],
+[
+"القيم المختلفة في عمود كجدول",
+"The distinct values of a column as a table"
+],
+"VALUES(",
+"قيم مختلفه",
+"fn"
+],
+[
+"HASONEVALUE",
+[
+"HASONEVALUE",
+"HASONEVALUE"
+],
+[
+"هل الفلتر فيه قيمة واحدة بس؟",
+"Is exactly one value filtered?"
+],
+"HASONEVALUE(",
+"قيمه واحده",
+"fn"
+],
+[
+"SELECTEDVALUE",
+[
+"SELECTEDVALUE",
+"SELECTEDVALUE"
+],
+[
+"القيمة المختارة في الـ Slicer لو واحدة",
+"The value picked in a slicer, if just one"
+],
+"SELECTEDVALUE(",
+"اختيار slicer",
+"fn"
+],
+[
+"RANKX",
+[
+"RANKX",
+"RANKX"
+],
+[
+"ترتيب كل عنصر بالرقم",
+"Ranks each item by a number"
+],
+"RANKX(",
+"ترتيب",
+"fn"
+],
+[
+"TOTALYTD",
+[
+"TOTALYTD",
+"TOTALYTD"
+],
+[
+"الإجمالي من أول السنة لحد التاريخ",
+"Year-to-date total"
+],
+"TOTALYTD(",
+"من اول السنه",
+"fn"
+],
+[
+"SAMEPERIODLASTYEAR",
+[
+"SAMEPERIODLASTYEAR",
+"SAMEPERIODLASTYEAR"
+],
+[
+"نفس الفترة السنة اللي فاتت",
+"The same period last year"
+],
+"SAMEPERIODLASTYEAR(",
+"السنه اللي فاتت مقارنه",
+"fn"
+],
+[
+"DATEADD",
+[
+"DATEADD",
+"DATEADD"
+],
+[
+"يحرّك التواريخ لقدام أو لورا",
+"Shifts dates forward or back"
+],
+"DATEADD(",
+"الشهر اللي فات",
+"fn"
+],
+[
+"USERELATIONSHIP",
+[
+"USERELATIONSHIP",
+"USERELATIONSHIP"
+],
+[
+"يفعّل علاقة غير نشطة",
+"Activates an inactive relationship"
+],
+"USERELATIONSHIP(",
+"علاقه غير نشطه",
+"fn"
+],
+[
+"TOPN",
+[
+"TOPN",
+"TOPN"
+],
+[
+"أعلى N صفوف حسب رقم",
+"The top N rows by a number"
+],
+"TOPN(",
+"افضل اعلى",
+"fn"
+],
+[
+"ALLEXCEPT",
+[
+"ALLEXCEPT",
+"ALLEXCEPT"
+],
+[
+"يتجاهل كل الفلاتر ما عدا أعمدة معيّنة",
+"Ignores every filter except chosen columns"
+],
+"ALLEXCEPT(",
+"نسبه من المجموعه",
+"fn"
+],
+[
+"DATESINPERIOD",
+[
+"DATESINPERIOD",
+"DATESINPERIOD"
+],
+[
+"تواريخ فترة (مثلًا آخر 3 شهور)",
+"Dates in a period (e.g. the last 3 months)"
+],
+"DATESINPERIOD(",
+"اخر شهور rolling",
+"fn"
+],
+[
+"card",
+[
+"Card",
+"Card"
+],
+[
+"رقم واحد كبير",
+"One big number"
+],
+"viz:card",
+"بطاقه رقم",
+"ft"
+],
+[
+"table",
+[
+"Table",
+"Table"
+],
+[
+"جدول أرقام في التقرير",
+"A table of numbers in the report"
+],
+"viz:table",
+"جدول",
+"ft"
+],
+[
+"matrix",
+[
+"Matrix",
+"Matrix"
+],
+[
+"جدول بصفوف وأعمدة زي Pivot",
+"Rows by columns like a pivot"
+],
+"viz:matrix",
+"pivot مصفوفه",
+"ft"
+],
+[
+"column",
+[
+"Clustered column chart",
+"Clustered column chart"
+],
+[
+"أعمدة للمقارنة بين الفئات",
+"Columns to compare categories"
+],
+"viz:column",
+"اعمده رسم",
+"ft"
+],
+[
+"bar",
+[
+"Bar chart",
+"Bar chart"
+],
+[
+"أعمدة بالعرض للأسماء الطويلة",
+"Horizontal bars for long names"
+],
+"viz:bar",
+"شريطي",
+"ft"
+],
+[
+"line",
+[
+"Line chart",
+"Line chart"
+],
+[
+"خط للاتجاه عبر الوقت",
+"A line for trends over time"
+],
+"viz:line",
+"خط اتجاه",
+"ft"
+],
+[
+"area",
+[
+"Area chart",
+"Area chart"
+],
+[
+"خط ومساحة تحته",
+"A line with the area filled"
+],
+"viz:area",
+"مساحه",
+"ft"
+],
+[
+"pie",
+[
+"Pie / Donut",
+"Pie / Donut"
+],
+[
+"نصيب كل جزء من الكل",
+"Each part’s share of the whole"
+],
+"viz:pie",
+"دائري نسبه",
+"ft"
+],
+[
+"slicer",
+[
+"Slicer",
+"Slicer"
+],
+[
+"زرار فلتر للصفحة كلها",
+"A filter button for the whole page"
+],
+"viz:slicer",
+"فلتر تقطيع",
+"ft"
+],
+[
+"kpi",
+[
+"KPI",
+"KPI"
+],
+[
+"رقم مقابل هدف مع الاتجاه",
+"A number against a target with its trend"
+],
+"viz:kpi",
+"هدف مؤشر",
+"ft"
+],
+[
+"gauge",
+[
+"Gauge",
+"Gauge"
+],
+[
+"قوس بيوري قربك من الهدف",
+"An arc showing how close you are to target"
+],
+"viz:gauge",
+"عداد هدف",
+"ft"
+],
+[
+"scatter",
+[
+"Scatter chart",
+"Scatter chart"
+],
+[
+"العلاقة بين رقمين",
+"The relationship between two numbers"
+],
+"viz:scatter",
+"نقاط علاقه",
+"ft"
+],
+[
+"treemap",
+[
+"Treemap",
+"Treemap"
+],
+[
+"مربعات حجمها على قد رقمها",
+"Rectangles sized by their number"
+],
+"viz:treemap",
+"مربعات",
+"ft"
+],
+[
+"waterfall",
+[
+"Waterfall",
+"Waterfall"
+],
+[
+"من رقم لرقم خطوة بخطوة (قايمة الدخل)",
+"From one number to another step by step (income statement)"
+],
+"viz:waterfall",
+"شلال ربح",
+"ft"
+],
+[
+"map",
+[
+"Azure Maps",
+"Azure Maps"
+],
+[
+"الأرقام على الخريطة",
+"Numbers on the map"
+],
+"viz:map",
+"خريطه مدن",
+"ft"
+],
+[
+"keyinf",
+[
+"Key influencers",
+"Key influencers"
+],
+[
+"إيه اللي بيرفع أو بينزّل رقم؟",
+"What raises or lowers a number?"
+],
+"viz:keyinf",
+"ذكاء اصطناعي عوامل",
+"ft"
+],
+[
+"decomp",
+[
+"Decomposition tree",
+"Decomposition tree"
+],
+[
+"تفكيك الرقم مستوى بعد مستوى",
+"Break a number down level by level"
+],
+"viz:decomp",
+"شجره تفكيك",
+"ft"
+],
+[
+"pq",
+[
+"Power Query",
+"Power Query"
+],
+[
+"تنضيف البيانات قبل التحميل",
+"Cleaning data before loading"
+],
+"Transform data",
+"تنضيف تحويل",
+"ft"
+],
+[
+"getdata",
+[
+"Get data",
+"Get data"
+],
+[
+"جلب البيانات من Excel وغيره",
+"Loading data from Excel and more"
+],
+"Get data",
+"جلب تحميل",
+"ft"
+],
+[
+"merge",
+[
+"Merge Queries",
+"Merge Queries"
+],
+[
+"عمود من جدول تاني بالمطابقة",
+"A column from another table by matching"
+],
+"\"op\":\"merge\"",
+"دمج xlookup",
+"ft"
+],
+[
+"append",
+[
+"Append Queries",
+"Append Queries"
+],
+[
+"جداول بنفس الأعمدة تحت بعض",
+"Tables with the same columns stacked"
+],
+"\"op\":\"append\"",
+"الحاق تجميع",
+"ft"
+],
+[
+"unpivot",
+[
+"Unpivot",
+"Unpivot"
+],
+[
+"أعمدة الشهور تبقى صفوف",
+"Month columns become rows"
+],
+"\"op\":\"unpivot\"",
+"تحويل اعمده",
+"ft"
+],
+[
+"rels",
+[
+"العلاقات",
+"Relationships"
+],
+[
+"ربط الجداول في Model view",
+"Linking tables in Model view"
+],
+"\"rels\"",
+"علاقه ربط model",
+"ft"
+],
+[
+"calendar",
+[
+"جدول التاريخ",
+"Date table"
+],
+[
+"Calendar للشهور والسنين ودوال الوقت",
+"A calendar for months, years and time functions"
+],
+"calendar",
+"تاريخ تقويم",
+"ft"
+],
+[
+"measure",
+[
+"Measure",
+"Measure"
+],
+[
+"رقم بمعادلة DAX بيتحسب حسب الفلتر",
+"A DAX number that recalculates by filter"
+],
+"New measure",
+"مقياس معادله",
+"ft"
+],
+[
+"column_calc",
+[
+"عمود محسوب",
+"Calculated column"
+],
+[
+"عمود جديد بمعادلة لكل صف",
+"A new column with a formula per row"
+],
+"New column",
+"عمود جديد",
+"ft"
+],
+[
+"newtable",
+[
+"جدول محسوب",
+"Calculated table"
+],
+[
+"جدول كامل بمعادلة DAX",
+"A whole table from a DAX formula"
+],
+"Modeling/New table",
+"جدول جديد",
+"ft"
+],
+[
+"crossfilter",
+[
+"الرسوم تفلتر بعض",
+"Cross-filtering"
+],
+[
+"دوسة على عمود بتفلتر الصفحة",
+"Tapping a column filters the page"
+],
+"pt:",
+"تفاعل",
+"ft"
+],
+[
+"labels",
+[
+"Data labels",
+"Data labels"
+],
+[
+"الأرقام فوق الأعمدة",
+"Numbers on top of the columns"
+],
+"fmt:labels",
+"ارقام",
+"ft"
+],
+[
+"condfmt",
+[
+"Conditional formatting",
+"Conditional formatting"
+],
+[
+"تلوين الخلايا حسب الرقم",
+"Colouring cells by value"
+],
+"fmt:bg",
+"تلوين الوان",
+"ft"
+],
+[
+"drill",
+[
+"Drill down",
+"Drill down"
+],
+[
+"من السنة للشهر بالدوس",
+"From year to month by tapping"
+],
+"drill:",
+"تفاصيل",
+"ft"
+],
+[
+"topnf",
+[
+"Top N filter",
+"Top N filter"
+],
+[
+"أعلى N بس في الرسم",
+"Only the top N in a visual"
+],
+"flt:topn",
+"افضل فلتر",
+"ft"
+],
+[
+"pages",
+[
+"الصفحات وPage navigator",
+"Pages and page navigator"
+],
+[
+"أكتر من صفحة وأزرار للتنقل",
+"Several pages with navigation buttons"
+],
+"Page navigator",
+"صفحه تنقل",
+"ft"
+],
+[
+"bookmarks",
+[
+"Bookmarks",
+"Bookmarks"
+],
+[
+"حفظ شكل الصفحة والرجوع له",
+"Saving a page state to return to"
+],
+"Bookmark",
+"حفظ",
+"ft"
+],
+[
+"tooltips",
+[
+"Tooltips",
+"Tooltips"
+],
+[
+"أرقام زيادة لما تقف على الرسم",
+"Extra numbers on hover"
+],
+"tip:",
+"تلميح",
+"ft"
+],
+[
+"smallm",
+[
+"Small multiples",
+"Small multiples"
+],
+[
+"رسم صغير لكل قيمة",
+"A small chart per value"
+],
+"sm:",
+"رسوم صغيره",
+"ft"
+],
+[
+"fieldparam",
+[
+"Field parameters",
+"Field parameters"
+],
+[
+"المستخدم يختار المحور من Slicer",
+"Users pick the axis from a slicer"
+],
+"\"params\"",
+"محور اختيار",
+"ft"
+],
+[
+"mobile",
+[
+"Mobile layout",
+"Mobile layout"
+],
+[
+"نسخة التقرير للموبايل",
+"The phone version of a report"
+],
+"Mobile layout",
+"موبايل",
+"ft"
+],
+[
+"publish",
+[
+"Publish",
+"Publish"
+],
+[
+"نشر التقرير على Power BI Service",
+"Publishing the report to the Power BI service"
+],
+"Home/Publish",
+"نشر مشاركه workspace",
+"ft"
+],
+[
+"refresh",
+[
+"Scheduled refresh",
+"Scheduled refresh"
+],
+[
+"تحديث البيانات لوحدها في مواعيد",
+"Refreshing data on a schedule"
+],
+"Scheduled refresh",
+"تحديث",
+"ft"
+]
+]

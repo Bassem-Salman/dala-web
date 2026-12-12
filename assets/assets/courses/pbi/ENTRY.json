@@ -1,0 +1,1319 @@
+{
+ "version": 1,
+ "workshops": [],
+ "interviews": [
+  {
+   "id": "pbi-entry",
+   "story": 0,
+   "icon": "📊",
+   "sim": true,
+   "time": 720,
+   "free": true,
+   "pass": 75,
+   "title": [
+    "اختبار دخول Power BI",
+    "Power BI entry test"
+   ],
+   "intro": [
+    "مهام عملية في Power Query والجداول المحورية من المستوى 7 في الإكسل. بدون تلميحات، والدرجة على الضغطة الصحيحة من أول مرة، والنجاح من 75٪. النجاح يفتح Power BI 📊",
+    "Hands-on tasks in Power Query and Pivots from Excel level 7. No hints, you score on the right press the first time, and the pass mark is 75%. Passing unlocks Power BI 📊"
+   ],
+   "sheets": [
+    {
+     "id": "pbi-entry_s",
+     "icon": "📊",
+     "title": [
+      "اختبار دخول Power BI",
+      "Power BI entry test"
+     ],
+     "tasks": [
+      {
+       "id": "pbe1"
+      },
+      {
+       "id": "pbe2"
+      },
+      {
+       "id": "pbe3"
+      },
+      {
+       "id": "pbe4"
+      },
+      {
+       "id": "pbe5"
+      },
+      {
+       "id": "pbe6"
+      },
+      {
+       "id": "pbe7"
+      },
+      {
+       "id": "pbe8"
+      }
+     ],
+     "steps": [
+      {
+       "t": "gs",
+       "kind": "pq",
+       "q": [
+        "نظّف الجدول: احذف Notes واجعل Qty رقمًا",
+        "Clean the table: drop Notes and make Qty a number"
+       ],
+       "src": [
+        [
+         "Region",
+         "Customer",
+         "Product",
+         "Qty",
+         "Notes"
+        ],
+        [
+         "Cairo",
+         "Ahmed",
+         "Tea",
+         "12",
+         "x"
+        ],
+        [
+         "Giza",
+         "Mona",
+         "Cake",
+         "5",
+         ""
+        ],
+        [
+         "Alex",
+         "Omar",
+         "Juice",
+         "8",
+         "VIP"
+        ]
+       ],
+       "ops": [
+        {
+         "say": [
+          "احذف Notes",
+          "Remove Notes"
+         ],
+         "btn": "Home/Remove Columns",
+         "pick": "col:Notes",
+         "do": {
+          "op": "removeCols",
+          "cols": [
+           "Notes"
+          ]
+         },
+         "step": "Removed Columns"
+        },
+        {
+         "say": [
+          "Qty إلى Whole Number",
+          "Qty to Whole Number"
+         ],
+         "btn": "Transform/Data Type",
+         "pick": "col:Qty",
+         "opts": [
+          "Text",
+          "Whole Number",
+          "Date"
+         ],
+         "opt": "Whole Number",
+         "do": {
+          "op": "type",
+          "col": "Qty",
+          "ty": "num"
+         },
+         "step": "Changed Type"
+        }
+       ],
+       "x": [
+        "حذف عمود وتغيير نوع.",
+        "Remove a column and change a type."
+       ],
+       "tab0": "Home",
+       "steps0": [
+        "Source"
+       ]
+      },
+      {
+       "t": "gs",
+       "kind": "pq",
+       "q": [
+        "قسّم الكود عند كل شرطة",
+        "Split the code at every dash"
+       ],
+       "src": [
+        [
+         "SKU",
+         "Stock"
+        ],
+        [
+         "TEA-CAI-001",
+         120
+        ],
+        [
+         "CAK-GIZ-014",
+         35
+        ],
+        [
+         "JUI-ALX-007",
+         64
+        ],
+        [
+         "TEA-ALX-002",
+         80
+        ],
+        [
+         "COF-CAI-010",
+         45
+        ],
+        [
+         "CAK-CAI-003",
+         22
+        ]
+       ],
+       "ops": [
+        {
+         "say": [
+          "Split Column على SKU",
+          "Split Column on SKU"
+         ],
+         "btn": "Transform/Split Column",
+         "pick": "col:SKU",
+         "opts": [
+          "By Delimiter",
+          "By Number of Characters",
+          "By Positions"
+         ],
+         "opt": "By Delimiter",
+         "do": {
+          "op": "split",
+          "col": "SKU",
+          "by": "-",
+          "names": [
+           "Item",
+           "Branch",
+           "Code"
+          ],
+          "keepText": true
+         },
+         "step": "Split Column by Delimiter"
+        }
+       ],
+       "x": [
+        "التقسيم بالفاصل.",
+        "Split by delimiter."
+       ],
+       "tab0": "Home",
+       "steps0": [
+        "Source"
+       ]
+      },
+      {
+       "t": "gs",
+       "kind": "pq",
+       "q": [
+        "حوّل أعمدة الشهور إلى صفوف، ويبقى القسم ثابتًا",
+        "Turn the month columns into rows, keeping the department"
+       ],
+       "src": [
+        [
+         "Department",
+         "Jan",
+         "Feb",
+         "Mar"
+        ],
+        [
+         "HR",
+         12,
+         10,
+         14
+        ],
+        [
+         "Sales",
+         30,
+         34,
+         29
+        ],
+        [
+         "IT",
+         18,
+         21,
+         19
+        ]
+       ],
+       "ops": [
+        {
+         "say": [
+          "Unpivot على Department",
+          "Unpivot on Department"
+         ],
+         "btn": "Transform/Unpivot Columns",
+         "pick": "col:Department",
+         "opts": [
+          "Unpivot Columns",
+          "Unpivot Other Columns",
+          "Unpivot Only Selected Columns"
+         ],
+         "opt": "Unpivot Other Columns",
+         "do": {
+          "op": "unpivot",
+          "keep": [
+           "Department"
+          ],
+          "attr": "Attribute",
+          "value": "Value"
+         },
+         "step": "Unpivoted Other Columns"
+        }
+       ],
+       "x": [
+        "Unpivot Other Columns يثبّت العمود المحدد.",
+        "Unpivot Other Columns keeps the selected column."
+       ],
+       "tab0": "Home",
+       "steps0": [
+        "Source"
+       ]
+      },
+      {
+       "t": "gs",
+       "kind": "pq",
+       "q": [
+        "أحضر السعر من جدول Prices",
+        "Bring the price from the Prices table"
+       ],
+       "src": [
+        [
+         "Item",
+         "Qty"
+        ],
+        [
+         "Tea",
+         3
+        ],
+        [
+         "Cake",
+         2
+        ],
+        [
+         "Juice",
+         5
+        ]
+       ],
+       "ops": [
+        {
+         "say": [
+          "Merge Queries على Item",
+          "Merge Queries on Item"
+         ],
+         "btn": "Home/Merge Queries",
+         "pick": "col:Item",
+         "opts": [
+          "Prices",
+          "Customers"
+         ],
+         "opt": "Prices",
+         "do": {
+          "op": "merge",
+          "table": "Prices",
+          "on": "Item",
+          "add": [
+           "Price"
+          ]
+         },
+         "step": "Merged Queries"
+        }
+       ],
+       "x": [
+        "Merge بدل VLOOKUP.",
+        "Merge instead of VLOOKUP."
+       ],
+       "tables": {
+        "Prices": [
+         [
+          "Item",
+          "Price",
+          "Category"
+         ],
+         [
+          "Tea",
+          10,
+          "Drinks"
+         ],
+         [
+          "Cake",
+          40,
+          "Bakery"
+         ],
+         [
+          "Juice",
+          15,
+          "Drinks"
+         ]
+        ],
+        "Customers": [
+         [
+          "Customer",
+          "City"
+         ],
+         [
+          "Ahmed",
+          "Cairo"
+         ]
+        ]
+       },
+       "tab0": "Home",
+       "steps0": [
+        "Source"
+       ]
+      },
+      {
+       "t": "gs",
+       "kind": "pq",
+       "q": [
+        "اجمع ملفات يناير وفبراير ومارس، ثم حدّث بعد وصول أبريل",
+        "Stack January, February and March, then refresh after April arrives"
+       ],
+       "src": [
+        [
+         "Date",
+         "Branch",
+         "Sales"
+        ],
+        [
+         "2026-01-03",
+         "Alex",
+         1200
+        ],
+        [
+         "2026-01-08",
+         "Giza",
+         800
+        ],
+        [
+         "2026-01-13",
+         "Cairo",
+         900
+        ],
+        [
+         "2026-01-18",
+         "Cairo",
+         1800
+        ],
+        [
+         "2026-01-23",
+         "Giza",
+         2600
+        ]
+       ],
+       "ops": [
+        {
+         "say": [
+          "Append لثلاثة جداول",
+          "Append three tables"
+         ],
+         "btn": "Home/Append Queries",
+         "opts": [
+          "Two tables",
+          "Three or more tables"
+         ],
+         "opt": "Three or more tables",
+         "do": {
+          "op": "append",
+          "tables": [
+           "Feb",
+           "Mar",
+           "Apr"
+          ]
+         },
+         "step": "Appended Query"
+        },
+        {
+         "say": [
+          "وصل أبريل: حدّث",
+          "April arrived: refresh"
+         ],
+         "btn": "Home/Refresh Preview",
+         "do": {
+          "op": "refresh",
+          "newTable": {
+           "name": "Apr",
+           "rows": [
+            [
+             "Date",
+             "Branch",
+             "Sales"
+            ],
+            [
+             "2026-04-03",
+             "Cairo",
+             800
+            ],
+            [
+             "2026-04-08",
+             "Cairo",
+             800
+            ],
+            [
+             "2026-04-13",
+             "Giza",
+             2000
+            ],
+            [
+             "2026-04-18",
+             "Giza",
+             1100
+            ],
+            [
+             "2026-04-23",
+             "Alex",
+             1900
+            ]
+           ]
+          }
+         }
+        }
+       ],
+       "x": [
+        "Append ثم Refresh.",
+        "Append, then Refresh."
+       ],
+       "tables": {
+        "Feb": [
+         [
+          "Date",
+          "Branch",
+          "Sales"
+         ],
+         [
+          "2026-02-03",
+          "Alex",
+          1500
+         ],
+         [
+          "2026-02-08",
+          "Giza",
+          2000
+         ],
+         [
+          "2026-02-13",
+          "Cairo",
+          1300
+         ],
+         [
+          "2026-02-18",
+          "Cairo",
+          2400
+         ],
+         [
+          "2026-02-23",
+          "Giza",
+          2200
+         ]
+        ],
+        "Mar": [
+         [
+          "Date",
+          "Branch",
+          "Sales"
+         ],
+         [
+          "2026-03-03",
+          "Giza",
+          2900
+         ],
+         [
+          "2026-03-08",
+          "Giza",
+          2500
+         ],
+         [
+          "2026-03-13",
+          "Giza",
+          2600
+         ],
+         [
+          "2026-03-18",
+          "Giza",
+          1400
+         ],
+         [
+          "2026-03-23",
+          "Giza",
+          1900
+         ]
+        ]
+       },
+       "tab0": "Home",
+       "steps0": [
+        "Source",
+        "Changed Type"
+       ]
+      },
+      {
+       "t": "gs",
+       "kind": "pq",
+       "q": [
+        "إجمالي المبيعات لكل منطقة",
+        "Total sales per region"
+       ],
+       "src": [
+        [
+         "Year",
+         "Month",
+         "Region",
+         "Salesperson",
+         "Type",
+         "Sales"
+        ],
+        [
+         2014,
+         "Jan",
+         "North",
+         "Mona",
+         "Tasty Treats",
+         450
+        ],
+        [
+         2014,
+         "Feb",
+         "Central",
+         "Mona",
+         "Ice Cream",
+         1470
+        ],
+        [
+         2014,
+         "Mar",
+         "West",
+         "Adam",
+         "Ice Cream",
+         1190
+        ],
+        [
+         2014,
+         "Apr",
+         "Central",
+         "Omar",
+         "Tasty Treats",
+         1100
+        ],
+        [
+         2014,
+         "May",
+         "West",
+         "Ziad",
+         "Popsicles",
+         435
+        ],
+        [
+         2014,
+         "Jun",
+         "North",
+         "Ziad",
+         "Ice Cream",
+         3115
+        ],
+        [
+         2014,
+         "Jul",
+         "North",
+         "Adam",
+         "Frozen Yogurt",
+         1640
+        ],
+        [
+         2014,
+         "Aug",
+         "West",
+         "Ziad",
+         "Tasty Treats",
+         1250
+        ],
+        [
+         2014,
+         "Sep",
+         "West",
+         "Omar",
+         "Frozen Yogurt",
+         2400
+        ],
+        [
+         2014,
+         "Oct",
+         "South",
+         "Sara",
+         "Frozen Yogurt",
+         1120
+        ],
+        [
+         2014,
+         "Nov",
+         "Central",
+         "Mona",
+         "Frozen Yogurt",
+         1200
+        ],
+        [
+         2014,
+         "Dec",
+         "Central",
+         "Mona",
+         "Popsicles",
+         480
+        ]
+       ],
+       "ops": [
+        {
+         "say": [
+          "Group By على Region بالمجموع",
+          "Group By on Region with Sum"
+         ],
+         "btn": "Transform/Group By",
+         "pick": "col:Region",
+         "opts": [
+          "Sum",
+          "Count Rows",
+          "Average",
+          "Max"
+         ],
+         "opt": "Sum",
+         "do": {
+          "op": "groupBy",
+          "by": [
+           "Region"
+          ],
+          "agg": "sum",
+          "col": "Sales",
+          "as": "Total Sales"
+         },
+         "step": "Grouped Rows"
+        }
+       ],
+       "x": [
+        "Group By مثل الجدول المحوري داخل Power Query.",
+        "Group By is like a pivot inside Power Query."
+       ],
+       "tab0": "Home",
+       "steps0": [
+        "Source"
+       ]
+      },
+      {
+       "t": "gs",
+       "kind": "db",
+       "q": [
+        "ارسم مبيعات كل سنة بخط",
+        "Draw sales per year as a line"
+       ],
+       "src": [
+        [
+         "Year",
+         "Month",
+         "Region",
+         "Salesperson",
+         "Type",
+         "Sales"
+        ],
+        [
+         2013,
+         "Jan",
+         "West",
+         "Sara",
+         "Popsicles",
+         495
+        ],
+        [
+         2013,
+         "Feb",
+         "South",
+         "Omar",
+         "Popsicles",
+         360
+        ],
+        [
+         2013,
+         "Mar",
+         "South",
+         "Adam",
+         "Ice Cream",
+         1575
+        ],
+        [
+         2013,
+         "Apr",
+         "North",
+         "Ziad",
+         "Tasty Treats",
+         1350
+        ],
+        [
+         2013,
+         "May",
+         "Central",
+         "Sara",
+         "Popsicles",
+         915
+        ],
+        [
+         2013,
+         "Jul",
+         "Central",
+         "Sara",
+         "Frozen Yogurt",
+         1840
+        ],
+        [
+         2013,
+         "Aug",
+         "South",
+         "Sara",
+         "Ice Cream",
+         2310
+        ],
+        [
+         2013,
+         "Sep",
+         "Central",
+         "Omar",
+         "Frozen Yogurt",
+         2160
+        ],
+        [
+         2013,
+         "Oct",
+         "North",
+         "Adam",
+         "Frozen Yogurt",
+         1840
+        ],
+        [
+         2013,
+         "Nov",
+         "West",
+         "Mona",
+         "Ice Cream",
+         1120
+        ],
+        [
+         2014,
+         "Jan",
+         "North",
+         "Mona",
+         "Tasty Treats",
+         450
+        ],
+        [
+         2014,
+         "Feb",
+         "North",
+         "Mona",
+         "Ice Cream",
+         1260
+        ],
+        [
+         2014,
+         "Mar",
+         "North",
+         "Omar",
+         "Popsicles",
+         615
+        ],
+        [
+         2014,
+         "Apr",
+         "West",
+         "Sara",
+         "Ice Cream",
+         2100
+        ],
+        [
+         2014,
+         "May",
+         "Central",
+         "Mona",
+         "Frozen Yogurt",
+         3040
+        ],
+        [
+         2014,
+         "Jul",
+         "North",
+         "Adam",
+         "Frozen Yogurt",
+         1640
+        ],
+        [
+         2014,
+         "Aug",
+         "North",
+         "Adam",
+         "Tasty Treats",
+         2425
+        ],
+        [
+         2014,
+         "Sep",
+         "Central",
+         "Omar",
+         "Tasty Treats",
+         1525
+        ],
+        [
+         2014,
+         "Oct",
+         "Central",
+         "Ziad",
+         "Frozen Yogurt",
+         1000
+        ],
+        [
+         2014,
+         "Nov",
+         "North",
+         "Adam",
+         "Tasty Treats",
+         550
+        ],
+        [
+         2015,
+         "Jan",
+         "North",
+         "Ziad",
+         "Ice Cream",
+         560
+        ],
+        [
+         2015,
+         "Feb",
+         "Central",
+         "Ziad",
+         "Frozen Yogurt",
+         1360
+        ],
+        [
+         2015,
+         "Mar",
+         "West",
+         "Ziad",
+         "Ice Cream",
+         1225
+        ],
+        [
+         2015,
+         "Apr",
+         "South",
+         "Sara",
+         "Ice Cream",
+         1085
+        ],
+        [
+         2015,
+         "May",
+         "South",
+         "Mona",
+         "Frozen Yogurt",
+         2480
+        ],
+        [
+         2015,
+         "Jul",
+         "North",
+         "Adam",
+         "Ice Cream",
+         2030
+        ],
+        [
+         2015,
+         "Aug",
+         "North",
+         "Adam",
+         "Ice Cream",
+         2625
+        ],
+        [
+         2015,
+         "Sep",
+         "North",
+         "Mona",
+         "Frozen Yogurt",
+         1840
+        ],
+        [
+         2015,
+         "Oct",
+         "Central",
+         "Mona",
+         "Frozen Yogurt",
+         2080
+        ],
+        [
+         2015,
+         "Nov",
+         "West",
+         "Adam",
+         "Tasty Treats",
+         550
+        ]
+       ],
+       "ops": [
+        {
+         "say": [
+          "PivotChart للسنوات",
+          "A PivotChart for the years"
+         ],
+         "btn": "Insert/PivotChart",
+         "opts": [
+          "Line · Sales by Year",
+          "Pie · Regions",
+          "Column · Salesperson"
+         ],
+         "opt": "Line · Sales by Year",
+         "do": {
+          "op": "chart",
+          "title": "Sales by Year",
+          "by": "Year",
+          "val": "Sales",
+          "type": "line"
+         }
+        }
+       ],
+       "x": [
+        "الخط للتغيّر عبر الوقت.",
+        "A line for change over time."
+       ],
+       "tab0": "Insert",
+       "fname": "Dashboard.xlsx"
+      },
+      {
+       "t": "gs",
+       "kind": "db",
+       "q": [
+        "اجعل فلتر المنطقة يتحكم في كل المخططات، ثم اختر South",
+        "Make the Region filter control every chart, then pick South"
+       ],
+       "src": [
+        [
+         "Year",
+         "Month",
+         "Region",
+         "Salesperson",
+         "Type",
+         "Sales"
+        ],
+        [
+         2013,
+         "Jan",
+         "West",
+         "Sara",
+         "Popsicles",
+         495
+        ],
+        [
+         2013,
+         "Feb",
+         "South",
+         "Omar",
+         "Popsicles",
+         360
+        ],
+        [
+         2013,
+         "Mar",
+         "South",
+         "Adam",
+         "Ice Cream",
+         1575
+        ],
+        [
+         2013,
+         "Apr",
+         "North",
+         "Ziad",
+         "Tasty Treats",
+         1350
+        ],
+        [
+         2013,
+         "May",
+         "Central",
+         "Sara",
+         "Popsicles",
+         915
+        ],
+        [
+         2013,
+         "Jul",
+         "Central",
+         "Sara",
+         "Frozen Yogurt",
+         1840
+        ],
+        [
+         2013,
+         "Aug",
+         "South",
+         "Sara",
+         "Ice Cream",
+         2310
+        ],
+        [
+         2013,
+         "Sep",
+         "Central",
+         "Omar",
+         "Frozen Yogurt",
+         2160
+        ],
+        [
+         2013,
+         "Oct",
+         "North",
+         "Adam",
+         "Frozen Yogurt",
+         1840
+        ],
+        [
+         2013,
+         "Nov",
+         "West",
+         "Mona",
+         "Ice Cream",
+         1120
+        ],
+        [
+         2014,
+         "Jan",
+         "North",
+         "Mona",
+         "Tasty Treats",
+         450
+        ],
+        [
+         2014,
+         "Feb",
+         "North",
+         "Mona",
+         "Ice Cream",
+         1260
+        ],
+        [
+         2014,
+         "Mar",
+         "North",
+         "Omar",
+         "Popsicles",
+         615
+        ],
+        [
+         2014,
+         "Apr",
+         "West",
+         "Sara",
+         "Ice Cream",
+         2100
+        ],
+        [
+         2014,
+         "May",
+         "Central",
+         "Mona",
+         "Frozen Yogurt",
+         3040
+        ],
+        [
+         2014,
+         "Jul",
+         "North",
+         "Adam",
+         "Frozen Yogurt",
+         1640
+        ],
+        [
+         2014,
+         "Aug",
+         "North",
+         "Adam",
+         "Tasty Treats",
+         2425
+        ],
+        [
+         2014,
+         "Sep",
+         "Central",
+         "Omar",
+         "Tasty Treats",
+         1525
+        ],
+        [
+         2014,
+         "Oct",
+         "Central",
+         "Ziad",
+         "Frozen Yogurt",
+         1000
+        ],
+        [
+         2014,
+         "Nov",
+         "North",
+         "Adam",
+         "Tasty Treats",
+         550
+        ],
+        [
+         2015,
+         "Jan",
+         "North",
+         "Ziad",
+         "Ice Cream",
+         560
+        ],
+        [
+         2015,
+         "Feb",
+         "Central",
+         "Ziad",
+         "Frozen Yogurt",
+         1360
+        ],
+        [
+         2015,
+         "Mar",
+         "West",
+         "Ziad",
+         "Ice Cream",
+         1225
+        ],
+        [
+         2015,
+         "Apr",
+         "South",
+         "Sara",
+         "Ice Cream",
+         1085
+        ],
+        [
+         2015,
+         "May",
+         "South",
+         "Mona",
+         "Frozen Yogurt",
+         2480
+        ],
+        [
+         2015,
+         "Jul",
+         "North",
+         "Adam",
+         "Ice Cream",
+         2030
+        ],
+        [
+         2015,
+         "Aug",
+         "North",
+         "Adam",
+         "Ice Cream",
+         2625
+        ],
+        [
+         2015,
+         "Sep",
+         "North",
+         "Mona",
+         "Frozen Yogurt",
+         1840
+        ],
+        [
+         2015,
+         "Oct",
+         "Central",
+         "Mona",
+         "Frozen Yogurt",
+         2080
+        ],
+        [
+         2015,
+         "Nov",
+         "West",
+         "Adam",
+         "Tasty Treats",
+         550
+        ]
+       ],
+       "ops": [
+        {
+         "say": [
+          "مقسّم على Region",
+          "A slicer on Region"
+         ],
+         "btn": "PivotTable Analyze/Insert Slicer",
+         "opts": [
+          "Year",
+          "Region",
+          "Type"
+         ],
+         "opt": "Region",
+         "do": {
+          "op": "slicer",
+          "field": "Region"
+         }
+        },
+        {
+         "say": [
+          "اربطه بالكل",
+          "Connect it to all"
+         ],
+         "btn": "Slicer/Report Connections",
+         "opts": [
+          "PivotTable1 فقط",
+          "كل الجداول المحورية"
+         ],
+         "opt": "كل الجداول المحورية",
+         "do": {
+          "op": "connect"
+         }
+        },
+        {
+         "say": [
+          "South",
+          "South"
+         ],
+         "btn": "sl:Region/South",
+         "do": {
+          "op": "filter",
+          "field": "Region",
+          "value": "South"
+         }
+        }
+       ],
+       "x": [
+        "Insert Slicer ثم Report Connections.",
+        "Insert Slicer, then Report Connections."
+       ],
+       "charts": [
+        {
+         "title": "Type",
+         "by": "Type",
+         "val": "Sales",
+         "type": "col"
+        },
+        {
+         "title": "Salesperson",
+         "by": "Salesperson",
+         "val": "Sales",
+         "type": "col"
+        }
+       ],
+       "tab0": "Insert",
+       "fname": "Dashboard.xlsx"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

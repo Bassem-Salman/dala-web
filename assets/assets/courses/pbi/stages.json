@@ -1,0 +1,63 @@
+{
+ "stage_start_index": [
+  0,
+  12,
+  24,
+  35,
+  47,
+  59
+ ],
+ "total_lessons": 71,
+ "nova_stage_at_completed_lessons": [
+  12,
+  24,
+  35,
+  47,
+  59,
+  71
+ ],
+ "level_names": [
+  {
+   "stage": 1,
+   "ar": "من إكسل إلى Power BI",
+   "en": "From Excel to Power BI",
+   "desc_ar": "تجلب البيانات وتبني أول تقرير وتربط الجداول ببعضها",
+   "desc_en": "Load data, build your first report and link tables together"
+  },
+  {
+   "stage": 2,
+   "ar": "DAX وأول داشبورد",
+   "en": "DAX and your first dashboard",
+   "desc_ar": "تكتب Measures وتبني أول داشبورد بالرسوم والـ Slicers",
+   "desc_en": "Write measures and build your first dashboard with charts and slicers"
+  },
+  {
+   "stage": 3,
+   "ar": "CALCULATE وداشبوردات تفاعلية",
+   "en": "CALCULATE and interactive dashboards",
+   "desc_ar": "تغيّر الفلتر بـ CALCULATE وتبني داشبوردات تتفاعل بضغطة",
+   "desc_en": "Change filters with CALCULATE and build dashboards that react to a click"
+  },
+  {
+   "stage": 4,
+   "ar": "الوقت والترتيب وتقارير احترافية",
+   "en": "Time, ranking and professional reports",
+   "desc_ar": "تقارن بالسنة الماضية وترتّب وتبني تقارير بصفحات وتنشرها",
+   "desc_en": "Compare with last year, rank, build multi-page reports and publish them"
+  },
+  {
+   "stage": 5,
+   "ar": "Power Query والنمذجة ورسوم أكثر",
+   "en": "Power Query, modeling and more visuals",
+   "desc_ar": "تدمج الجداول وتبني نموذجًا متقدمًا وتستخدم رسومًا جديدة",
+   "desc_en": "Merge tables, build an advanced model and use new visuals"
+  },
+  {
+   "stage": 6,
+   "ar": "تحليل متقدم ورسوم ذكية",
+   "en": "Advanced analysis and AI visuals",
+   "desc_ar": "تكتب DAX متقدم وتستخدم Tooltips وField parameters ورسوم الذكاء الاصطناعي",
+   "desc_en": "Write advanced DAX and use tooltips, field parameters and AI visuals"
+  }
+ ]
+}

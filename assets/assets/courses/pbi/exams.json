@@ -1,0 +1,5317 @@
+{
+ "version": 1,
+ "pass": 0.75,
+ "levels": [
+  {
+   "id": "pbi1",
+   "stage": 1,
+   "name": {
+    "ar": "من إكسل إلى Power BI",
+    "en": "From Excel to Power BI"
+   },
+   "size": 12,
+   "pass": 0.75,
+   "max_lesson": 11,
+   "after_lesson": 11,
+   "topic_count": 12,
+   "card": {
+    "after_lesson": 11,
+    "badge": {
+     "ar": "اختبار المستوى",
+     "en": "Level test"
+    },
+    "tasks": {
+     "ar": "12 سؤالًا",
+     "en": "12 questions"
+    },
+    "locked": {
+     "ar": "خلّص دروس المرحلة الأول",
+     "en": "Finish the stage lessons first"
+    },
+    "cta": {
+     "ar": "انجح وكمّل لـ DAX",
+     "en": "Pass it and move on to DAX"
+    },
+    "best": {
+     "ar": "أفضل نتيجة: {n} من 5",
+     "en": "Best: {n} of 5"
+    },
+    "icon": "🏆"
+   },
+   "stage_name": {
+    "ar": "من إكسل إلى Power BI",
+    "en": "From Excel to Power BI"
+   },
+   "topics": [
+    {
+     "key": "WHY",
+     "name": {
+      "ar": "لماذا Power BI",
+      "en": "Why Power BI"
+     },
+     "lesson": 0,
+     "count": 2
+    },
+    {
+     "key": "SCREEN",
+     "name": {
+      "ar": "شاشة Power BI Desktop",
+      "en": "The Power BI Desktop screen"
+     },
+     "lesson": 1,
+     "count": 2
+    },
+    {
+     "key": "GETDATA",
+     "name": {
+      "ar": "جلب البيانات",
+      "en": "Getting data"
+     },
+     "lesson": 2,
+     "count": 2
+    },
+    {
+     "key": "VISUAL",
+     "name": {
+      "ar": "أول رسم",
+      "en": "First visuals"
+     },
+     "lesson": 3,
+     "count": 2
+    },
+    {
+     "key": "PQ",
+     "name": {
+      "ar": "Power Query داخل Power BI",
+      "en": "Power Query in Power BI"
+     },
+     "lesson": 4,
+     "count": 2
+    },
+    {
+     "key": "TYPES",
+     "name": {
+      "ar": "أنواع البيانات",
+      "en": "Data types"
+     },
+     "lesson": 5,
+     "count": 2
+    },
+    {
+     "key": "FACT",
+     "name": {
+      "ar": "جداول الأحداث والوصف",
+      "en": "Fact and dimension tables"
+     },
+     "lesson": 6,
+     "count": 2
+    },
+    {
+     "key": "REL",
+     "name": {
+      "ar": "العلاقات",
+      "en": "Relationships"
+     },
+     "lesson": 7,
+     "count": 2
+    },
+    {
+     "key": "STAR",
+     "name": {
+      "ar": "شكل النجمة",
+      "en": "Star schema"
+     },
+     "lesson": 8,
+     "count": 2
+    },
+    {
+     "key": "DIR",
+     "name": {
+      "ar": "اتجاه الفلتر",
+      "en": "Filter direction"
+     },
+     "lesson": 9,
+     "count": 2
+    },
+    {
+     "key": "DATE",
+     "name": {
+      "ar": "جدول التواريخ",
+      "en": "The date table"
+     },
+     "lesson": 10,
+     "count": 2
+    },
+    {
+     "key": "STORY",
+     "name": {
+      "ar": "تقرير مركز الاتصال",
+      "en": "The call center report"
+     },
+     "lesson": 11,
+     "count": 2
+    }
+   ],
+   "questions": [
+    {
+     "fn": "WHY",
+     "l": 0,
+     "q": [
+      "أين تبني تقرير Power BI قبل نشره؟",
+      "Where do you build a Power BI report before publishing it?"
+     ],
+     "o": [
+      [
+       "في Power BI Desktop على جهازك",
+       "In Power BI Desktop on your computer"
+      ],
+      [
+       "في ورقة إكسل",
+       "In an Excel sheet"
+      ],
+      [
+       "في البريد الإلكتروني",
+       "In email"
+      ],
+      [
+       "في Power Query فقط",
+       "Only in Power Query"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "تبني في Desktop، ثم تنشر على خدمة Power BI للمشاركة.",
+      "You build in Desktop, then publish to the Power BI service to share."
+     ]
+    },
+    {
+     "fn": "WHY",
+     "l": 0,
+     "q": [
+      "ماذا يحدث في تقرير Power BI عند الضغط على عمود فرع في رسم؟",
+      "What happens in a Power BI report when you click a branch column in a chart?"
+     ],
+     "o": [
+      [
+       "تتغيّر الأرقام الأخرى لتعرض هذا الفرع",
+       "The other numbers change to show that branch"
+      ],
+      [
+       "يُحذف الفرع",
+       "The branch is deleted"
+      ],
+      [
+       "يُغلق التقرير",
+       "The report closes"
+      ],
+      [
+       "لا يحدث شيء",
+       "Nothing happens"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "الرسوم مترابطة، والضغط على جزء منها يصفّي الباقي.",
+      "Visuals are linked, and clicking part of one filters the rest."
+     ]
+    },
+    {
+     "fn": "SCREEN",
+     "l": 1,
+     "q": [
+      "أي قائمة تختار منها نوع الرسم؟",
+      "Which pane do you pick the visual type from?"
+     ],
+     "o": [
+      [
+       "Visualizations",
+       "Visualizations"
+      ],
+      [
+       "Data",
+       "Data"
+      ],
+      [
+       "Filters",
+       "Filters"
+      ],
+      [
+       "Model view",
+       "Model view"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "Visualizations لأنواع الرسوم، وData للجداول والأعمدة.",
+      "Visualizations holds visual types; Data holds tables and columns."
+     ]
+    },
+    {
+     "fn": "SCREEN",
+     "l": 1,
+     "q": [
+      "ما الاسم القديم لـ Table view؟",
+      "What was Table view called before?"
+     ],
+     "o": [
+      [
+       "Data view",
+       "Data view"
+      ],
+      [
+       "Report view",
+       "Report view"
+      ],
+      [
+       "Model view",
+       "Model view"
+      ],
+      [
+       "Query view",
+       "Query view"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "Table view كانت تُسمّى Data view في الإصدارات القديمة.",
+      "Table view was called Data view in older versions."
+     ]
+    },
+    {
+     "fn": "GETDATA",
+     "l": 2,
+     "q": [
+      "ما النافذة التي تعرض جداول الملف قبل التحميل؟",
+      "Which window lists the file’s tables before loading?"
+     ],
+     "o": [
+      [
+       "Navigator",
+       "Navigator"
+      ],
+      [
+       "Visualizations",
+       "Visualizations"
+      ],
+      [
+       "Model view",
+       "Model view"
+      ],
+      [
+       "Filters",
+       "Filters"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "Navigator يعرض الجداول مع معاينة، ثم Load أو Transform Data.",
+      "Navigator shows the tables with a preview, then Load or Transform Data."
+     ]
+    },
+    {
+     "fn": "GETDATA",
+     "l": 2,
+     "q": [
+      "بياناتك تحتاج تنظيفًا قبل التحميل. أي زر تضغط في Navigator؟",
+      "Your data needs cleaning before loading. Which Navigator button do you press?"
+     ],
+     "o": [
+      [
+       "Transform Data",
+       "Transform Data"
+      ],
+      [
+       "Load",
+       "Load"
+      ],
+      [
+       "Cancel",
+       "Cancel"
+      ],
+      [
+       "Publish",
+       "Publish"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "Transform Data يفتح Power Query Editor للتنظيف أولًا.",
+      "Transform Data opens Power Query Editor to clean first."
+     ]
+    },
+    {
+     "fn": "VISUAL",
+     "l": 3,
+     "q": [
+      "ما التجميع الافتراضي لعمود رقمي في البطاقة؟",
+      "What is the default summary for a numeric column on a card?"
+     ],
+     "o": [
+      [
+       "Sum",
+       "Sum"
+      ],
+      [
+       "Count",
+       "Count"
+      ],
+      [
+       "Max",
+       "Max"
+      ],
+      [
+       "لا يوجد تجميع",
+       "No summary"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "الأرقام تُجمع بالمجموع افتراضيًا.",
+      "Numbers are summed by default."
+     ]
+    },
+    {
+     "fn": "VISUAL",
+     "l": 3,
+     "q": [
+      "تريد رسمًا جديدًا بجانب بطاقة محددة. ماذا تفعل أولًا؟",
+      "You want a new visual next to a selected card. What do you do first?"
+     ],
+     "o": [
+      [
+       "تضغط مكانًا فارغًا في اللوحة",
+       "Tap an empty spot on the canvas"
+      ],
+      [
+       "تحذف البطاقة",
+       "Delete the card"
+      ],
+      [
+       "تفتح Model view",
+       "Open Model view"
+      ],
+      [
+       "تضغط Refresh",
+       "Press Refresh"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "إذا بقيت البطاقة محددة فاختيار نوع جديد يغيّرها هي.",
+      "If the card stays selected, picking a new type changes it instead."
+     ]
+    },
+    {
+     "fn": "PQ",
+     "l": 4,
+     "q": [
+      "أين تُحفظ خطوات التنظيف في Power Query؟",
+      "Where are the cleaning steps saved in Power Query?"
+     ],
+     "o": [
+      [
+       "Applied Steps",
+       "Applied Steps"
+      ],
+      [
+       "Visualizations",
+       "Visualizations"
+      ],
+      [
+       "Model view",
+       "Model view"
+      ],
+      [
+       "Navigator",
+       "Navigator"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "كل خطوة تُسجَّل في Applied Steps وتُعاد مع كل Refresh.",
+      "Each step is recorded in Applied Steps and repeated on every Refresh."
+     ]
+    },
+    {
+     "fn": "PQ",
+     "l": 4,
+     "q": [
+      "ما الفرق بين Close & Apply وClose & Load؟",
+      "What is the difference between Close & Apply and Close & Load?"
+     ],
+     "o": [
+      [
+       "الأول في Power BI والثاني في إكسل، ويؤديان الدور نفسه",
+       "The first is in Power BI and the second in Excel; they do the same job"
+      ],
+      [
+       "Close & Apply يحذف الخطوات",
+       "Close & Apply deletes the steps"
+      ],
+      [
+       "Close & Load ينشر التقرير",
+       "Close & Load publishes the report"
+      ],
+      [
+       "لا يوجد Close & Apply",
+       "There is no Close & Apply"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "الاسم يختلف حسب البرنامج، والفكرة واحدة: تطبيق الخطوات وتحميل النتيجة.",
+      "The name depends on the app; the idea is the same: apply the steps and load the result."
+     ]
+    },
+    {
+     "fn": "TYPES",
+     "l": 5,
+     "q": [
+      "أي نوع يناسب عمود أسعار فيها كسور مثل 12.5؟",
+      "Which type fits a price column with fractions like 12.5?"
+     ],
+     "o": [
+      [
+       "Decimal number",
+       "Decimal number"
+      ],
+      [
+       "Whole number",
+       "Whole number"
+      ],
+      [
+       "Text",
+       "Text"
+      ],
+      [
+       "True/false",
+       "True/false"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "Decimal number للأرقام العشرية.",
+      "Decimal number is for decimals."
+     ]
+    },
+    {
+     "fn": "TYPES",
+     "l": 5,
+     "q": [
+      "من أي تبويب تغيّر نوع عمود في Table view؟",
+      "Which tab changes a column type in Table view?"
+     ],
+     "o": [
+      [
+       "Column tools",
+       "Column tools"
+      ],
+      [
+       "Insert",
+       "Insert"
+      ],
+      [
+       "View",
+       "View"
+      ],
+      [
+       "Table tools",
+       "Table tools"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "Column tools ثم Data type.",
+      "Column tools, then Data type."
+     ]
+    },
+    {
+     "fn": "FACT",
+     "l": 6,
+     "q": [
+      "جدول فيه كل فاتورة بيع بتاريخها ومبلغها. ما نوعه؟",
+      "A table with every sales invoice, its date and amount. What kind is it?"
+     ],
+     "o": [
+      [
+       "جدول أحداث (Fact)",
+       "A fact table"
+      ],
+      [
+       "جدول وصف (Dimension)",
+       "A dimension table"
+      ],
+      [
+       "جدول تواريخ",
+       "A date table"
+      ],
+      [
+       "ليس جدولًا",
+       "Not a table"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "كل حدث في صف مع رقم يُجمع: جدول أحداث.",
+      "Each event in a row with a number to add up: a fact table."
+     ]
+    },
+    {
+     "fn": "FACT",
+     "l": 6,
+     "q": [
+      "جدول فيه كل موظف مرة واحدة باسمه وقسمه. ما نوعه؟",
+      "A table with each employee once, with name and department. What kind is it?"
+     ],
+     "o": [
+      [
+       "جدول وصف (Dimension)",
+       "A dimension table"
+      ],
+      [
+       "جدول أحداث (Fact)",
+       "A fact table"
+      ],
+      [
+       "جدول تواريخ",
+       "A date table"
+      ],
+      [
+       "جدول مؤقت",
+       "A temporary table"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "يصف الأشياء، وكل عنصر فيه مرة واحدة.",
+      "It describes things, each item once."
+     ]
+    },
+    {
+     "fn": "REL",
+     "l": 7,
+     "q": [
+      "في علاقة واحد إلى متعدد، أين تظهر العلامة *؟",
+      "In a one-to-many relationship, where does the * appear?"
+     ],
+     "o": [
+      [
+       "عند الجدول الذي يتكرر فيه المفتاح",
+       "At the table where the key repeats"
+      ],
+      [
+       "عند جدول الوصف",
+       "At the dimension table"
+      ],
+      [
+       "في منتصف الخط",
+       "In the middle of the line"
+      ],
+      [
+       "لا تظهر",
+       "It does not appear"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "* عند جدول الأحداث، و1 عند جدول الوصف.",
+      "* at the fact table, 1 at the dimension."
+     ]
+    },
+    {
+     "fn": "REL",
+     "l": 7,
+     "q": [
+      "أين تنشئ العلاقات بسهولة؟",
+      "Where do you create relationships easily?"
+     ],
+     "o": [
+      [
+       "Model view",
+       "Model view"
+      ],
+      [
+       "Report view",
+       "Report view"
+      ],
+      [
+       "Navigator",
+       "Navigator"
+      ],
+      [
+       "Filters",
+       "Filters"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "في Model view تسحب العمود إلى العمود المقابل.",
+      "In Model view you drag the column onto its match."
+     ]
+    },
+    {
+     "fn": "STAR",
+     "l": 8,
+     "q": [
+      "في شكل النجمة، بماذا ترتبط جداول الوصف؟",
+      "In a star schema, what are the dimension tables linked to?"
+     ],
+     "o": [
+      [
+       "بجدول الأحداث في المركز",
+       "To the fact table in the centre"
+      ],
+      [
+       "ببعضها فقط",
+       "Only to each other"
+      ],
+      [
+       "بلا شيء",
+       "To nothing"
+      ],
+      [
+       "بالتقرير مباشرة",
+       "Directly to the report"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "كل جدول وصف يرتبط بجدول الأحداث بعلاقة واحد إلى متعدد.",
+      "Each dimension links to the fact table with a one-to-many relationship."
+     ]
+    },
+    {
+     "fn": "STAR",
+     "l": 8,
+     "q": [
+      "أضفت جدول Branches إلى نموذج نجمي. بماذا تربطه؟",
+      "You added a Branches table to a star model. What do you link it to?"
+     ],
+     "o": [
+      [
+       "بجدول الأحداث عن طريق BranchID",
+       "To the fact table through BranchID"
+      ],
+      [
+       "بجدول Products",
+       "To the Products table"
+      ],
+      [
+       "بجدول Calendar",
+       "To the Calendar table"
+      ],
+      [
+       "لا تربطه",
+       "Do not link it"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "جدول الوصف الجديد يرتبط بالمركز.",
+      "A new dimension links to the centre."
+     ]
+    },
+    {
+     "fn": "DIR",
+     "l": 9,
+     "q": [
+      "ما الإعداد الافتراضي لاتجاه الفلتر في علاقة واحد إلى متعدد؟",
+      "What is the default filter direction in a one-to-many relationship?"
+     ],
+     "o": [
+      [
+       "Single",
+       "Single"
+      ],
+      [
+       "Both",
+       "Both"
+      ],
+      [
+       "None",
+       "None"
+      ],
+      [
+       "Reverse",
+       "Reverse"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "Single: من الطرف 1 إلى الطرف *.",
+      "Single: from the 1 side to the * side."
+     ]
+    },
+    {
+     "fn": "DIR",
+     "l": 9,
+     "q": [
+      "من أين تغيّر اتجاه الفلتر؟",
+      "Where do you change the filter direction?"
+     ],
+     "o": [
+      [
+       "من نافذة العلاقة في Cross filter direction",
+       "In the relationship window, under Cross filter direction"
+      ],
+      [
+       "من Visualizations",
+       "From Visualizations"
+      ],
+      [
+       "من Navigator",
+       "From the Navigator"
+      ],
+      [
+       "من Power Query",
+       "From Power Query"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "اضغط مرتين على العلاقة ثم Cross filter direction.",
+      "Double-click the relationship, then Cross filter direction."
+     ]
+    },
+    {
+     "fn": "DATE",
+     "l": 10,
+     "q": [
+      "ما نوع عمود التاريخ المطلوب في جدول التواريخ؟",
+      "Which type must the date column in a date table be?"
+     ],
+     "o": [
+      [
+       "Date",
+       "Date"
+      ],
+      [
+       "Text",
+       "Text"
+      ],
+      [
+       "Whole number",
+       "Whole number"
+      ],
+      [
+       "True/false",
+       "True/false"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "عمود التاريخ لا بد أن يكون من نوع Date.",
+      "The date column must be a Date type."
+     ]
+    },
+    {
+     "fn": "DATE",
+     "l": 10,
+     "q": [
+      "جدول تواريخ يتكرر فيه يوم 5 يناير مرتين. هل يصلح؟",
+      "A date table has 5 January twice. Does it qualify?"
+     ],
+     "o": [
+      [
+       "لا، القيم يجب ألا تتكرر",
+       "No, the values must not repeat"
+      ],
+      [
+       "نعم دائمًا",
+       "Yes, always"
+      ],
+      [
+       "نعم لو كان في نهاية الشهر",
+       "Yes, if it is at month end"
+      ],
+      [
+       "نعم لو كان العمود نصًا",
+       "Yes, if the column is text"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "من شروط عمود التاريخ ألا تتكرر قيمه.",
+      "The date column values must be unique."
+     ]
+    },
+    {
+     "fn": "STORY",
+     "l": 11,
+     "q": [
+      "في تقرير المكالمات، أي جدول هو الطرف 1 في العلاقة؟",
+      "In the calls report, which table is the 1 side?"
+     ],
+     "o": [
+      [
+       "Agents",
+       "Agents"
+      ],
+      [
+       "Calls",
+       "Calls"
+      ],
+      [
+       "الجدولان",
+       "Both"
+      ],
+      [
+       "لا يوجد",
+       "Neither"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "كل موظف يظهر مرة واحدة في Agents.",
+      "Each agent appears once in Agents."
+     ]
+    },
+    {
+     "fn": "STORY",
+     "l": 11,
+     "q": [
+      "تريد مكالمات كل فريق. أي عمودين تضع في الجدول؟",
+      "You want calls per team. Which two columns go in the table?"
+     ],
+     "o": [
+      [
+       "Team من Agents وCalls من Calls",
+       "Team from Agents and Calls from Calls"
+      ],
+      [
+       "AgentID وDate",
+       "AgentID and Date"
+      ],
+      [
+       "Agent وTeam",
+       "Agent and Team"
+      ],
+      [
+       "Date وCalls",
+       "Date and Calls"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "عمود الوصف يقسّم، والرقم يُجمع.",
+      "The dimension column splits; the number is added up."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pbi2",
+   "stage": 2,
+   "name": {
+    "ar": "DAX وأول داشبورد",
+    "en": "DAX and your first dashboard"
+   },
+   "size": 12,
+   "pass": 0.75,
+   "max_lesson": 23,
+   "after_lesson": 23,
+   "topic_count": 12,
+   "card": {
+    "after_lesson": 23,
+    "badge": {
+     "ar": "اختبار المستوى",
+     "en": "Level test"
+    },
+    "tasks": {
+     "ar": "12 سؤالًا",
+     "en": "12 questions"
+    },
+    "locked": {
+     "ar": "خلّص دروس المرحلة الأول",
+     "en": "Finish the stage lessons first"
+    },
+    "cta": {
+     "ar": "انجح وخد شهادة المستوى",
+     "en": "Pass it and get the level certificate"
+    },
+    "best": {
+     "ar": "أفضل نتيجة: {n} من 5",
+     "en": "Best: {n} of 5"
+    },
+    "icon": "🏆"
+   },
+   "stage_name": {
+    "ar": "DAX وأول داشبورد",
+    "en": "DAX and your first dashboard"
+   },
+   "topics": [
+    {
+     "key": "DAX",
+     "name": {
+      "ar": "ما هو DAX",
+      "en": "What is DAX"
+     },
+     "lesson": 12,
+     "count": 2
+    },
+    {
+     "key": "AGG",
+     "name": {
+      "ar": "دوال التجميع",
+      "en": "Aggregation functions"
+     },
+     "lesson": 13,
+     "count": 2
+    },
+    {
+     "key": "BARS",
+     "name": {
+      "ar": "رسوم الأعمدة",
+      "en": "Column and bar charts"
+     },
+     "lesson": 14,
+     "count": 2
+    },
+    {
+     "key": "COUNT",
+     "name": {
+      "ar": "COUNTROWS وDISTINCTCOUNT",
+      "en": "COUNTROWS and DISTINCTCOUNT"
+     },
+     "lesson": 15,
+     "count": 2
+    },
+    {
+     "key": "CONTEXT",
+     "name": {
+      "ar": "الفلتر حول الرقم",
+      "en": "The filter around the number"
+     },
+     "lesson": 16,
+     "count": 2
+    },
+    {
+     "key": "SLICER",
+     "name": {
+      "ar": "Slicer والفلاتر",
+      "en": "Slicers and filters"
+     },
+     "lesson": 17,
+     "count": 2
+    },
+    {
+     "key": "DIVIDE",
+     "name": {
+      "ar": "DIVIDE",
+      "en": "DIVIDE"
+     },
+     "lesson": 18,
+     "count": 2
+    },
+    {
+     "key": "PIE",
+     "name": {
+      "ar": "Pie وDonut",
+      "en": "Pie and donut"
+     },
+     "lesson": 19,
+     "count": 2
+    },
+    {
+     "key": "CALCCOL",
+     "name": {
+      "ar": "العمود المحسوب",
+      "en": "Calculated columns"
+     },
+     "lesson": 20,
+     "count": 2
+    },
+    {
+     "key": "LINE",
+     "name": {
+      "ar": "Line chart",
+      "en": "Line chart"
+     },
+     "lesson": 21,
+     "count": 2
+    },
+    {
+     "key": "SUMX",
+     "name": {
+      "ar": "SUMX",
+      "en": "SUMX"
+     },
+     "lesson": 22,
+     "count": 2
+    },
+    {
+     "key": "DASH",
+     "name": {
+      "ar": "أول داشبورد",
+      "en": "First dashboard"
+     },
+     "lesson": 23,
+     "count": 2
+    }
+   ],
+   "questions": [
+    {
+     "fn": "DAX",
+     "l": 12,
+     "q": [
+      "ما ميزة الـ Measure الصريح الذي تكتبه بنفسك؟",
+      "What is the advantage of an explicit measure you write yourself?"
+     ],
+     "o": [
+      [
+       "تكتبه مرة واحدة باسم، وتستخدمه في أي رسم",
+       "You write it once with a name and use it in any visual"
+      ],
+      [
+       "يُحفظ في خلية مثل إكسل",
+       "It is stored in a cell like Excel"
+      ],
+      [
+       "يعمل في رسم واحد فقط",
+       "It works in one visual only"
+      ],
+      [
+       "لا يحتاج إلى أي جدول",
+       "It needs no table at all"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "الـ Measure الصريح له اسم ويُعاد استخدامه في كل التقرير.",
+      "An explicit measure has a name and is reused across the report."
+     ]
+    },
+    {
+     "fn": "DAX",
+     "l": 12,
+     "q": [
+      "أي كتابة صحيحة لـ Measure؟",
+      "Which is a correct measure?"
+     ],
+     "o": [
+      [
+       "Total Qty = SUM(Stock[Qty])",
+       "Total Qty = SUM(Stock[Qty])"
+      ],
+      [
+       "=SUM(A2:A9)",
+       "=SUM(A2:A9)"
+      ],
+      [
+       "SUM(Stock[Qty]) = Total Qty",
+       "SUM(Stock[Qty]) = Total Qty"
+      ],
+      [
+       "Total Qty: Stock.Qty",
+       "Total Qty: Stock.Qty"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "الاسم، ثم =، ثم المعادلة، والعمود باسم جدوله.",
+      "The name, then =, then the formula, with the column written with its table."
+     ]
+    },
+    {
+     "fn": "AGG",
+     "l": 13,
+     "q": [
+      "عمود فيه 10 و20 و30. ما نتيجة AVERAGE؟",
+      "A column holds 10, 20 and 30. What does AVERAGE return?"
+     ],
+     "o": [
+      [
+       "20",
+       "20"
+      ],
+      [
+       "60",
+       "60"
+      ],
+      [
+       "30",
+       "30"
+      ],
+      [
+       "3",
+       "3"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "(10 + 20 + 30) ÷ 3 = 20.",
+      "(10 + 20 + 30) ÷ 3 = 20."
+     ]
+    },
+    {
+     "fn": "AGG",
+     "l": 13,
+     "q": [
+      "أي دالة تعطي أقل قيمة في عمود؟",
+      "Which function returns the smallest value in a column?"
+     ],
+     "o": [
+      [
+       "MIN",
+       "MIN"
+      ],
+      [
+       "MAX",
+       "MAX"
+      ],
+      [
+       "COUNT",
+       "COUNT"
+      ],
+      [
+       "SUM",
+       "SUM"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "MIN لأصغر قيمة، وMAX لأكبر قيمة.",
+      "MIN for the smallest value, MAX for the largest."
+     ]
+    },
+    {
+     "fn": "BARS",
+     "l": 14,
+     "q": [
+      "كيف يرتّب Power BI أعمدة الرسم افتراضيًا؟",
+      "How does Power BI sort a column chart by default?"
+     ],
+     "o": [
+      [
+       "بالرقم من الأكبر إلى الأصغر",
+       "By the number, largest to smallest"
+      ],
+      [
+       "بالاسم أبجديًا",
+       "By name, alphabetically"
+      ],
+      [
+       "عشوائيًا",
+       "Randomly"
+      ],
+      [
+       "بترتيب الصفوف في الملف",
+       "In the file’s row order"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "ولتغييره: ⋯ ثم Sort axis.",
+      "To change it: ⋯, then Sort axis."
+     ]
+    },
+    {
+     "fn": "BARS",
+     "l": 14,
+     "q": [
+      "أين تجد Sort axis؟",
+      "Where do you find Sort axis?"
+     ],
+     "o": [
+      [
+       "في قائمة ⋯ (More options) أعلى الرسم",
+       "In the ⋯ (More options) menu at the top of the visual"
+      ],
+      [
+       "في تبويب Modeling",
+       "On the Modeling tab"
+      ],
+      [
+       "في Table view",
+       "In Table view"
+      ],
+      [
+       "في نافذة Get Data",
+       "In the Get Data window"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "كل رسم له قائمة ⋯ فيها الترتيب.",
+      "Every visual has a ⋯ menu with sorting."
+     ]
+    },
+    {
+     "fn": "COUNT",
+     "l": 15,
+     "q": [
+      "جدول Orders فيه 6 صفوف لأربعة عملاء. ما نتيجة COUNTROWS(Orders)؟",
+      "The Orders table has 6 rows for four customers. What does COUNTROWS(Orders) return?"
+     ],
+     "o": [
+      [
+       "6",
+       "6"
+      ],
+      [
+       "4",
+       "4"
+      ],
+      [
+       "10",
+       "10"
+      ],
+      [
+       "1",
+       "1"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "COUNTROWS تعدّ الصفوف كلها.",
+      "COUNTROWS counts all the rows."
+     ]
+    },
+    {
+     "fn": "COUNT",
+     "l": 15,
+     "q": [
+      "وفي الجدول نفسه، ما نتيجة DISTINCTCOUNT(Orders[Customer])؟",
+      "In the same table, what does DISTINCTCOUNT(Orders[Customer]) return?"
+     ],
+     "o": [
+      [
+       "4",
+       "4"
+      ],
+      [
+       "6",
+       "6"
+      ],
+      [
+       "2",
+       "2"
+      ],
+      [
+       "24",
+       "24"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "أربعة عملاء مختلفين، كل منهم يُعدّ مرة.",
+      "Four different customers, each counted once."
+     ]
+    },
+    {
+     "fn": "CONTEXT",
+     "l": 16,
+     "q": [
+      "ما الذي يحدد الرقم في خانة داخل جدول فيه Measure؟",
+      "What decides the number in a cell of a table with a measure?"
+     ],
+     "o": [
+      [
+       "الفلاتر حول الخانة: سطرها والـ Slicers وقائمة Filters",
+       "The filters around the cell: its row, slicers and the Filters pane"
+      ],
+      [
+       "رقم الصف في ملف إكسل",
+       "The row number in the Excel file"
+      ],
+      [
+       "لون الرسم",
+       "The visual colour"
+      ],
+      [
+       "اسم الـ Measure فقط",
+       "Only the measure name"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "المعادلة واحدة، والفلتر حولها يتغيّر من خانة لأخرى.",
+      "The formula is one; the filter around it changes from cell to cell."
+     ]
+    },
+    {
+     "fn": "CONTEXT",
+     "l": 16,
+     "q": [
+      "جدول بعدد العملاء المختلفين لكل مدينة: 5 و4 و3. لماذا قد يكون Total أقل من 12؟",
+      "A table of distinct customers per city shows 5, 4 and 3. Why can the Total be less than 12?"
+     ],
+     "o": [
+      [
+       "لأن العميل نفسه قد يشتري في أكثر من مدينة فيُعدّ مرة واحدة في الإجمالي",
+       "Because one customer may buy in several cities and counts once in the total"
+      ],
+      [
+       "لأن Power BI يخطئ في الجمع",
+       "Because Power BI adds incorrectly"
+      ],
+      [
+       "لأن Total يعرض أكبر رقم",
+       "Because Total shows the largest number"
+      ],
+      [
+       "لا يمكن أن يحدث ذلك",
+       "That can never happen"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "سطر Total حساب جديد بلا فلتر المدينة.",
+      "The Total row is a new calculation without the city filter."
+     ]
+    },
+    {
+     "fn": "SLICER",
+     "l": 17,
+     "q": [
+      "كيف تختار أكثر من قيمة في Slicer؟",
+      "How do you pick more than one value in a slicer?"
+     ],
+     "o": [
+      [
+       "بالضغط مع Ctrl",
+       "Click while holding Ctrl"
+      ],
+      [
+       "بالضغط مرتين",
+       "Double-click"
+      ],
+      [
+       "من تبويب Insert",
+       "From the Insert tab"
+      ],
+      [
+       "لا يمكن",
+       "You cannot"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "Ctrl مع الضغط يضيف قيمة إلى الاختيار.",
+      "Ctrl-click adds a value to the selection."
+     ]
+    },
+    {
+     "fn": "SLICER",
+     "l": 17,
+     "q": [
+      "أي رسم يعطي المستخدم زرًا يفلتر به الصفحة كلها؟",
+      "Which visual gives the user a button to filter the whole page?"
+     ],
+     "o": [
+      [
+       "Slicer",
+       "Slicer"
+      ],
+      [
+       "Card",
+       "Card"
+      ],
+      [
+       "Line chart",
+       "Line chart"
+      ],
+      [
+       "Pie chart",
+       "Pie chart"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "الـ Slicer يضيف فلترًا لكل رسوم الصفحة.",
+      "A slicer adds a filter to every visual on the page."
+     ]
+    },
+    {
+     "fn": "DIVIDE",
+     "l": 18,
+     "q": [
+      "ما نتيجة DIVIDE(10, 0)؟",
+      "What does DIVIDE(10, 0) return?"
+     ],
+     "o": [
+      [
+       "خانة فارغة (BLANK)",
+       "A blank (BLANK)"
+      ],
+      [
+       "0",
+       "0"
+      ],
+      [
+       "10",
+       "10"
+      ],
+      [
+       "Infinity",
+       "Infinity"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "بلا قيمة بديلة تعطي DIVIDE خانة فارغة عند القسمة على صفر.",
+      "With no alternate value, DIVIDE returns a blank when dividing by zero."
+     ]
+    },
+    {
+     "fn": "DIVIDE",
+     "l": 18,
+     "q": [
+      "ما نتيجة DIVIDE(10, 0, 0)؟",
+      "What does DIVIDE(10, 0, 0) return?"
+     ],
+     "o": [
+      [
+       "0",
+       "0"
+      ],
+      [
+       "خانة فارغة (BLANK)",
+       "A blank (BLANK)"
+      ],
+      [
+       "10",
+       "10"
+      ],
+      [
+       "Infinity",
+       "Infinity"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "الجزء الثالث هو القيمة البديلة عند القسمة على صفر.",
+      "The third part is the alternate value when dividing by zero."
+     ]
+    },
+    {
+     "fn": "PIE",
+     "l": 19,
+     "q": [
+      "متى يكون الرسم الدائري اختيارًا جيدًا؟",
+      "When is a pie chart a good choice?"
+     ],
+     "o": [
+      [
+       "لعرض نصيب عدد قليل من الفئات من الكل",
+       "To show the share of a few categories in the whole"
+      ],
+      [
+       "لمتابعة الأرقام يومًا بيوم",
+       "To follow numbers day by day"
+      ],
+      [
+       "لمقارنة 30 منتجًا",
+       "To compare 30 products"
+      ],
+      [
+       "لعرض رقم واحد",
+       "To show a single number"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "مع الفئات الكثيرة يصبح رسم الأعمدة أوضح.",
+      "With many categories a bar chart is clearer."
+     ]
+    },
+    {
+     "fn": "PIE",
+     "l": 19,
+     "q": [
+      "ثلاث قنوات حجز: 6 و3 و1. ما نصيب القناة الأولى؟",
+      "Three booking channels: 6, 3 and 1. What is the first channel’s share?"
+     ],
+     "o": [
+      [
+       "60%",
+       "60%"
+      ],
+      [
+       "6%",
+       "6%"
+      ],
+      [
+       "30%",
+       "30%"
+      ],
+      [
+       "50%",
+       "50%"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "6 ÷ 10 = 60%.",
+      "6 ÷ 10 = 60%."
+     ]
+    },
+    {
+     "fn": "CALCCOL",
+     "l": 20,
+     "q": [
+      "عمود محسوب يكتب Orders[Qty] * Orders[Price]. من أين يقرأ الكمية والسعر؟",
+      "A calculated column writes Orders[Qty] * Orders[Price]. Where does it read the quantity and price from?"
+     ],
+     "o": [
+      [
+       "من الصف نفسه (سياق الصف)",
+       "From the same row (row context)"
+      ],
+      [
+       "من مجموع العمود كله",
+       "From the whole column total"
+      ],
+      [
+       "من أول صف فقط",
+       "From the first row only"
+      ],
+      [
+       "من الـ Slicer",
+       "From the slicer"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "العمود المحسوب يُحسب صفًا صفًا.",
+      "A calculated column is calculated row by row."
+     ]
+    },
+    {
+     "fn": "CALCCOL",
+     "l": 20,
+     "q": [
+      "من أين تضيف عمودًا محسوبًا؟",
+      "Where do you add a calculated column?"
+     ],
+     "o": [
+      [
+       "New column من Table tools أو Modeling",
+       "New column on Table tools or Modeling"
+      ],
+      [
+       "New page من Insert",
+       "New page on Insert"
+      ],
+      [
+       "Get data",
+       "Get data"
+      ],
+      [
+       "Format visual",
+       "Format visual"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "New column يفتح شريط المعادلة لعمود جديد.",
+      "New column opens the formula bar for a new column."
+     ]
+    },
+    {
+     "fn": "LINE",
+     "l": 21,
+     "q": [
+      "ما أنسب رسم لعرض المبيعات شهرًا بشهر؟",
+      "Which visual best shows sales month by month?"
+     ],
+     "o": [
+      [
+       "Line chart",
+       "Line chart"
+      ],
+      [
+       "Card",
+       "Card"
+      ],
+      [
+       "Slicer",
+       "Slicer"
+      ],
+      [
+       "Table فقط",
+       "Table only"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "الخط يوضح الصعود والنزول عبر الوقت.",
+      "A line shows the rises and falls over time."
+     ]
+    },
+    {
+     "fn": "LINE",
+     "l": 21,
+     "q": [
+      "عمود Month نصي فيه أسماء الشهور. ماذا تستخدم ليظهر بترتيبه الزمني؟",
+      "A text Month column holds month names. What do you use so it shows in time order?"
+     ],
+     "o": [
+      [
+       "Sort by column بعمود رقم الشهر",
+       "Sort by column with a month-number column"
+      ],
+      [
+       "Data labels",
+       "Data labels"
+      ],
+      [
+       "Mark as date table",
+       "Mark as date table"
+      ],
+      [
+       "DISTINCTCOUNT",
+       "DISTINCTCOUNT"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "Sort by column في Column tools.",
+      "Sort by column is in Column tools."
+     ]
+    },
+    {
+     "fn": "SUMX",
+     "l": 22,
+     "q": [
+      "جدول فيه صفّان: (الكمية 2، السعر 10) و(الكمية 3، السعر 5). ما نتيجة SUMX(T, T[Qty] * T[Price])؟",
+      "A table has two rows: (Qty 2, Price 10) and (Qty 3, Price 5). What does SUMX(T, T[Qty] * T[Price]) return?"
+     ],
+     "o": [
+      [
+       "35",
+       "35"
+      ],
+      [
+       "75",
+       "75"
+      ],
+      [
+       "20",
+       "20"
+      ],
+      [
+       "15",
+       "15"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "2 × 10 + 3 × 5 = 35. أما SUM(Qty) × SUM(Price) فتعطي 5 × 15 = 75.",
+      "2 × 10 + 3 × 5 = 35. SUM(Qty) × SUM(Price) would give 5 × 15 = 75."
+     ]
+    },
+    {
+     "fn": "SUMX",
+     "l": 22,
+     "q": [
+      "أي دالة تحسب متوسط تعبير صفًا صفًا؟",
+      "Which function averages an expression row by row?"
+     ],
+     "o": [
+      [
+       "AVERAGEX",
+       "AVERAGEX"
+      ],
+      [
+       "AVERAGE",
+       "AVERAGE"
+      ],
+      [
+       "SUMX",
+       "SUMX"
+      ],
+      [
+       "COUNTROWS",
+       "COUNTROWS"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "دوال X تمرّ على الصفوف: SUMX وAVERAGEX وMINX وMAXX.",
+      "The X functions go row by row: SUMX, AVERAGEX, MINX and MAXX."
+     ]
+    },
+    {
+     "fn": "DASH",
+     "l": 23,
+     "q": [
+      "في داشبورد فيه بطاقة وأعمدة ودائري وSlicer للسنة، كم Measure تحتاج لعرض المبيعات فيها كلها؟",
+      "In a dashboard with a card, columns, a pie and a year slicer, how many measures do you need to show sales in all of them?"
+     ],
+     "o": [
+      [
+       "Measure واحد يُستخدم في كل الرسوم",
+       "One measure used in every visual"
+      ],
+      [
+       "Measure لكل رسم",
+       "One measure per visual"
+      ],
+      [
+       "Measure لكل سنة",
+       "One measure per year"
+      ],
+      [
+       "لا تحتاج إلى أي Measure",
+       "No measure at all"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "كل رسم يحسب الـ Measure نفسه في فلتره.",
+      "Every visual calculates the same measure in its own filter."
+     ]
+    },
+    {
+     "fn": "DASH",
+     "l": 23,
+     "q": [
+      "اخترت سنة في الـ Slicer فتغيّرت البطاقة ولم يتغيّر رسم آخر. ما السبب الأرجح؟",
+      "You picked a year in the slicer; the card changed but another visual did not. What is the most likely cause?"
+     ],
+     "o": [
+      [
+       "الرسم الآخر من جدول غير مرتبط بالجدول الذي فيه السنة",
+       "The other visual uses a table not related to the table with the year"
+      ],
+      [
+       "الـ Slicer لا يعمل مع الأعمدة",
+       "Slicers do not work with columns"
+      ],
+      [
+       "Data labels مغلقة",
+       "Data labels are off"
+      ],
+      [
+       "الرسم أفقي",
+       "The visual is horizontal"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "الفلتر يمشي على العلاقات؛ بلا علاقة لا يصل.",
+      "The filter travels along relationships; without one it does not reach."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pbi3",
+   "stage": 3,
+   "name": {
+    "ar": "CALCULATE وداشبوردات تفاعلية",
+    "en": "CALCULATE and interactive dashboards"
+   },
+   "size": 12,
+   "pass": 0.75,
+   "max_lesson": 34,
+   "after_lesson": 34,
+   "topic_count": 11,
+   "card": {
+    "after_lesson": 34,
+    "badge": {
+     "ar": "اختبار المستوى",
+     "en": "Level test"
+    },
+    "tasks": {
+     "ar": "12 سؤالًا",
+     "en": "12 questions"
+    },
+    "locked": {
+     "ar": "خلّص دروس المرحلة الأول",
+     "en": "Finish the stage lessons first"
+    },
+    "cta": {
+     "ar": "انجح وخد شهادة المستوى",
+     "en": "Pass it and get the level certificate"
+    },
+    "best": {
+     "ar": "أفضل نتيجة: {n} من 5",
+     "en": "Best: {n} of 5"
+    },
+    "icon": "🏆"
+   },
+   "stage_name": {
+    "ar": "CALCULATE وداشبوردات تفاعلية",
+    "en": "CALCULATE and interactive dashboards"
+   },
+   "topics": [
+    {
+     "key": "RELATED",
+     "name": {
+      "ar": "RELATED",
+      "en": "RELATED"
+     },
+     "lesson": 24,
+     "count": 2
+    },
+    {
+     "key": "MATRIX",
+     "name": {
+      "ar": "Matrix",
+      "en": "Matrix"
+     },
+     "lesson": 25,
+     "count": 2
+    },
+    {
+     "key": "CALC",
+     "name": {
+      "ar": "CALCULATE",
+      "en": "CALCULATE"
+     },
+     "lesson": 26,
+     "count": 2
+    },
+    {
+     "key": "CROSS",
+     "name": {
+      "ar": "الرسوم تفلتر بعضها",
+      "en": "Visuals filter each other"
+     },
+     "lesson": 27,
+     "count": 2
+    },
+    {
+     "key": "ALL",
+     "name": {
+      "ar": "ALL ونسبة من الإجمالي",
+      "en": "ALL and share of total"
+     },
+     "lesson": 28,
+     "count": 2
+    },
+    {
+     "key": "CF",
+     "name": {
+      "ar": "تلوين الخانات بالشروط",
+      "en": "Conditional formatting"
+     },
+     "lesson": 29,
+     "count": 2
+    },
+    {
+     "key": "IF",
+     "name": {
+      "ar": "IF",
+      "en": "IF"
+     },
+     "lesson": 30,
+     "count": 2
+    },
+    {
+     "key": "AREA",
+     "name": {
+      "ar": "Area chart",
+      "en": "Area chart"
+     },
+     "lesson": 31,
+     "count": 2
+    },
+    {
+     "key": "FILTER",
+     "name": {
+      "ar": "FILTER وVAR",
+      "en": "FILTER and VAR"
+     },
+     "lesson": 32,
+     "count": 2
+    },
+    {
+     "key": "STORY",
+     "name": {
+      "ar": "قصة سارة",
+      "en": "Sara’s story"
+     },
+     "lesson": 33,
+     "count": 2
+    },
+    {
+     "key": "PROJECT",
+     "name": {
+      "ar": "مشروع الداشبورد",
+      "en": "Dashboard project"
+     },
+     "lesson": 34,
+     "count": 2
+    }
+   ],
+   "questions": [
+    {
+     "fn": "RELATED",
+     "l": 24,
+     "q": [
+      "جدول Orders مرتبط بجدول Products على ProductID. كيف تجلب سعر المنتج في عمود محسوب داخل Orders؟",
+      "Orders is related to Products on ProductID. How do you bring the product price into a calculated column in Orders?"
+     ],
+     "o": [
+      [
+       "RELATED(Products[Price])",
+       "RELATED(Products[Price])"
+      ],
+      [
+       "SUM(Products[Price])",
+       "SUM(Products[Price])"
+      ],
+      [
+       "Products[Price] وحدها",
+       "Products[Price] alone"
+      ],
+      [
+       "COUNTROWS(Products)",
+       "COUNTROWS(Products)"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "RELATED تمشي على العلاقة من الطرف * إلى الطرف 1.",
+      "RELATED follows the relationship from the * side to the 1 side."
+     ]
+    },
+    {
+     "fn": "RELATED",
+     "l": 24,
+     "q": [
+      "من أي جدول تُستخدم RELATED عادة؟",
+      "From which table is RELATED normally used?"
+     ],
+     "o": [
+      [
+       "من جدول الأحداث (طرف *) لجلب قيمة من جدول الوصف (طرف 1)",
+       "From the fact table (* side) to fetch a value from the dimension (1 side)"
+      ],
+      [
+       "من جدول الوصف لجلب كل صفوف الأحداث",
+       "From the dimension to fetch all fact rows"
+      ],
+      [
+       "من أي جدول حتى بلا علاقة",
+       "From any table even without a relationship"
+      ],
+      [
+       "من الـ Slicer فقط",
+       "Only from a slicer"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "كل صف في جدول الأحداث يقابله صف واحد في جدول الوصف.",
+      "Each fact row matches exactly one dimension row."
+     ]
+    },
+    {
+     "fn": "MATRIX",
+     "l": 25,
+     "q": [
+      "في Matrix وضعت Region في Rows وYear في Columns وSales في Values. ماذا يعرض عمود Total الأخير؟",
+      "In a matrix with Region in Rows, Year in Columns and Sales in Values, what does the last Total column show?"
+     ],
+     "o": [
+      [
+       "مبيعات كل منطقة في كل السنوات",
+       "Each region’s sales across all years"
+      ],
+      [
+       "مبيعات كل سنة لكل المناطق",
+       "Each year’s sales across all regions"
+      ],
+      [
+       "عدد المناطق",
+       "The number of regions"
+      ],
+      [
+       "أكبر سنة",
+       "The biggest year"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "Total الصف يجمع أعمدته، وسطر Total في الأسفل يجمع كل سنة.",
+      "A row Total covers its columns; the bottom Total row covers each year."
+     ]
+    },
+    {
+     "fn": "MATRIX",
+     "l": 25,
+     "q": [
+      "ماذا تعني خانة فارغة في Matrix؟",
+      "What does an empty cell in a matrix mean?"
+     ],
+     "o": [
+      [
+       "لا توجد بيانات لهذا التقاطع",
+       "There is no data for that combination"
+      ],
+      [
+       "خطأ في المعادلة",
+       "An error in the formula"
+      ],
+      [
+       "القيمة صفر دائمًا",
+       "The value is always zero"
+      ],
+      [
+       "الخانة مخفية",
+       "The cell is hidden"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "الـ Measure أعطى BLANK لأنه لا توجد صفوف لهذا التقاطع.",
+      "The measure returned BLANK because no rows match that combination."
+     ]
+    },
+    {
+     "fn": "CALC",
+     "l": 26,
+     "q": [
+      "ماذا يحسب CALCULATE([Total Sales], Sales[Region] = \"North\")؟",
+      "What does CALCULATE([Total Sales], Sales[Region] = \"North\") calculate?"
+     ],
+     "o": [
+      [
+       "مبيعات North فقط، مع باقي الفلاتر الموجودة",
+       "North sales only, with the other existing filters"
+      ],
+      [
+       "كل المبيعات دائمًا",
+       "Always all sales"
+      ],
+      [
+       "عدد المناطق",
+       "The number of regions"
+      ],
+      [
+       "مبيعات كل المناطق ما عدا North",
+       "Sales of every region except North"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "الشرط يغيّر فلتر Region إلى North فقط.",
+      "The condition sets the Region filter to North only."
+     ]
+    },
+    {
+     "fn": "CALC",
+     "l": 26,
+     "q": [
+      "في جدول بالمناطق، لماذا يعرض كل سطر رقم North نفسه في هذا الـ Measure؟",
+      "In a table by region, why does every row show the same North number for this measure?"
+     ],
+     "o": [
+      [
+       "لأن الشرط على Region استبدل فلتر السطر على Region",
+       "Because the condition on Region replaced the row’s Region filter"
+      ],
+      [
+       "لأن البيانات مكررة",
+       "Because the data is duplicated"
+      ],
+      [
+       "لأن الجدول لم يُحدَّث",
+       "Because the table was not refreshed"
+      ],
+      [
+       "لأن Total مخفي",
+       "Because Total is hidden"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "الشرط على العمود نفسه يحل محل فلتره.",
+      "A condition on the same column replaces its filter."
+     ]
+    },
+    {
+     "fn": "CROSS",
+     "l": 27,
+     "q": [
+      "ضغطت على عمود 2024 في رسم السنوات، فماذا يحدث للبطاقة في الصفحة نفسها؟",
+      "You clicked the 2024 column in a years chart. What happens to the card on the same page?"
+     ],
+     "o": [
+      [
+       "تعرض أرقام 2024 فقط",
+       "It shows 2024 numbers only"
+      ],
+      [
+       "لا تتغيّر أبدًا",
+       "It never changes"
+      ],
+      [
+       "تختفي",
+       "It disappears"
+      ],
+      [
+       "تعرض كل السنوات مضروبة في 2",
+       "It shows all years times 2"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "الضغط على جزء من رسم يفلتر باقي رسوم الصفحة.",
+      "Clicking part of a visual filters the rest of the page."
+     ]
+    },
+    {
+     "fn": "CROSS",
+     "l": 27,
+     "q": [
+      "أين تجد Edit interactions؟",
+      "Where do you find Edit interactions?"
+     ],
+     "o": [
+      [
+       "في تبويب Format بعد اختيار رسم",
+       "On the Format tab after selecting a visual"
+      ],
+      [
+       "في Model view",
+       "In Model view"
+      ],
+      [
+       "في نافذة Get Data",
+       "In the Get Data window"
+      ],
+      [
+       "في شريط المعادلة",
+       "In the formula bar"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "ومنها تختار لكل رسم: Filter أو Highlight أو None.",
+      "From there you choose Filter, Highlight or None for each visual."
+     ]
+    },
+    {
+     "fn": "ALL",
+     "l": 28,
+     "q": [
+      "منطقة مبيعاتها 300 من إجمالي 1,200. ما نتيجة DIVIDE([Sales], [All Sales])؟",
+      "A region sold 300 out of a 1,200 total. What does DIVIDE([Sales], [All Sales]) return?"
+     ],
+     "o": [
+      [
+       "0.25",
+       "0.25"
+      ],
+      [
+       "4",
+       "4"
+      ],
+      [
+       "300",
+       "300"
+      ],
+      [
+       "0.3",
+       "0.3"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "300 ÷ 1,200 = 0.25، أي 25%.",
+      "300 ÷ 1,200 = 0.25, i.e. 25%."
+     ]
+    },
+    {
+     "fn": "ALL",
+     "l": 28,
+     "q": [
+      "لماذا نكتب ALL داخل CALCULATE لحساب الإجمالي في كل سطر؟",
+      "Why write ALL inside CALCULATE to get the total on every row?"
+     ],
+     "o": [
+      [
+       "لتزيل فلتر السطر فيظهر الإجمالي كله",
+       "To remove the row filter so the whole total shows"
+      ],
+      [
+       "لترتيب الأسطر",
+       "To sort the rows"
+      ],
+      [
+       "لحذف الجدول",
+       "To delete the table"
+      ],
+      [
+       "لتلوين الخانات",
+       "To colour the cells"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "ALL تزيل الفلاتر عن الجدول أو العمود.",
+      "ALL removes the filters from the table or column."
+     ]
+    },
+    {
+     "fn": "CF",
+     "l": 29,
+     "q": [
+      "ما فائدة Background color في Matrix كبير؟",
+      "What is Background color useful for in a big matrix?"
+     ],
+     "o": [
+      [
+       "ترى أكبر الأرقام وأصغرها بسرعة من اللون",
+       "You spot the largest and smallest numbers quickly by colour"
+      ],
+      [
+       "يغيّر الأرقام نفسها",
+       "It changes the numbers themselves"
+      ],
+      [
+       "يحذف الخانات الفارغة",
+       "It removes empty cells"
+      ],
+      [
+       "يرتّب الصفوف",
+       "It sorts the rows"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "اللون يتبع قيمة كل خانة.",
+      "The colour follows each cell’s value."
+     ]
+    },
+    {
+     "fn": "CF",
+     "l": 29,
+     "q": [
+      "أي خيار في Cell elements يلوّن الرقم نفسه بدل خلفيته؟",
+      "Which Cell elements option colours the number itself instead of its background?"
+     ],
+     "o": [
+      [
+       "Font color",
+       "Font color"
+      ],
+      [
+       "Background color",
+       "Background color"
+      ],
+      [
+       "Data bars",
+       "Data bars"
+      ],
+      [
+       "Icons",
+       "Icons"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "Font color للرقم، وBackground color للخلفية.",
+      "Font color for the number, Background color for the background."
+     ]
+    },
+    {
+     "fn": "IF",
+     "l": 30,
+     "q": [
+      "ماذا يعرض IF([Profit] < 0, \"Loss\", \"Profit\") إذا كان الربح -50؟",
+      "What does IF([Profit] < 0, \"Loss\", \"Profit\") show when profit is -50?"
+     ],
+     "o": [
+      [
+       "Loss",
+       "Loss"
+      ],
+      [
+       "Profit",
+       "Profit"
+      ],
+      [
+       "-50",
+       "-50"
+      ],
+      [
+       "خانة فارغة",
+       "A blank"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "-50 أقل من صفر، فالشرط تحقق.",
+      "-50 is below zero, so the condition is true."
+     ]
+    },
+    {
+     "fn": "IF",
+     "l": 30,
+     "q": [
+      "هل يمكن أن يعطي Measure نصًا بدل رقم؟",
+      "Can a measure return text instead of a number?"
+     ],
+     "o": [
+      [
+       "نعم، مثل IF التي تعطي \"On target\"",
+       "Yes, like an IF that returns \"On target\""
+      ],
+      [
+       "لا، الأرقام فقط",
+       "No, numbers only"
+      ],
+      [
+       "فقط داخل Slicer",
+       "Only inside a slicer"
+      ],
+      [
+       "فقط في Table view",
+       "Only in Table view"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "الـ Measure يعطي رقمًا أو نصًا حسب المعادلة.",
+      "A measure returns a number or text depending on its formula."
+     ]
+    },
+    {
+     "fn": "AREA",
+     "l": 31,
+     "q": [
+      "ما الذي يضيفه Area chart على Line chart؟",
+      "What does an area chart add to a line chart?"
+     ],
+     "o": [
+      [
+       "تلوين المساحة تحت الخط لإبراز حجم التغيّر",
+       "Filling the area under the line to stress the size of change"
+      ],
+      [
+       "رقم واحد كبير",
+       "One big number"
+      ],
+      [
+       "قائمة اختيار",
+       "A pick list"
+      ],
+      [
+       "صفوف وأعمدة",
+       "Rows and columns"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "Area = خط + مساحة ملوّنة.",
+      "Area = a line + a filled area."
+     ]
+    },
+    {
+     "fn": "AREA",
+     "l": 31,
+     "q": [
+      "أي محور يناسب Area chart عادة؟",
+      "Which axis usually suits an area chart?"
+     ],
+     "o": [
+      [
+       "الوقت: أيام أو شهور أو سنوات",
+       "Time: days, months or years"
+      ],
+      [
+       "أسماء المنتجات بلا ترتيب",
+       "Unordered product names"
+      ],
+      [
+       "لا يحتاج إلى محور",
+       "It needs no axis"
+      ],
+      [
+       "نسب مئوية فقط",
+       "Percentages only"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "مثل Line chart، يعرض التغيّر عبر الوقت.",
+      "Like a line chart, it shows change over time."
+     ]
+    },
+    {
+     "fn": "FILTER",
+     "l": 32,
+     "q": [
+      "شرطك يحتاج إلى عمودين معًا (الكمية × السعر). ماذا تستخدم داخل CALCULATE؟",
+      "Your condition needs two columns together (Qty × Price). What do you use inside CALCULATE?"
+     ],
+     "o": [
+      [
+       "FILTER",
+       "FILTER"
+      ],
+      [
+       "شرطًا بسيطًا على عمود واحد",
+       "A simple one-column condition"
+      ],
+      [
+       "ALL فقط",
+       "ALL only"
+      ],
+      [
+       "RELATED",
+       "RELATED"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "FILTER تمرّ على الصفوف وتفحص أي شرط.",
+      "FILTER goes through the rows and checks any condition."
+     ]
+    },
+    {
+     "fn": "FILTER",
+     "l": 32,
+     "q": [
+      "بعد آخر VAR ماذا تكتب؟",
+      "What do you write after the last VAR?"
+     ],
+     "o": [
+      [
+       "RETURN ثم النتيجة",
+       "RETURN, then the result"
+      ],
+      [
+       "END",
+       "END"
+      ],
+      [
+       "THEN",
+       "THEN"
+      ],
+      [
+       "لا شيء",
+       "Nothing"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "VAR … VAR … RETURN النتيجة.",
+      "VAR … VAR … RETURN the result."
+     ]
+    },
+    {
+     "fn": "STORY",
+     "l": 33,
+     "q": [
+      "شرط CALCULATE على Agents[Team] غيّر رقم مكالمات في جدول Calls. لماذا؟",
+      "A CALCULATE condition on Agents[Team] changed a calls number in the Calls table. Why?"
+     ],
+     "o": [
+      [
+       "لأن الفلتر يمشي من Agents إلى Calls عبر العلاقة",
+       "Because the filter travels from Agents to Calls through the relationship"
+      ],
+      [
+       "لأن الجدولين في ملف واحد",
+       "Because both tables are in one file"
+      ],
+      [
+       "لأن Team عمود رقمي",
+       "Because Team is a numeric column"
+      ],
+      [
+       "لا يمكن أن يحدث ذلك",
+       "That cannot happen"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "العلاقة تنقل الفلتر من الطرف 1 إلى الطرف *.",
+      "The relationship carries the filter from the 1 side to the * side."
+     ]
+    },
+    {
+     "fn": "STORY",
+     "l": 33,
+     "q": [
+      "نسبة الرد في Billing 0.9 وفي Support 0.85. هل إجمالي الشركة دائمًا 0.875؟",
+      "Billing’s answer rate is 0.9 and Support’s is 0.85. Is the company total always 0.875?"
+     ],
+     "o": [
+      [
+       "لا، الإجمالي يعتمد على عدد المكالمات في كل فريق",
+       "No, the total depends on each team’s call count"
+      ],
+      [
+       "نعم دائمًا",
+       "Yes, always"
+      ],
+      [
+       "نعم إذا كانت البيانات صحيحة",
+       "Yes, if the data is correct"
+      ],
+      [
+       "الإجمالي دائمًا 1",
+       "The total is always 1"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "الإجمالي = كل المردود عليه ÷ كل الوارد، وليس متوسط النسبتين.",
+      "The total = all answered ÷ all offered, not the average of the rates."
+     ]
+    },
+    {
+     "fn": "PROJECT",
+     "l": 34,
+     "q": [
+      "في داشبورد فيه Slicer للمنطقة، اخترت Central ثم ضغطت عمود مندوب. ما الفلاتر على البطاقة؟",
+      "In a dashboard with a region slicer, you picked Central and then clicked a salesperson column. Which filters apply to the card?"
+     ],
+     "o": [
+      [
+       "المنطقة Central والمندوب معًا",
+       "Both region Central and the salesperson"
+      ],
+      [
+       "المندوب فقط",
+       "The salesperson only"
+      ],
+      [
+       "المنطقة فقط",
+       "The region only"
+      ],
+      [
+       "لا يوجد أي فلتر",
+       "No filter at all"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "الفلاتر تتجمع: Slicer + الضغط على الرسم.",
+      "Filters add up: the slicer + the click on the visual."
+     ]
+    },
+    {
+     "fn": "PROJECT",
+     "l": 34,
+     "q": [
+      "أي نصيحة صحيحة لتصميم الداشبورد؟",
+      "Which dashboard design tip is right?"
+     ],
+     "o": [
+      [
+       "رسم واحد لكل سؤال، والأهم في الأعلى يسارًا",
+       "One visual per question, most important at the top left"
+      ],
+      [
+       "ضع أكبر عدد ممكن من الرسوم في الصفحة",
+       "Fit as many visuals as possible on the page"
+      ],
+      [
+       "غيّر مكان الـ Slicers في كل صفحة",
+       "Move the slicers to a new place on every page"
+      ],
+      [
+       "استخدم Pie لكل الأسئلة",
+       "Use a pie for every question"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "الصفحة الواضحة تجيب بسرعة.",
+      "A clear page answers quickly."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pbi4",
+   "stage": 4,
+   "name": {
+    "ar": "الوقت والترتيب وتقارير احترافية",
+    "en": "Time, ranking and professional reports"
+   },
+   "size": 12,
+   "pass": 0.75,
+   "max_lesson": 46,
+   "after_lesson": 46,
+   "topic_count": 12,
+   "card": {
+    "after_lesson": 46,
+    "badge": {
+     "ar": "اختبار المستوى",
+     "en": "Level test"
+    },
+    "tasks": {
+     "ar": "12 سؤالًا",
+     "en": "12 questions"
+    },
+    "locked": {
+     "ar": "خلّص دروس المرحلة الأول",
+     "en": "Finish the stage lessons first"
+    },
+    "cta": {
+     "ar": "انجح وخد شهادة المستوى",
+     "en": "Pass it and get the level certificate"
+    },
+    "best": {
+     "ar": "أفضل نتيجة: {n} من 5",
+     "en": "Best: {n} of 5"
+    },
+    "icon": "🏆"
+   },
+   "stage_name": {
+    "ar": "الوقت والترتيب وتقارير احترافية",
+    "en": "Time, ranking and professional reports"
+   },
+   "topics": [
+    {
+     "key": "YTD",
+     "name": {
+      "ar": "TOTALYTD",
+      "en": "TOTALYTD"
+     },
+     "lesson": 35,
+     "count": 2
+    },
+    {
+     "key": "KPI",
+     "name": {
+      "ar": "KPI",
+      "en": "KPI"
+     },
+     "lesson": 36,
+     "count": 2
+    },
+    {
+     "key": "SPLY",
+     "name": {
+      "ar": "SAMEPERIODLASTYEAR",
+      "en": "SAMEPERIODLASTYEAR"
+     },
+     "lesson": 37,
+     "count": 2
+    },
+    {
+     "key": "DRILL",
+     "name": {
+      "ar": "Drill down",
+      "en": "Drill down"
+     },
+     "lesson": 38,
+     "count": 2
+    },
+    {
+     "key": "DATEADD",
+     "name": {
+      "ar": "DATEADD",
+      "en": "DATEADD"
+     },
+     "lesson": 39,
+     "count": 2
+    },
+    {
+     "key": "TOPN",
+     "name": {
+      "ar": "Top N",
+      "en": "Top N"
+     },
+     "lesson": 40,
+     "count": 2
+    },
+    {
+     "key": "RANKX",
+     "name": {
+      "ar": "RANKX",
+      "en": "RANKX"
+     },
+     "lesson": 41,
+     "count": 2
+    },
+    {
+     "key": "PAGES",
+     "name": {
+      "ar": "الصفحات والأزرار",
+      "en": "Pages and buttons"
+     },
+     "lesson": 42,
+     "count": 2
+    },
+    {
+     "key": "SWITCH",
+     "name": {
+      "ar": "SWITCH",
+      "en": "SWITCH"
+     },
+     "lesson": 43,
+     "count": 2
+    },
+    {
+     "key": "WHATIF",
+     "name": {
+      "ar": "What-if",
+      "en": "What-if"
+     },
+     "lesson": 44,
+     "count": 2
+    },
+    {
+     "key": "PUBLISH",
+     "name": {
+      "ar": "Publish والمشاركة",
+      "en": "Publish and share"
+     },
+     "lesson": 45,
+     "count": 2
+    },
+    {
+     "key": "PROJECT",
+     "name": {
+      "ar": "مشروع التأجير",
+      "en": "Rental project"
+     },
+     "lesson": 46,
+     "count": 2
+    }
+   ],
+   "questions": [
+    {
+     "fn": "YTD",
+     "l": 35,
+     "q": [
+      "مبيعات يناير 100 وفبراير 200 ومارس 300. كم TOTALYTD في مارس؟",
+      "Sales are 100 in January, 200 in February and 300 in March. What is TOTALYTD in March?"
+     ],
+     "o": [
+      [
+       "600",
+       "600"
+      ],
+      [
+       "300",
+       "300"
+      ],
+      [
+       "500",
+       "500"
+      ],
+      [
+       "200",
+       "200"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "من أول السنة حتى مارس: 100 + 200 + 300.",
+      "From the start of the year to March: 100 + 200 + 300."
+     ]
+    },
+    {
+     "fn": "YTD",
+     "l": 35,
+     "q": [
+      "ما الجزء الثاني في TOTALYTD([Sales], Calendar[Date])؟",
+      "What is the second part of TOTALYTD([Sales], Calendar[Date])?"
+     ],
+     "o": [
+      [
+       "عمود التاريخ في جدول التواريخ",
+       "The date column of the date table"
+      ],
+      [
+       "الهدف",
+       "The target"
+      ],
+      [
+       "اسم الفرع",
+       "The branch name"
+      ],
+      [
+       "عدد الشهور",
+       "The number of months"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "دوال الوقت تأخذ عمود التاريخ.",
+      "Time functions take the date column."
+     ]
+    },
+    {
+     "fn": "KPI",
+     "l": 36,
+     "q": [
+      "ما الخانات الثلاث في رسم KPI؟",
+      "What are the three wells of a KPI visual?"
+     ],
+     "o": [
+      [
+       "Value وTrend axis وTarget",
+       "Value, Trend axis and Target"
+      ],
+      [
+       "Rows وColumns وValues",
+       "Rows, Columns and Values"
+      ],
+      [
+       "Legend وValues وTooltips",
+       "Legend, Values and Tooltips"
+      ],
+      [
+       "Axis وLegend فقط",
+       "Axis and Legend only"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "الرقم، والوقت، والهدف.",
+      "The number, the time, and the goal."
+     ]
+    },
+    {
+     "fn": "KPI",
+     "l": 36,
+     "q": [
+      "KPI يعرض 950 والهدف 1,000. بأي لون؟",
+      "A KPI shows 950 with a 1,000 target. Which colour?"
+     ],
+     "o": [
+      [
+       "أحمر",
+       "Red"
+      ],
+      [
+       "أخضر",
+       "Green"
+      ],
+      [
+       "أزرق",
+       "Blue"
+      ],
+      [
+       "أصفر",
+       "Yellow"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "950 أقل من الهدف.",
+      "950 is below the target."
+     ]
+    },
+    {
+     "fn": "SPLY",
+     "l": 37,
+     "q": [
+      "مبيعات 2026 = 1,100 و2025 = 1,000. ما Growth = DIVIDE([Sales] - [Sales LY], [Sales LY])؟",
+      "Sales are 1,100 in 2026 and 1,000 in 2025. What is Growth = DIVIDE([Sales] - [Sales LY], [Sales LY])?"
+     ],
+     "o": [
+      [
+       "0.1",
+       "0.1"
+      ],
+      [
+       "100",
+       "100"
+      ],
+      [
+       "1.1",
+       "1.1"
+      ],
+      [
+       "0.9",
+       "0.9"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "(1,100 − 1,000) ÷ 1,000 = 0.1 أي 10%.",
+      "(1,100 − 1,000) ÷ 1,000 = 0.1, i.e. 10%."
+     ]
+    },
+    {
+     "fn": "SPLY",
+     "l": 37,
+     "q": [
+      "ماذا ترجع SAMEPERIODLASTYEAR(Calendar[Date])؟",
+      "What does SAMEPERIODLASTYEAR(Calendar[Date]) return?"
+     ],
+     "o": [
+      [
+       "تواريخ الفلتر الحالي بعد إرجاعها سنة",
+       "The current filter’s dates shifted back one year"
+      ],
+      [
+       "رقمًا واحدًا",
+       "A single number"
+      ],
+      [
+       "آخر تاريخ في السنة",
+       "The last date of the year"
+      ],
+      [
+       "كل التواريخ",
+       "All dates"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "ونستخدمها داخل CALCULATE.",
+      "We use it inside CALCULATE."
+     ]
+    },
+    {
+     "fn": "DRILL",
+     "l": 38,
+     "q": [
+      "وضعت Year ثم Month في محور رسم. ماذا يظهر أولًا؟",
+      "You put Year then Month on a chart axis. What shows first?"
+     ],
+     "o": [
+      [
+       "السنوات",
+       "The years"
+      ],
+      [
+       "الشهور",
+       "The months"
+      ],
+      [
+       "الأيام",
+       "The days"
+      ],
+      [
+       "لا شيء",
+       "Nothing"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "التسلسل يبدأ من أعلى مستوى.",
+      "The hierarchy starts at the top level."
+     ]
+    },
+    {
+     "fn": "DRILL",
+     "l": 38,
+     "q": [
+      "تريد الدخول إلى شهور سنة معيّنة فقط. ماذا تفعل؟",
+      "You want to go into one specific year’s months. What do you do?"
+     ],
+     "o": [
+      [
+       "تشغّل ↓ ثم تضغط عمود السنة",
+       "Turn on ↓, then click the year column"
+      ],
+      [
+       "تضغط ⇊",
+       "Press ⇊"
+      ],
+      [
+       "تضغط ↑",
+       "Press ↑"
+      ],
+      [
+       "تحذف Year",
+       "Remove Year"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "⇊ يعرض شهور كل السنوات معًا.",
+      "⇊ shows all years’ months together."
+     ]
+    },
+    {
+     "fn": "DATEADD",
+     "l": 39,
+     "q": [
+      "أي معادلة تعطي مبيعات الشهر السابق؟",
+      "Which formula gives last month’s sales?"
+     ],
+     "o": [
+      [
+       "CALCULATE([Sales], DATEADD(Calendar[Date], -1, MONTH))",
+       "CALCULATE([Sales], DATEADD(Calendar[Date], -1, MONTH))"
+      ],
+      [
+       "CALCULATE([Sales], DATEADD(Calendar[Date], 1, MONTH))",
+       "CALCULATE([Sales], DATEADD(Calendar[Date], 1, MONTH))"
+      ],
+      [
+       "TOTALYTD([Sales], Calendar[Date])",
+       "TOTALYTD([Sales], Calendar[Date])"
+      ],
+      [
+       "SUM(Calendar[Date]) - 1",
+       "SUM(Calendar[Date]) - 1"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "-1 للرجوع شهرًا.",
+      "-1 goes back one month."
+     ]
+    },
+    {
+     "fn": "DATEADD",
+     "l": 39,
+     "q": [
+      "لماذا يظهر أول شهر فارغًا في Prev Month؟",
+      "Why is the first month blank in Prev Month?"
+     ],
+     "o": [
+      [
+       "لأنه لا بيانات للشهر الذي قبله",
+       "Because there is no data for the month before it"
+      ],
+      [
+       "لأن المعادلة خاطئة",
+       "Because the formula is wrong"
+      ],
+      [
+       "لأن الشهر مخفي",
+       "Because the month is hidden"
+      ],
+      [
+       "لأن DATEADD لا تعمل في يناير",
+       "Because DATEADD does not work in January"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "لا يوجد شهر سابق في البيانات.",
+      "There is no previous month in the data."
+     ]
+    },
+    {
+     "fn": "TOPN",
+     "l": 40,
+     "q": [
+      "أين تضبط أعلى 5 عملاء في رسم واحد؟",
+      "Where do you set the top 5 customers in one visual?"
+     ],
+     "o": [
+      [
+       "Filters on this visual ⇒ Top N",
+       "Filters on this visual ⇒ Top N"
+      ],
+      [
+       "Format visual ⇒ Data labels",
+       "Format visual ⇒ Data labels"
+      ],
+      [
+       "Modeling ⇒ New column",
+       "Modeling ⇒ New column"
+      ],
+      [
+       "View ⇒ Themes",
+       "View ⇒ Themes"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "Filter type: Top N ثم Show items وBy value.",
+      "Filter type: Top N, then Show items and By value."
+     ]
+    },
+    {
+     "fn": "TOPN",
+     "l": 40,
+     "q": [
+      "بعد Top 3، سطر Total في الجدول يجمع…",
+      "After Top 3, the table’s Total row adds up…"
+     ],
+     "o": [
+      [
+       "الثلاثة الظاهرين فقط",
+       "Only the three shown"
+      ],
+      [
+       "كل البيانات",
+       "All the data"
+      ],
+      [
+       "أكبر رقم فقط",
+       "Only the largest"
+      ],
+      [
+       "لا شيء",
+       "Nothing"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "فلتر الرسم يطبَّق على الإجمالي كذلك.",
+      "The visual filter applies to the total too."
+     ]
+    },
+    {
+     "fn": "RANKX",
+     "l": 41,
+     "q": [
+      "ثلاثة وكلاء: 500 و500 و300. ما ترتيب صاحب 300 بـ RANKX؟",
+      "Three agents: 500, 500 and 300. What is the 300 agent’s RANKX rank?"
+     ],
+     "o": [
+      [
+       "3",
+       "3"
+      ],
+      [
+       "2",
+       "2"
+      ],
+      [
+       "1",
+       "1"
+      ],
+      [
+       "4",
+       "4"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "اثنان أعلى منه، فترتيبه 3.",
+      "Two are above it, so its rank is 3."
+     ]
+    },
+    {
+     "fn": "RANKX",
+     "l": 41,
+     "q": [
+      "ماذا يحدث لو كتبت RANKX(Deals, [Sales]) بدل ALL(Deals[Agent]) في جدول بالوكلاء؟",
+      "What happens if you write RANKX(Deals, [Sales]) instead of ALL(Deals[Agent]) in a table by agent?"
+     ],
+     "o": [
+      [
+       "كل وكيل يأخذ ترتيبًا غير صحيح لأنه لا يرى باقي الوكلاء",
+       "Each agent gets a wrong rank because it does not see the other agents"
+      ],
+      [
+       "يعمل بالشكل نفسه",
+       "It works the same"
+      ],
+      [
+       "يرتّب أبجديًا",
+       "It ranks alphabetically"
+      ],
+      [
+       "يحذف الوكلاء",
+       "It deletes agents"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "ALL يزيل فلتر السطر لتُقارن بكل الوكلاء.",
+      "ALL removes the row filter so it compares with all agents."
+     ]
+    },
+    {
+     "fn": "PAGES",
+     "l": 42,
+     "q": [
+      "من أين تضيف أزرارًا لكل صفحات التقرير مرة واحدة؟",
+      "Where do you add buttons for all report pages at once?"
+     ],
+     "o": [
+      [
+       "Insert ⇒ Buttons ⇒ Navigator ⇒ Page navigator",
+       "Insert ⇒ Buttons ⇒ Navigator ⇒ Page navigator"
+      ],
+      [
+       "Home ⇒ Get data",
+       "Home ⇒ Get data"
+      ],
+      [
+       "Modeling ⇒ New measure",
+       "Modeling ⇒ New measure"
+      ],
+      [
+       "Format visual ⇒ Data labels",
+       "Format visual ⇒ Data labels"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "Page navigator يصنع زرًا لكل صفحة.",
+      "Page navigator makes a button for each page."
+     ]
+    },
+    {
+     "fn": "PAGES",
+     "l": 42,
+     "q": [
+      "تريد زرًا يرجع الصفحة إلى حالة فيها فلتر معيّن. ماذا تحفظ أولًا؟",
+      "You want a button that returns the page to a state with a certain filter. What do you save first?"
+     ],
+     "o": [
+      [
+       "Bookmark",
+       "A bookmark"
+      ],
+      [
+       "Measure",
+       "A measure"
+      ],
+      [
+       "Calculated column",
+       "A calculated column"
+      ],
+      [
+       "Relationship",
+       "A relationship"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "Bookmark يحفظ حالة الصفحة.",
+      "A bookmark saves the page state."
+     ]
+    },
+    {
+     "fn": "SWITCH",
+     "l": 43,
+     "q": [
+      "SWITCH(TRUE(), [Score] >= 90, \"A\", [Score] >= 75, \"B\", \"C\") والنتيجة 80. ماذا يظهر؟",
+      "SWITCH(TRUE(), [Score] >= 90, \"A\", [Score] >= 75, \"B\", \"C\") with a score of 80. What shows?"
+     ],
+     "o": [
+      [
+       "B",
+       "B"
+      ],
+      [
+       "A",
+       "A"
+      ],
+      [
+       "C",
+       "C"
+      ],
+      [
+       "فارغ",
+       "Blank"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "أول شرط صحيح هو >= 75.",
+      "The first true condition is >= 75."
+     ]
+    },
+    {
+     "fn": "SWITCH",
+     "l": 43,
+     "q": [
+      "ما فائدة القيمة الأخيرة في SWITCH؟",
+      "What is the last value in SWITCH for?"
+     ],
+     "o": [
+      [
+       "النتيجة عندما لا يتحقق أي شرط",
+       "The result when no condition is true"
+      ],
+      [
+       "اسم الجدول",
+       "The table name"
+      ],
+      [
+       "ترتيب الشروط",
+       "The order of conditions"
+      ],
+      [
+       "لا فائدة",
+       "No use"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "مثل else في الشروط.",
+      "Like else in conditions."
+     ]
+    },
+    {
+     "fn": "WHATIF",
+     "l": 44,
+     "q": [
+      "أي دالة تقرأ القيمة المختارة في Slicer جدول مساعد؟",
+      "Which function reads the value chosen in a helper-table slicer?"
+     ],
+     "o": [
+      [
+       "SELECTEDVALUE",
+       "SELECTEDVALUE"
+      ],
+      [
+       "RELATED",
+       "RELATED"
+      ],
+      [
+       "RANKX",
+       "RANKX"
+      ],
+      [
+       "COUNTROWS",
+       "COUNTROWS"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "SELECTEDVALUE(العمود، البديل).",
+      "SELECTEDVALUE(column, fallback)."
+     ]
+    },
+    {
+     "fn": "WHATIF",
+     "l": 44,
+     "q": [
+      "من أين تصنع جدول What-if بسرعة؟",
+      "Where do you quickly create a what-if table?"
+     ],
+     "o": [
+      [
+       "Modeling ⇒ New parameter ⇒ Numeric range",
+       "Modeling ⇒ New parameter ⇒ Numeric range"
+      ],
+      [
+       "Home ⇒ Publish",
+       "Home ⇒ Publish"
+      ],
+      [
+       "View ⇒ Bookmarks",
+       "View ⇒ Bookmarks"
+      ],
+      [
+       "Table tools ⇒ Mark as date table",
+       "Table tools ⇒ Mark as date table"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "يصنع الجدول والـ Measure والـ Slicer معًا.",
+      "It creates the table, the measure and the slicer together."
+     ]
+    },
+    {
+     "fn": "PUBLISH",
+     "l": 45,
+     "q": [
+      "بياناتك ملف على جهاز الشركة وتريد Scheduled refresh. ماذا تحتاج؟",
+      "Your data is a file on a company computer and you want scheduled refresh. What do you need?"
+     ],
+     "o": [
+      [
+       "on-premises data gateway",
+       "An on-premises data gateway"
+      ],
+      [
+       "Page navigator",
+       "A page navigator"
+      ],
+      [
+       "RANKX",
+       "RANKX"
+      ],
+      [
+       "Drill down",
+       "Drill down"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "الـ gateway يصل الخدمة بالبيانات المحلية.",
+      "The gateway connects the service to local data."
+     ]
+    },
+    {
+     "fn": "PUBLISH",
+     "l": 45,
+     "q": [
+      "أقصى عدد للتحديث المجدول يوميًا مع Premium؟",
+      "The maximum scheduled refreshes per day with Premium?"
+     ],
+     "o": [
+      [
+       "48",
+       "48"
+      ],
+      [
+       "8",
+       "8"
+      ],
+      [
+       "24",
+       "24"
+      ],
+      [
+       "1",
+       "1"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "8 مع Pro و48 مع Premium.",
+      "8 with Pro and 48 with Premium."
+     ]
+    },
+    {
+     "fn": "PROJECT",
+     "l": 46,
+     "q": [
+      "KPI قيمته 11,500 والهدف (السنة الماضية) 9,500. كم النمو تقريبًا؟",
+      "A KPI shows 11,500 against a last-year target of 9,500. What is the growth, roughly?"
+     ],
+     "o": [
+      [
+       "21%",
+       "21%"
+      ],
+      [
+       "2%",
+       "2%"
+      ],
+      [
+       "17%",
+       "17%"
+      ],
+      [
+       "50%",
+       "50%"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "(11,500 − 9,500) ÷ 9,500 ≈ 21%.",
+      "(11,500 − 9,500) ÷ 9,500 ≈ 21%."
+     ]
+    },
+    {
+     "fn": "PROJECT",
+     "l": 46,
+     "q": [
+      "لماذا تتغيّر قائمة Top 3 عند تغيير السنة في Slicer؟",
+      "Why does the Top 3 list change when you change the year in the slicer?"
+     ],
+     "o": [
+      [
+       "لأن Top N يُحسب داخل الفلاتر الحالية",
+       "Because Top N is computed within the current filters"
+      ],
+      [
+       "لأن البيانات تتغيّر",
+       "Because the data changes"
+      ],
+      [
+       "خطأ في Power BI",
+       "A Power BI bug"
+      ],
+      [
+       "لأن الترتيب أبجدي",
+       "Because the order is alphabetical"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "كل الفلاتر تؤثر في من هم الأعلى.",
+      "All filters affect who is on top."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pbi5",
+   "stage": 5,
+   "name": {
+    "ar": "Power Query والنمذجة ورسوم أكثر",
+    "en": "Power Query, modeling and more visuals"
+   },
+   "size": 12,
+   "pass": 0.75,
+   "max_lesson": 58,
+   "after_lesson": 58,
+   "topic_count": 12,
+   "card": {
+    "after_lesson": 58,
+    "badge": {
+     "ar": "اختبار المستوى",
+     "en": "Level test"
+    },
+    "tasks": {
+     "ar": "12 سؤالًا",
+     "en": "12 questions"
+    },
+    "locked": {
+     "ar": "خلّص دروس المرحلة الأول",
+     "en": "Finish the stage lessons first"
+    },
+    "cta": {
+     "ar": "انجح وخد شهادة المستوى",
+     "en": "Pass it and get the level certificate"
+    },
+    "best": {
+     "ar": "أفضل نتيجة: {n} من 5",
+     "en": "Best: {n} of 5"
+    },
+    "icon": "🏆"
+   },
+   "stage_name": {
+    "ar": "Power Query والنمذجة ورسوم أكثر",
+    "en": "Power Query, modeling and more visuals"
+   },
+   "topics": [
+    {
+     "key": "MERGE",
+     "name": {
+      "ar": "Merge Queries",
+      "en": "Merge Queries"
+     },
+     "lesson": 47,
+     "count": 2
+    },
+    {
+     "key": "SCATTER",
+     "name": {
+      "ar": "Scatter",
+      "en": "Scatter"
+     },
+     "lesson": 48,
+     "count": 2
+    },
+    {
+     "key": "APPEND",
+     "name": {
+      "ar": "Append وUnpivot",
+      "en": "Append and Unpivot"
+     },
+     "lesson": 49,
+     "count": 2
+    },
+    {
+     "key": "TREEMAP",
+     "name": {
+      "ar": "Treemap",
+      "en": "Treemap"
+     },
+     "lesson": 50,
+     "count": 2
+    },
+    {
+     "key": "HASONE",
+     "name": {
+      "ar": "VALUES وHASONEVALUE",
+      "en": "VALUES and HASONEVALUE"
+     },
+     "lesson": 51,
+     "count": 2
+    },
+    {
+     "key": "WATERFALL",
+     "name": {
+      "ar": "Waterfall",
+      "en": "Waterfall"
+     },
+     "lesson": 52,
+     "count": 2
+    },
+    {
+     "key": "USEREL",
+     "name": {
+      "ar": "USERELATIONSHIP",
+      "en": "USERELATIONSHIP"
+     },
+     "lesson": 53,
+     "count": 2
+    },
+    {
+     "key": "GAUGE",
+     "name": {
+      "ar": "Gauge",
+      "en": "Gauge"
+     },
+     "lesson": 54,
+     "count": 2
+    },
+    {
+     "key": "NEWTABLE",
+     "name": {
+      "ar": "New table",
+      "en": "New table"
+     },
+     "lesson": 55,
+     "count": 2
+    },
+    {
+     "key": "MAPS",
+     "name": {
+      "ar": "Azure Maps",
+      "en": "Azure Maps"
+     },
+     "lesson": 56,
+     "count": 2
+    },
+    {
+     "key": "BRIDGE",
+     "name": {
+      "ar": "الجدول الوسيط",
+      "en": "Bridge table"
+     },
+     "lesson": 57,
+     "count": 2
+    },
+    {
+     "key": "PROJECT",
+     "name": {
+      "ar": "مشروع التوصيل",
+      "en": "Delivery project"
+     },
+     "lesson": 58,
+     "count": 2
+    }
+   ],
+   "questions": [
+    {
+     "fn": "MERGE",
+     "l": 47,
+     "q": [
+      "عندك جدول طلبات فيه ProductID وتريد اسم المنتج داخل الجدول نفسه في Power Query. ماذا تستخدم؟",
+      "Your orders table has ProductID and you want the product name inside the same table in Power Query. What do you use?"
+     ],
+     "o": [
+      [
+       "Merge Queries",
+       "Merge Queries"
+      ],
+      [
+       "Append Queries",
+       "Append Queries"
+      ],
+      [
+       "Unpivot Columns",
+       "Unpivot Columns"
+      ],
+      [
+       "Group By",
+       "Group By"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "Merge يجلب أعمدة من جدول آخر بالمطابقة.",
+      "Merge brings columns from another table by matching."
+     ]
+    },
+    {
+     "fn": "MERGE",
+     "l": 47,
+     "q": [
+      "ما البديل المعتاد لـ Merge في نموذج Power BI؟",
+      "What is the usual alternative to Merge in a Power BI model?"
+     ],
+     "o": [
+      [
+       "علاقة بين الجدولين في Model view",
+       "A relationship between the tables in Model view"
+      ],
+      [
+       "نسخ الجدول",
+       "Copying the table"
+      ],
+      [
+       "Bookmark",
+       "A bookmark"
+      ],
+      [
+       "Gauge",
+       "A gauge"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "العلاقات تُبقي النموذج نظيفًا وصغيرًا.",
+      "Relationships keep the model clean and small."
+     ]
+    },
+    {
+     "fn": "SCATTER",
+     "l": 48,
+     "q": [
+      "تريد معرفة هل يزيد البيع كلما زاد الإنفاق الإعلاني. أي رسم؟",
+      "You want to see whether sales rise as ad spend rises. Which visual?"
+     ],
+     "o": [
+      [
+       "Scatter chart",
+       "Scatter chart"
+      ],
+      [
+       "Pie chart",
+       "Pie chart"
+      ],
+      [
+       "Card",
+       "Card"
+      ],
+      [
+       "Slicer",
+       "Slicer"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "Scatter يعرض العلاقة بين رقمين.",
+      "A scatter shows the relationship between two numbers."
+     ]
+    },
+    {
+     "fn": "SCATTER",
+     "l": 48,
+     "q": [
+      "ماذا تمثّل كل نقطة في Scatter؟",
+      "What does each point in a scatter represent?"
+     ],
+     "o": [
+      [
+       "فئة لها رقم على X ورقم على Y",
+       "A category with an X number and a Y number"
+      ],
+      [
+       "صفًا محذوفًا",
+       "A deleted row"
+      ],
+      [
+       "شهرًا فقط",
+       "Only a month"
+      ],
+      [
+       "هدفًا",
+       "A target"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "الفئة في Values.",
+      "The category goes in Values."
+     ]
+    },
+    {
+     "fn": "APPEND",
+     "l": 49,
+     "q": [
+      "عندك 12 ملفًا شهريًا بنفس الأعمدة. كيف تجمعها في جدول واحد؟",
+      "You have 12 monthly files with the same columns. How do you combine them into one table?"
+     ],
+     "o": [
+      [
+       "Append Queries",
+       "Append Queries"
+      ],
+      [
+       "Merge Queries",
+       "Merge Queries"
+      ],
+      [
+       "Unpivot Columns",
+       "Unpivot Columns"
+      ],
+      [
+       "New measure",
+       "New measure"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "Append يضع الصفوف تحت بعضها.",
+      "Append stacks the rows."
+     ]
+    },
+    {
+     "fn": "APPEND",
+     "l": 49,
+     "q": [
+      "جدول فيه عمود لكل شهر (Jan، Feb، Mar). ماذا تفعل ليصبح الشهر عمودًا واحدًا؟",
+      "A table has a column per month (Jan, Feb, Mar). What do you do so month becomes one column?"
+     ],
+     "o": [
+      [
+       "Unpivot",
+       "Unpivot"
+      ],
+      [
+       "Append",
+       "Append"
+      ],
+      [
+       "Merge",
+       "Merge"
+      ],
+      [
+       "Sort",
+       "Sort"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "Unpivot يحوّل الأعمدة إلى صفوف.",
+      "Unpivot turns columns into rows."
+     ]
+    },
+    {
+     "fn": "TREEMAP",
+     "l": 50,
+     "q": [
+      "ما الذي يحدد حجم المستطيل في Treemap؟",
+      "What sets a rectangle’s size in a treemap?"
+     ],
+     "o": [
+      [
+       "قيمته",
+       "Its value"
+      ],
+      [
+       "اسمه",
+       "Its name"
+      ],
+      [
+       "لونه",
+       "Its colour"
+      ],
+      [
+       "ترتيبه في الجدول",
+       "Its row order"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "الأكبر رقمًا أكبر مساحة.",
+      "Bigger value, bigger area."
+     ]
+    },
+    {
+     "fn": "TREEMAP",
+     "l": 50,
+     "q": [
+      "عندك 15 فئة. أيهما أوضح عادة؟",
+      "You have 15 categories. Which is usually clearer?"
+     ],
+     "o": [
+      [
+       "Treemap",
+       "Treemap"
+      ],
+      [
+       "Pie chart",
+       "Pie chart"
+      ],
+      [
+       "Gauge",
+       "Gauge"
+      ],
+      [
+       "Card",
+       "Card"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "الدائري يصعب قراءته مع فئات كثيرة.",
+      "A pie is hard to read with many categories."
+     ]
+    },
+    {
+     "fn": "HASONE",
+     "l": 51,
+     "q": [
+      "ماذا ترجع HASONEVALUE(Sales[Store]) في سطر Total بجدول فيه 3 فروع؟",
+      "What does HASONEVALUE(Sales[Store]) return on the Total row of a table with 3 stores?"
+     ],
+     "o": [
+      [
+       "FALSE",
+       "FALSE"
+      ],
+      [
+       "TRUE",
+       "TRUE"
+      ],
+      [
+       "3",
+       "3"
+      ],
+      [
+       "خطأ",
+       "An error"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "Total يرى ثلاثة فروع.",
+      "Total sees three stores."
+     ]
+    },
+    {
+     "fn": "HASONE",
+     "l": 51,
+     "q": [
+      "ما نتيجة COUNTROWS(VALUES(Sales[Store])) إذا كان الجدول فيه 10 صفوف لـ 4 فروع؟",
+      "What is COUNTROWS(VALUES(Sales[Store])) when the table has 10 rows for 4 stores?"
+     ],
+     "o": [
+      [
+       "4",
+       "4"
+      ],
+      [
+       "10",
+       "10"
+      ],
+      [
+       "1",
+       "1"
+      ],
+      [
+       "14",
+       "14"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "VALUES ترجع القيم المختلفة.",
+      "VALUES returns the distinct values."
+     ]
+    },
+    {
+     "fn": "WATERFALL",
+     "l": 52,
+     "q": [
+      "إيراد 8,000 ومصروفات 3,000 و2,000. ما عمود Total في Waterfall؟",
+      "Revenue 8,000 and expenses 3,000 and 2,000. What is the Total column in a waterfall?"
+     ],
+     "o": [
+      [
+       "3,000",
+       "3,000"
+      ],
+      [
+       "13,000",
+       "13,000"
+      ],
+      [
+       "8,000",
+       "8,000"
+      ],
+      [
+       "5,000",
+       "5,000"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "8,000 − 3,000 − 2,000 = 3,000.",
+      "8,000 − 3,000 − 2,000 = 3,000."
+     ]
+    },
+    {
+     "fn": "WATERFALL",
+     "l": 52,
+     "q": [
+      "متى يناسب Waterfall؟",
+      "When does a waterfall fit?"
+     ],
+     "o": [
+      [
+       "لعرض كيف تراكمت الزيادات والنقصان حتى النتيجة",
+       "To show how increases and decreases add up to the result"
+      ],
+      [
+       "لعرض نسبة جزء",
+       "To show a part’s share"
+      ],
+      [
+       "لمقارنة رقمين",
+       "To compare two numbers"
+      ],
+      [
+       "لعرض موقع على خريطة",
+       "To show a location on a map"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "مثل قائمة الدخل.",
+      "Like an income statement."
+     ]
+    },
+    {
+     "fn": "USEREL",
+     "l": 53,
+     "q": [
+      "كيف تظهر العلاقة غير النشطة في Model view؟",
+      "How does an inactive relationship look in Model view?"
+     ],
+     "o": [
+      [
+       "خط متقطّع",
+       "A dashed line"
+      ],
+      [
+       "خط أحمر",
+       "A red line"
+      ],
+      [
+       "لا تظهر",
+       "It does not show"
+      ],
+      [
+       "سهمان",
+       "Two arrows"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "النشطة خط متصل.",
+      "The active one is a solid line."
+     ]
+    },
+    {
+     "fn": "USEREL",
+     "l": 53,
+     "q": [
+      "أين تكتب USERELATIONSHIP؟",
+      "Where do you write USERELATIONSHIP?"
+     ],
+     "o": [
+      [
+       "داخل CALCULATE",
+       "Inside CALCULATE"
+      ],
+      [
+       "في Power Query",
+       "In Power Query"
+      ],
+      [
+       "في عمود محسوب وحده",
+       "Alone in a calculated column"
+      ],
+      [
+       "في Slicer",
+       "In a slicer"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "شرط من شروط CALCULATE يفعّل العلاقة.",
+      "It is a CALCULATE argument that activates the relationship."
+     ]
+    },
+    {
+     "fn": "GAUGE",
+     "l": 54,
+     "q": [
+      "Gauge قيمته 7,500 وهدفه 10,000. كم النسبة من الهدف؟",
+      "A gauge shows 7,500 against a 10,000 target. What share of target?"
+     ],
+     "o": [
+      [
+       "75%",
+       "75%"
+      ],
+      [
+       "25%",
+       "25%"
+      ],
+      [
+       "133%",
+       "133%"
+      ],
+      [
+       "7.5%",
+       "7.5%"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "7,500 ÷ 10,000.",
+      "7,500 ÷ 10,000."
+     ]
+    },
+    {
+     "fn": "GAUGE",
+     "l": 54,
+     "q": [
+      "ما الخانة التي تضع فيها الهدف في Gauge؟",
+      "Which well holds the goal in a gauge?"
+     ],
+     "o": [
+      [
+       "Target",
+       "Target"
+      ],
+      [
+       "Legend",
+       "Legend"
+      ],
+      [
+       "Location",
+       "Location"
+      ],
+      [
+       "Rows",
+       "Rows"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "Value للرقم وTarget للهدف.",
+      "Value for the number, Target for the goal."
+     ]
+    },
+    {
+     "fn": "NEWTABLE",
+     "l": 55,
+     "q": [
+      "ماذا ترجع معادلة جدول محسوب مثل FILTER(Customers, Customers[Spend] >= 5000)؟",
+      "What does a calculated table formula like FILTER(Customers, Customers[Spend] >= 5000) return?"
+     ],
+     "o": [
+      [
+       "جدولًا بالعملاء الذين أنفقوا 5,000 أو أكثر",
+       "A table of customers who spent 5,000 or more"
+      ],
+      [
+       "رقمًا واحدًا",
+       "A single number"
+      ],
+      [
+       "عمودًا جديدًا",
+       "A new column"
+      ],
+      [
+       "رسمًا",
+       "A visual"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "FILTER ترجع جدولًا.",
+      "FILTER returns a table."
+     ]
+    },
+    {
+     "fn": "NEWTABLE",
+     "l": 55,
+     "q": [
+      "متى يُحسب الجدول المحسوب؟",
+      "When is a calculated table computed?"
+     ],
+     "o": [
+      [
+       "عند التحميل والتحديث",
+       "On load and refresh"
+      ],
+      [
+       "مع كل ضغطة على Slicer",
+       "With every slicer click"
+      ],
+      [
+       "عند فتح Model view",
+       "When opening Model view"
+      ],
+      [
+       "أبدًا",
+       "Never"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "مثل العمود المحسوب.",
+      "Like a calculated column."
+     ]
+    },
+    {
+     "fn": "MAPS",
+     "l": 56,
+     "q": [
+      "في Azure Maps، ما الذي يحدد حجم الفقاعة؟",
+      "In Azure Maps, what sets the bubble size?"
+     ],
+     "o": [
+      [
+       "الرقم في Size",
+       "The number in Size"
+      ],
+      [
+       "اسم المدينة",
+       "The city name"
+      ],
+      [
+       "Legend",
+       "Legend"
+      ],
+      [
+       "لون الخريطة",
+       "The map colour"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "Location للمكان وSize للحجم.",
+      "Location for the place, Size for the size."
+     ]
+    },
+    {
+     "fn": "MAPS",
+     "l": 56,
+     "q": [
+      "ما وضع رسمي Map وFilled map القديمين؟",
+      "What is the status of the older Map and Filled map visuals?"
+     ],
+     "o": [
+      [
+       "مقرر إيقافهما والانتقال إلى Azure Maps",
+       "Scheduled for deprecation in favour of Azure Maps"
+      ],
+      [
+       "هما الأحدث",
+       "They are the newest"
+      ],
+      [
+       "لا يعملان إلا على الموبايل",
+       "They only work on mobile"
+      ],
+      [
+       "بديل Treemap",
+       "A replacement for treemap"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "مايكروسوفت تنصح بـ Azure Maps.",
+      "Microsoft recommends Azure Maps."
+     ]
+    },
+    {
+     "fn": "BRIDGE",
+     "l": 57,
+     "q": [
+      "طلاب ومواد: الطالب في مواد كثيرة والمادة فيها طلاب كثيرون. ما الحل الشائع؟",
+      "Students and courses: each student takes many courses and each course has many students. What is the common fix?"
+     ],
+     "o": [
+      [
+       "جدول وسيط بصف لكل طالب في كل مادة",
+       "A bridge table with a row per student per course"
+      ],
+      [
+       "جدول واحد كبير بلا علاقات",
+       "One big table with no relationships"
+      ],
+      [
+       "حذف المواد",
+       "Deleting the courses"
+      ],
+      [
+       "Slicer للطلاب",
+       "A student slicer"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "ثم يربط الجدول الوسيط الطرفين.",
+      "The bridge table then links both sides."
+     ]
+    },
+    {
+     "fn": "BRIDGE",
+     "l": 57,
+     "q": [
+      "لماذا نحتاج اتجاه Both على علاقة واحدة مع الجدول الوسيط؟",
+      "Why do we need Both on one bridge-table relationship?"
+     ],
+     "o": [
+      [
+       "ليصل الفلتر من المادة إلى الطلاب عبر الجدول الوسيط",
+       "So the course filter reaches students through the bridge"
+      ],
+      [
+       "لتسريع التحميل",
+       "To speed up loading"
+      ],
+      [
+       "لتلوين الرسم",
+       "To colour the visual"
+      ],
+      [
+       "ليس له فائدة",
+       "It has no use"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "في Single لا يصعد الفلتر من الطرف * إلى الطرف 1.",
+      "With Single the filter does not climb from the * side to the 1 side."
+     ]
+    },
+    {
+     "fn": "PROJECT",
+     "l": 58,
+     "q": [
+      "نسبة التوصيل في الموعد 0.93 والهدف 0.95. ماذا يعرض Gauge؟",
+      "The on-time rate is 0.93 against a 0.95 target. What does the gauge show?"
+     ],
+     "o": [
+      [
+       "القوس قبل علامة الهدف بقليل",
+       "The arc just short of the target mark"
+      ],
+      [
+       "القوس بعد الهدف",
+       "The arc past the target"
+      ],
+      [
+       "قوسًا فارغًا",
+       "An empty arc"
+      ],
+      [
+       "خطأ",
+       "An error"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "0.93 أقل قليلًا من 0.95.",
+      "0.93 is slightly below 0.95."
+     ]
+    },
+    {
+     "fn": "PROJECT",
+     "l": 58,
+     "q": [
+      "أي رسم يجيب: أين تتركز الطلبات جغرافيًا؟",
+      "Which visual answers: where are orders concentrated geographically?"
+     ],
+     "o": [
+      [
+       "Azure Maps",
+       "Azure Maps"
+      ],
+      [
+       "Gauge",
+       "Gauge"
+      ],
+      [
+       "Waterfall",
+       "Waterfall"
+      ],
+      [
+       "Card",
+       "Card"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "الخريطة تعرض المكان والحجم.",
+      "The map shows place and size."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pbi6",
+   "stage": 6,
+   "name": {
+    "ar": "تحليل متقدم ورسوم ذكية",
+    "en": "Advanced analysis and AI visuals"
+   },
+   "size": 12,
+   "pass": 0.75,
+   "max_lesson": 70,
+   "after_lesson": 70,
+   "topic_count": 12,
+   "card": {
+    "after_lesson": 70,
+    "badge": {
+     "ar": "اختبار المستوى",
+     "en": "Level test"
+    },
+    "tasks": {
+     "ar": "12 سؤالًا",
+     "en": "12 questions"
+    },
+    "locked": {
+     "ar": "خلّص دروس المرحلة الأول",
+     "en": "Finish the stage lessons first"
+    },
+    "cta": {
+     "ar": "انجح وخد شهادة المستوى",
+     "en": "Pass it and get the level certificate"
+    },
+    "best": {
+     "ar": "أفضل نتيجة: {n} من 5",
+     "en": "Best: {n} of 5"
+    },
+    "icon": "🏆"
+   },
+   "stage_name": {
+    "ar": "تحليل متقدم ورسوم ذكية",
+    "en": "Advanced analysis and AI visuals"
+   },
+   "topics": [
+    {
+     "key": "TOPN",
+     "name": {
+      "ar": "TOPN",
+      "en": "TOPN"
+     },
+     "lesson": 59,
+     "count": 2
+    },
+    {
+     "key": "TOOLTIPS",
+     "name": {
+      "ar": "Tooltips",
+      "en": "Tooltips"
+     },
+     "lesson": 60,
+     "count": 2
+    },
+    {
+     "key": "DATESINPERIOD",
+     "name": {
+      "ar": "DATESINPERIOD",
+      "en": "DATESINPERIOD"
+     },
+     "lesson": 61,
+     "count": 2
+    },
+    {
+     "key": "SMALLMULT",
+     "name": {
+      "ar": "Small multiples",
+      "en": "Small multiples"
+     },
+     "lesson": 62,
+     "count": 2
+    },
+    {
+     "key": "RUNNING",
+     "name": {
+      "ar": "الإجمالي التراكمي",
+      "en": "Running total"
+     },
+     "lesson": 63,
+     "count": 2
+    },
+    {
+     "key": "FIELDPARAM",
+     "name": {
+      "ar": "Field parameters",
+      "en": "Field parameters"
+     },
+     "lesson": 64,
+     "count": 2
+    },
+    {
+     "key": "ALLEXCEPT",
+     "name": {
+      "ar": "ALLEXCEPT",
+      "en": "ALLEXCEPT"
+     },
+     "lesson": 65,
+     "count": 2
+    },
+    {
+     "key": "REPEAT",
+     "name": {
+      "ar": "العملاء المتكررون",
+      "en": "Repeat customers"
+     },
+     "lesson": 66,
+     "count": 2
+    },
+    {
+     "key": "KEYINF",
+     "name": {
+      "ar": "Key influencers",
+      "en": "Key influencers"
+     },
+     "lesson": 67,
+     "count": 2
+    },
+    {
+     "key": "DECOMP",
+     "name": {
+      "ar": "Decomposition tree",
+      "en": "Decomposition tree"
+     },
+     "lesson": 68,
+     "count": 2
+    },
+    {
+     "key": "DESIGN",
+     "name": {
+      "ar": "تصميم اللوحة",
+      "en": "Board design"
+     },
+     "lesson": 69,
+     "count": 2
+    },
+    {
+     "key": "PROJECT",
+     "name": {
+      "ar": "مشروع المتجر",
+      "en": "Store project"
+     },
+     "lesson": 70,
+     "count": 2
+    }
+   ],
+   "questions": [
+    {
+     "fn": "TOPN",
+     "l": 59,
+     "q": [
+      "ماذا ترجع TOPN(5, ALL(Products), [Sales])؟",
+      "What does TOPN(5, ALL(Products), [Sales]) return?"
+     ],
+     "o": [
+      [
+       "جدولًا بأعلى 5 منتجات في المبيعات",
+       "A table of the 5 top-selling products"
+      ],
+      [
+       "رقم المبيعات الخامس",
+       "The fifth sales number"
+      ],
+      [
+       "أقل 5 منتجات",
+       "The 5 lowest products"
+      ],
+      [
+       "مجموع كل المنتجات",
+       "The total of all products"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "TOPN ترجع جدولًا، وCALCULATE تستخدمه كفلتر.",
+      "TOPN returns a table, and CALCULATE uses it as a filter."
+     ]
+    },
+    {
+     "fn": "TOPN",
+     "l": 59,
+     "q": [
+      "تريد مبيعات أفضل 10 عملاء في Card. ما الصيغة؟",
+      "You want the sales of the top 10 customers on a card. Which formula?"
+     ],
+     "o": [
+      [
+       "CALCULATE([Sales], TOPN(10, ALL(Customers), [Sales]))",
+       "CALCULATE([Sales], TOPN(10, ALL(Customers), [Sales]))"
+      ],
+      [
+       "TOPN([Sales], 10)",
+       "TOPN([Sales], 10)"
+      ],
+      [
+       "SUM(TOPN(10))",
+       "SUM(TOPN(10))"
+      ],
+      [
+       "RANKX(10, [Sales])",
+       "RANKX(10, [Sales])"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "الترتيب: العدد، الجدول، التعبير.",
+      "The order: count, table, expression."
+     ]
+    },
+    {
+     "fn": "TOOLTIPS",
+     "l": 60,
+     "q": [
+      "تريد إظهار عدد الطلبات عند المرور على عمود المبيعات دون إضافته للرسم. أين تضعه؟",
+      "You want orders to show when hovering over a sales column without adding it to the chart. Where does it go?"
+     ],
+     "o": [
+      [
+       "خانة Tooltips",
+       "The Tooltips well"
+      ],
+      [
+       "خانة Legend",
+       "The Legend well"
+      ],
+      [
+       "X-axis",
+       "X-axis"
+      ],
+      [
+       "Filters on all pages",
+       "Filters on all pages"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "Tooltips تظهر عند المرور فقط.",
+      "Tooltips show only on hover."
+     ]
+    },
+    {
+     "fn": "TOOLTIPS",
+     "l": 60,
+     "q": [
+      "ما اسم صفحة تقرير صغيرة تظهر عند المرور على رسم؟",
+      "What is a small report page that appears when hovering over a visual called?"
+     ],
+     "o": [
+      [
+       "Report page tooltip",
+       "Report page tooltip"
+      ],
+      [
+       "Bookmark",
+       "Bookmark"
+      ],
+      [
+       "Drillthrough",
+       "Drillthrough"
+      ],
+      [
+       "Mobile layout",
+       "Mobile layout"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "تصمم صفحة صغيرة وتعيّنها كـ Tooltip.",
+      "You design a small page and set it as a tooltip."
+     ]
+    },
+    {
+     "fn": "DATESINPERIOD",
+     "l": 61,
+     "q": [
+      "ماذا تعني -3, MONTH في DATESINPERIOD؟",
+      "What does -3, MONTH mean in DATESINPERIOD?"
+     ],
+     "o": [
+      [
+       "3 شهور للخلف من تاريخ البداية",
+       "3 months back from the start date"
+      ],
+      [
+       "3 شهور للأمام",
+       "3 months forward"
+      ],
+      [
+       "الشهر الثالث فقط",
+       "Only the third month"
+      ],
+      [
+       "خصم 3 من المبيعات",
+       "Subtract 3 from sales"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "العدد السالب = للخلف.",
+      "A negative number = backwards."
+     ]
+    },
+    {
+     "fn": "DATESINPERIOD",
+     "l": 61,
+     "q": [
+      "شهور: 100، 120، 90، 150. كم آخر 3 شهور في الشهر الرابع؟",
+      "Months: 100, 120, 90, 150. What is the last-3-months value in month four?"
+     ],
+     "o": [
+      [
+       "360",
+       "360"
+      ],
+      [
+       "460",
+       "460"
+      ],
+      [
+       "150",
+       "150"
+      ],
+      [
+       "310",
+       "310"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "120 + 90 + 150.",
+      "120 + 90 + 150."
+     ]
+    },
+    {
+     "fn": "SMALLMULT",
+     "l": 62,
+     "q": [
+      "تريد نفس رسم المبيعات الشهري مكررًا لكل منطقة. ماذا تستخدم؟",
+      "You want the same monthly sales chart repeated for each region. What do you use?"
+     ],
+     "o": [
+      [
+       "Small multiples",
+       "Small multiples"
+      ],
+      [
+       "Legend",
+       "Legend"
+      ],
+      [
+       "Drill down",
+       "Drill down"
+      ],
+      [
+       "Card",
+       "Card"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "تسحب المنطقة إلى خانة Small multiples.",
+      "Drag the region into the Small multiples well."
+     ]
+    },
+    {
+     "fn": "SMALLMULT",
+     "l": 62,
+     "q": [
+      "أي رسم يدعم Small multiples؟",
+      "Which visual supports small multiples?"
+     ],
+     "o": [
+      [
+       "Line chart",
+       "Line chart"
+      ],
+      [
+       "Card",
+       "Card"
+      ],
+      [
+       "Slicer",
+       "Slicer"
+      ],
+      [
+       "Gauge",
+       "Gauge"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "Column وBar وLine وArea.",
+      "Column, bar, line and area."
+     ]
+    },
+    {
+     "fn": "RUNNING",
+     "l": 63,
+     "q": [
+      "في الإجمالي التراكمي، لماذا ALL(Calendar) داخل FILTER؟",
+      "In a running total, why ALL(Calendar) inside FILTER?"
+     ],
+     "o": [
+      [
+       "لفك فلتر الشهر والوصول لكل الأيام السابقة",
+       "To remove the month filter and reach all earlier days"
+      ],
+      [
+       "لحذف التقويم",
+       "To delete the calendar"
+      ],
+      [
+       "لترتيب الشهور",
+       "To sort the months"
+      ],
+      [
+       "بلا سبب",
+       "For no reason"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "ثم الشرط يُبقي الأيام حتى آخر يوم في الشهر.",
+      "Then the condition keeps the days up to the month’s last day."
+     ]
+    },
+    {
+     "fn": "RUNNING",
+     "l": 63,
+     "q": [
+      "تبرعات: 4,000 ثم 3,500 ثم 5,000. كم التراكمي في الشهر الثالث؟",
+      "Donations: 4,000, then 3,500, then 5,000. What is the running total in month three?"
+     ],
+     "o": [
+      [
+       "12,500",
+       "12,500"
+      ],
+      [
+       "5,000",
+       "5,000"
+      ],
+      [
+       "8,500",
+       "8,500"
+      ],
+      [
+       "7,500",
+       "7,500"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "4,000 + 3,500 + 5,000.",
+      "4,000 + 3,500 + 5,000."
+     ]
+    },
+    {
+     "fn": "FIELDPARAM",
+     "l": 64,
+     "q": [
+      "تريد أن يختار المستخدم هل يرى المبيعات حسب المنطقة أو القناة في رسم واحد. ماذا تستخدم؟",
+      "You want users to choose sales by region or by channel in one chart. What do you use?"
+     ],
+     "o": [
+      [
+       "Field parameter",
+       "Field parameter"
+      ],
+      [
+       "Bookmark لكل رسم",
+       "A bookmark per chart"
+      ],
+      [
+       "Two pages",
+       "Two pages"
+      ],
+      [
+       "Tooltip",
+       "Tooltip"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "Modeling ⇒ New parameter ⇒ Fields.",
+      "Modeling ⇒ New parameter ⇒ Fields."
+     ]
+    },
+    {
+     "fn": "FIELDPARAM",
+     "l": 64,
+     "q": [
+      "ماذا ينشئ Power BI عند عمل Field parameter؟",
+      "What does Power BI create when you make a field parameter?"
+     ],
+     "o": [
+      [
+       "جدولًا بالحقول وSlicer له",
+       "A table of the fields and a slicer for it"
+      ],
+      [
+       "صفحة جديدة",
+       "A new page"
+      ],
+      [
+       "Measure فقط",
+       "Only a measure"
+      ],
+      [
+       "ملف Excel",
+       "An Excel file"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "والـ Slicer يغيّر الحقل في الرسم.",
+      "The slicer switches the field in the chart."
+     ]
+    },
+    {
+     "fn": "ALLEXCEPT",
+     "l": 65,
+     "q": [
+      "ماذا تفعل ALLEXCEPT(Scores, Scores[Class])؟",
+      "What does ALLEXCEPT(Scores, Scores[Class]) do?"
+     ],
+     "o": [
+      [
+       "تفك كل فلاتر Scores ما عدا الفصل",
+       "Removes every Scores filter except the class"
+      ],
+      [
+       "تفك فلتر الفصل فقط",
+       "Removes only the class filter"
+      ],
+      [
+       "تحذف الفصل",
+       "Deletes the class"
+      ],
+      [
+       "تجمع الدرجات",
+       "Adds up the scores"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "مفيدة لنسبة كل صف من مجموعته.",
+      "Useful for each row’s share of its group."
+     ]
+    },
+    {
+     "fn": "ALLEXCEPT",
+     "l": 65,
+     "q": [
+      "فصل مجموعه 200 وطالب درجته 50. كم نسبته من الفصل؟",
+      "A class totals 200 and a student scored 50. What is their share of the class?"
+     ],
+     "o": [
+      [
+       "0.25",
+       "0.25"
+      ],
+      [
+       "0.5",
+       "0.5"
+      ],
+      [
+       "0.2",
+       "0.2"
+      ],
+      [
+       "4",
+       "4"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "50 ÷ 200.",
+      "50 ÷ 200."
+     ]
+    },
+    {
+     "fn": "REPEAT",
+     "l": 66,
+     "q": [
+      "ما دور VALUES(Shop[Customer]) في معادلة العملاء المتكررين؟",
+      "What does VALUES(Shop[Customer]) do in the repeat-customers formula?"
+     ],
+     "o": [
+      [
+       "قائمة العملاء بدون تكرار لنمر عليها",
+       "A distinct list of customers to go over"
+      ],
+      [
+       "تجمع المبيعات",
+       "Adds up sales"
+      ],
+      [
+       "ترتّب العملاء",
+       "Sorts customers"
+      ],
+      [
+       "تحذف العملاء",
+       "Deletes customers"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "ثم FILTER تُبقي من عنده أكثر من طلب.",
+      "Then FILTER keeps those with more than one order."
+     ]
+    },
+    {
+     "fn": "REPEAT",
+     "l": 66,
+     "q": [
+      "عميل له 3 طلبات، وآخر طلب واحد، وثالث طلبان. كم عميلًا متكررًا؟",
+      "One customer has 3 orders, another 1, and a third 2. How many repeat customers?"
+     ],
+     "o": [
+      [
+       "2",
+       "2"
+      ],
+      [
+       "3",
+       "3"
+      ],
+      [
+       "1",
+       "1"
+      ],
+      [
+       "6",
+       "6"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "من له أكثر من طلب: الأول والثالث.",
+      "Those with more than one order: the first and the third."
+     ]
+    },
+    {
+     "fn": "KEYINF",
+     "l": 67,
+     "q": [
+      "مدير يسأل: ما العوامل التي ترفع تقييم العملاء؟ أي رسم يجيب مباشرة؟",
+      "A manager asks: what factors raise customer ratings? Which visual answers directly?"
+     ],
+     "o": [
+      [
+       "Key influencers",
+       "Key influencers"
+      ],
+      [
+       "Pie chart",
+       "Pie chart"
+      ],
+      [
+       "Card",
+       "Card"
+      ],
+      [
+       "Waterfall",
+       "Waterfall"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "يرتّب العوامل حسب تأثيرها.",
+      "It ranks factors by impact."
+     ]
+    },
+    {
+     "fn": "KEYINF",
+     "l": 67,
+     "q": [
+      "ما بديل Q&A الذي أعلنته مايكروسوفت؟",
+      "What did Microsoft announce as Q&A’s replacement?"
+     ],
+     "o": [
+      [
+       "Copilot",
+       "Copilot"
+      ],
+      [
+       "Power Query",
+       "Power Query"
+      ],
+      [
+       "Gauge",
+       "Gauge"
+      ],
+      [
+       "Bookmarks",
+       "Bookmarks"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "Q&A يتوقف في ديسمبر 2026.",
+      "Q&A is retired in December 2026."
+     ]
+    },
+    {
+     "fn": "DECOMP",
+     "l": 68,
+     "q": [
+      "ما الذي يميّز Decomposition tree؟",
+      "What makes the decomposition tree special?"
+     ],
+     "o": [
+      [
+       "تفكيك الرقم مستوى بعد مستوى بأي ترتيب",
+       "Breaking a number down level by level in any order"
+      ],
+      [
+       "عرض رقم واحد مقابل هدف",
+       "One number against a target"
+      ],
+      [
+       "عرض الخريطة",
+       "Showing a map"
+      ],
+      [
+       "جمع الجداول",
+       "Combining tables"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "وتختار الحقل التالي بنفسك أو بـ High value.",
+      "You pick the next field yourself or with High value."
+     ]
+    },
+    {
+     "fn": "DECOMP",
+     "l": 68,
+     "q": [
+      "أين تضع الرقم في Decomposition tree؟",
+      "Where does the number go in a decomposition tree?"
+     ],
+     "o": [
+      [
+       "Analyze",
+       "Analyze"
+      ],
+      [
+       "Explain by",
+       "Explain by"
+      ],
+      [
+       "Legend",
+       "Legend"
+      ],
+      [
+       "Tooltips",
+       "Tooltips"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "والحقول التي تفكّك بها في Explain by.",
+      "The fields you break down by go in Explain by."
+     ]
+    },
+    {
+     "fn": "DESIGN",
+     "l": 69,
+     "q": [
+      "أين يوضع أهم رقم عادةً في لوحة إنجليزية؟",
+      "Where does the key number usually go on an English board?"
+     ],
+     "o": [
+      [
+       "Card أعلى اليسار",
+       "A card at the top left"
+      ],
+      [
+       "أسفل اليمين",
+       "Bottom right"
+      ],
+      [
+       "داخل Tooltip",
+       "Inside a tooltip"
+      ],
+      [
+       "صفحة مخفية",
+       "A hidden page"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "في التقرير العربي يكون أعلى اليمين.",
+      "In an Arabic report it is the top right."
+     ]
+    },
+    {
+     "fn": "DESIGN",
+     "l": 69,
+     "q": [
+      "كم رسمًا يُنصح به تقريبًا في الصفحة الواحدة؟",
+      "Roughly how many visuals are advised per page?"
+     ],
+     "o": [
+      [
+       "6–8",
+       "6–8"
+      ],
+      [
+       "20 أو أكثر",
+       "20 or more"
+      ],
+      [
+       "1 فقط",
+       "Only 1"
+      ],
+      [
+       "لا حد إطلاقًا",
+       "No limit at all"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "أقل زحمة = أوضح.",
+      "Less clutter = clearer."
+     ]
+    },
+    {
+     "fn": "PROJECT",
+     "l": 70,
+     "q": [
+      "مبيعات 12,000 من 150 طلبًا. كم متوسط الطلب في Tooltip؟",
+      "Sales of 12,000 from 150 orders. What is the average order in the tooltip?"
+     ],
+     "o": [
+      [
+       "80",
+       "80"
+      ],
+      [
+       "150",
+       "150"
+      ],
+      [
+       "120",
+       "120"
+      ],
+      [
+       "12",
+       "12"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "12,000 ÷ 150.",
+      "12,000 ÷ 150."
+     ]
+    },
+    {
+     "fn": "PROJECT",
+     "l": 70,
+     "q": [
+      "تريد أن تعرف من أين جاءت مبيعات Electronics حسب المنطقة. أي رسم؟",
+      "You want to see where Electronics sales came from by region. Which visual?"
+     ],
+     "o": [
+      [
+       "Decomposition tree",
+       "Decomposition tree"
+      ],
+      [
+       "Gauge",
+       "Gauge"
+      ],
+      [
+       "Card",
+       "Card"
+      ],
+      [
+       "KPI",
+       "KPI"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "تفتح Electronics ثم Region.",
+      "Open Electronics, then Region."
+     ]
+    }
+   ]
+  }
+ ]
+}
