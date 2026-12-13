@@ -74,9 +74,10 @@
         return '';
       }
       function back() { return new URL('.', document.baseURI).href; }
+      // silent: false = اختيار حساب · true = تجديد بعد ضغطة · 'a' = تلقائي عند الفتح (+95).
       function start(cid, hint, silent) {
         var state = Math.random().toString(36).slice(2) + Date.now().toString(36);
-        ls(ST, state + (silent ? ':s' : ':i'));
+        ls(ST, state + (silent === 'a' ? ':a' : silent ? ':s' : ':i'));
         if (cid) ls(CID, cid);
         var h = hint || ls(HN);
         var q = {
@@ -102,14 +103,27 @@
           // التجديد الصامت محتاج اختيار الحساب ⇒ نعرض شاشة جوجل عادي.
           start('', '', false);
         }
+        // ':a' (تلقائي) وفشل ⇒ مفيش شاشات فجأة: الرئيسية بتعرض كارت «هات تقدّمك».
+      }
+      function tok() {
+        try { var o = JSON.parse(ls(TK) || 'null');
+              if (o && o.t && o.x > Date.now()) return o.t; } catch (e) {}
+        return null;
+      }
+      // +95 (بلاغ باسم): فتح الموقع بعد ما صلاحية الساعة خلصت كان بيعرض تقدّم
+      // المتصفح القديم من غير تقدّم الموبايل. دلوقتي: مسجّل بحسابه (فيه إيميل
+      // محفوظ) ومفيش صلاحية ⇒ رجوع صامت لجوجل قبل ما التطبيق يحمّل، **مرة واحدة
+      // في الزيارة** (sessionStorage) وبس لو فيه نت — فمفيش لفّة أبدًا.
+      var back_ = hash.indexOf('access_token=') >= 0 || hash.indexOf('error=') >= 0;
+      if (!back_ && ls(HN) && ls(CID) && !tok() && navigator.onLine !== false) {
+        var once = true;
+        try { once = sessionStorage.getItem('dala_gauto') === '1';
+              sessionStorage.setItem('dala_gauto', '1'); } catch (e) {}
+        if (!once) start('', '', 'a');
       }
       return {
         start: start,
-        token: function () {
-          try { var o = JSON.parse(ls(TK) || 'null');
-                if (o && o.t && o.x > Date.now()) return o.t; } catch (e) {}
-          return null;
-        },
+        token: tok,
         clear: function () { ls(TK, null); ls(HN, null); },
         hint: function (e) { if (e) ls(HN, e); }
       };
