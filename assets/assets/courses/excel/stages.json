@@ -3,20 +3,20 @@
     0,
     19,
     37,
-    54,
-    72,
-    90,
-    113
+    60,
+    85,
+    108,
+    131
   ],
-  "total_lessons": 135,
+  "total_lessons": 153,
   "nova_stage_at_completed_lessons": [
     19,
     37,
-    54,
-    72,
-    90,
-    113,
-    135
+    60,
+    85,
+    108,
+    131,
+    153
   ],
   "note": "Nova stage 2/3/4 unlocks when completed lessons >= these numbers. Compute from lessons.json, do not hard-code.",
   "level_names": [

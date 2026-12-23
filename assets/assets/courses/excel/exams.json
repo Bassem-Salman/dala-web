@@ -1059,20 +1059,20 @@
     "ar": "ابحث واحسب بشروط",
     "en": "Lookup & Conditions"
    },
-   "size": 17,
+   "size": 23,
    "pass": 0.75,
-   "max_lesson": 53,
-   "after_lesson": 53,
-   "topic_count": 17,
+   "max_lesson": 59,
+   "after_lesson": 59,
+   "topic_count": 23,
    "card": {
-    "after_lesson": 53,
+    "after_lesson": 59,
     "badge": {
      "ar": "اختبار المستوى",
      "en": "Level test"
     },
     "tasks": {
-     "ar": "17 سؤالًا",
-     "en": "17 questions"
+     "ar": "23 سؤالًا",
+     "en": "23 questions"
     },
     "locked": {
      "ar": "خلّص دروس المرحلة الأول",
@@ -1171,7 +1171,7 @@
       "ar": "الوسيط",
       "en": "MEDIAN"
      },
-     "lesson": 44,
+     "lesson": 47,
      "count": 2
     },
     {
@@ -1180,7 +1180,7 @@
       "ar": "الأكبر والأصغر",
       "en": "LARGE and SMALL"
      },
-     "lesson": 45,
+     "lesson": 48,
      "count": 2
     },
     {
@@ -1189,7 +1189,7 @@
       "ar": "الترتيب",
       "en": "RANK"
      },
-     "lesson": 46,
+     "lesson": 49,
      "count": 2
     },
     {
@@ -1198,7 +1198,7 @@
       "ar": "البحث الجديد",
       "en": "XLOOKUP"
      },
-     "lesson": 47,
+     "lesson": 53,
      "count": 3
     },
     {
@@ -1207,7 +1207,7 @@
       "ar": "البحث بالجدول",
       "en": "VLOOKUP"
      },
-     "lesson": 48,
+     "lesson": 54,
      "count": 3
     },
     {
@@ -1216,7 +1216,7 @@
       "ar": "معالجة عدم وجود قيمة",
       "en": "IFNA"
      },
-     "lesson": 49,
+     "lesson": 55,
      "count": 3
     },
     {
@@ -1225,7 +1225,7 @@
       "ar": "البحث داخل النص",
       "en": "FIND and SEARCH"
      },
-     "lesson": 50,
+     "lesson": 56,
      "count": 2
     },
     {
@@ -1234,7 +1234,7 @@
       "ar": "استبدال النص",
       "en": "SUBSTITUTE and REPLACE"
      },
-     "lesson": 51,
+     "lesson": 57,
      "count": 2
     },
     {
@@ -1243,8 +1243,62 @@
       "ar": "التواريخ",
       "en": "Dates"
      },
-     "lesson": 52,
+     "lesson": 58,
      "count": 3
+    },
+    {
+     "key": "AVERAGEIFS",
+     "name": {
+      "ar": "متوسط بشروط",
+      "en": "AVERAGEIFS"
+     },
+     "lesson": 44,
+     "count": 2
+    },
+    {
+     "key": "MAXIFS",
+     "name": {
+      "ar": "أكبر قيمة بشرط",
+      "en": "MAXIFS"
+     },
+     "lesson": 45,
+     "count": 2
+    },
+    {
+     "key": "MINIFS",
+     "name": {
+      "ar": "أصغر قيمة بشرط",
+      "en": "MINIFS"
+     },
+     "lesson": 46,
+     "count": 2
+    },
+    {
+     "key": "STDEV",
+     "name": {
+      "ar": "تباعد الأرقام",
+      "en": "Spread of numbers"
+     },
+     "lesson": 50,
+     "count": 2
+    },
+    {
+     "key": "PERCENTILE",
+     "name": {
+      "ar": "قيمة عند نسبة",
+      "en": "Value at a share"
+     },
+     "lesson": 51,
+     "count": 2
+    },
+    {
+     "key": "QUARTILE",
+     "name": {
+      "ar": "الأرباع",
+      "en": "Quartiles"
+     },
+     "lesson": 52,
+     "count": 2
     }
    ],
    "questions": [
@@ -1880,7 +1934,7 @@
     },
     {
      "fn": "MEDIAN",
-     "l": 44,
+     "l": 47,
      "q": [
       "ما نتيجة =MEDIAN(3,8,5)؟",
       "What does =MEDIAN(3,8,5) return?"
@@ -1899,7 +1953,7 @@
     },
     {
      "fn": "MEDIAN",
-     "l": 44,
+     "l": 47,
      "q": [
       "ما نتيجة =MEDIAN(10,20,30,60)؟",
       "What does =MEDIAN(10,20,30,60) return?"
@@ -1918,7 +1972,7 @@
     },
     {
      "fn": "LARGE",
-     "l": 45,
+     "l": 48,
      "q": [
       "ما نتيجة =LARGE(B2:B5,2) في الجدول؟",
       "What does =LARGE(B2:B5,2) return for the table?"
@@ -1959,7 +2013,7 @@
     },
     {
      "fn": "LARGE",
-     "l": 45,
+     "l": 48,
      "q": [
       "ما نتيجة =SMALL(B2:B5,2) في الجدول؟",
       "What does =SMALL(B2:B5,2) return for the table?"
@@ -2000,7 +2054,7 @@
     },
     {
      "fn": "RANK",
-     "l": 46,
+     "l": 49,
      "q": [
       "ما نتيجة =RANK(70,B2:B5) في الجدول؟",
       "What does =RANK(70,B2:B5) return for the table?"
@@ -2041,7 +2095,7 @@
     },
     {
      "fn": "RANK",
-     "l": 46,
+     "l": 49,
      "q": [
       "ما نتيجة =RANK(70,B2:B5,1) في الجدول؟",
       "What does =RANK(70,B2:B5,1) return for the table?"
@@ -2082,7 +2136,7 @@
     },
     {
      "fn": "XLOOKUP",
-     "l": 47,
+     "l": 53,
      "q": [
       "ما نتيجة =XLOOKUP(102,A2:A4,C2:C4) في الجدول؟",
       "What does =XLOOKUP(102,A2:A4,C2:C4) return for the table?"
@@ -2123,7 +2177,7 @@
     },
     {
      "fn": "XLOOKUP",
-     "l": 47,
+     "l": 53,
      "q": [
       "ما نتيجة =XLOOKUP(104,A2:A4,C2:C4,\"Not found\") في الجدول؟",
       "What does =XLOOKUP(104,A2:A4,C2:C4,\"Not found\") return for the table?"
@@ -2164,7 +2218,7 @@
     },
     {
      "fn": "XLOOKUP",
-     "l": 47,
+     "l": 53,
      "q": [
       "ما الذي ترجعه XLOOKUP عادة؟",
       "What does XLOOKUP normally return?"
@@ -2195,7 +2249,7 @@
     },
     {
      "fn": "VLOOKUP",
-     "l": 48,
+     "l": 54,
      "q": [
       "ما نتيجة =VLOOKUP(102,A2:C4,2,FALSE) في الجدول؟",
       "What does =VLOOKUP(102,A2:C4,2,FALSE) return for the table?"
@@ -2236,7 +2290,7 @@
     },
     {
      "fn": "VLOOKUP",
-     "l": 48,
+     "l": 54,
      "q": [
       "في VLOOKUP ما معنى الرقم 3؟",
       "In VLOOKUP what does the number 3 mean?"
@@ -2267,7 +2321,7 @@
     },
     {
      "fn": "VLOOKUP",
-     "l": 48,
+     "l": 54,
      "q": [
       "لماذا نكتب FALSE في نهاية VLOOKUP؟",
       "Why do we type FALSE at the end of VLOOKUP?"
@@ -2298,7 +2352,7 @@
     },
     {
      "fn": "IFNA",
-     "l": 49,
+     "l": 55,
      "q": [
       "ما نتيجة =IFNA(VLOOKUP(999,A2:B4,2,FALSE),\"Not found\") في الجدول؟",
       "What does =IFNA(VLOOKUP(999,A2:B4,2,FALSE),\"Not found\") return for the table?"
@@ -2339,7 +2393,7 @@
     },
     {
      "fn": "IFNA",
-     "l": 49,
+     "l": 55,
      "q": [
       "أي خطأ تخفيه IFNA؟",
       "Which error does IFNA hide?"
@@ -2370,7 +2424,7 @@
     },
     {
      "fn": "IFNA",
-     "l": 49,
+     "l": 55,
      "q": [
       "ما نتيجة =IFNA(10/0,\"x\")؟",
       "What does =IFNA(10/0,\"x\") return?"
@@ -2389,7 +2443,7 @@
     },
     {
      "fn": "FIND",
-     "l": 50,
+     "l": 56,
      "q": [
       "ما نتيجة =FIND(\"@\",\"ali@mail.com\")؟",
       "What does =FIND(\"@\",\"ali@mail.com\") return?"
@@ -2408,7 +2462,7 @@
     },
     {
      "fn": "FIND",
-     "l": 50,
+     "l": 56,
      "q": [
       "ما الفرق بين FIND وSEARCH؟",
       "What is the difference between FIND and SEARCH?"
@@ -2439,7 +2493,7 @@
     },
     {
      "fn": "SUBSTITUTE",
-     "l": 51,
+     "l": 57,
      "q": [
       "ما نتيجة =SUBSTITUTE(\"2026-EG\",\"-\",\"/\")؟",
       "What does =SUBSTITUTE(\"2026-EG\",\"-\",\"/\") return?"
@@ -2458,7 +2512,7 @@
     },
     {
      "fn": "SUBSTITUTE",
-     "l": 51,
+     "l": 57,
      "q": [
       "ما نتيجة =REPLACE(\"EG-2041\",1,2,\"KSA\")؟",
       "What does =REPLACE(\"EG-2041\",1,2,\"KSA\") return?"
@@ -2477,7 +2531,7 @@
     },
     {
      "fn": "DATES",
-     "l": 52,
+     "l": 58,
      "q": [
       "ما نتيجة =YEAR(DATE(2026,3,20))؟",
       "What does =YEAR(DATE(2026,3,20)) return?"
@@ -2496,7 +2550,7 @@
     },
     {
      "fn": "DATES",
-     "l": 52,
+     "l": 58,
      "q": [
       "ما نتيجة =DATEDIF(DATE(2020,1,1),DATE(2026,1,1),\"Y\")؟",
       "What does =DATEDIF(DATE(2020,1,1),DATE(2026,1,1),\"Y\") return?"
@@ -2515,7 +2569,7 @@
     },
     {
      "fn": "DATES",
-     "l": 52,
+     "l": 58,
      "q": [
       "ما نتيجة =EOMONTH(DATE(2026,2,10),0)؟",
       "What does =EOMONTH(DATE(2026,2,10),0) return?"
@@ -2543,6 +2597,413 @@
       "EOMONTH ترجع آخر يوم في الشهر، وفبراير 2026 فيه 28 يومًا",
       "EOMONTH returns the last day of the month, and February 2026 has 28 days"
      ]
+    },
+    {
+     "fn": "AVERAGEIFS",
+     "l": 44,
+     "q": [
+      "ما نتيجة =AVERAGEIFS(C2:C5,A2:A5,\"Cairo\",B2:B5,\"Tea\") في الجدول؟",
+      "What does =AVERAGEIFS(C2:C5,A2:A5,\"Cairo\",B2:B5,\"Tea\") return for the table?"
+     ],
+     "o": [
+      "200",
+      "400",
+      "150",
+      "300"
+     ],
+     "a": 0,
+     "x": [
+      "صفّان فقط يحققان الشرطين معًا، والمتوسط بين قيمتيهما 200",
+      "Only two rows meet both conditions, and the average of their values is 200"
+     ],
+     "d": [
+      [
+       "City",
+       "Item",
+       "Sales"
+      ],
+      [
+       "Cairo",
+       "Tea",
+       100
+      ],
+      [
+       "Cairo",
+       "Cake",
+       200
+      ],
+      [
+       "Giza",
+       "Tea",
+       150
+      ],
+      [
+       "Cairo",
+       "Tea",
+       300
+      ]
+     ]
+    },
+    {
+     "fn": "AVERAGEIFS",
+     "l": 44,
+     "q": [
+      "أين يأتي مدى المتوسط في AVERAGEIFS؟",
+      "Where does the average range go in AVERAGEIFS?"
+     ],
+     "o": [
+      [
+       "في البداية قبل كل الشروط",
+       "At the start, before every condition"
+      ],
+      [
+       "في النهاية بعد كل الشروط",
+       "At the end, after every condition"
+      ],
+      [
+       "بعد أول شرط",
+       "After the first condition"
+      ],
+      [
+       "لا تحتاج إليه الدالة",
+       "The function does not need it"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "تبدأ AVERAGEIFS بمدى المتوسط، بعكس AVERAGEIF التي تنتهي به",
+      "AVERAGEIFS starts with the average range, while AVERAGEIF ends with it"
+     ]
+    },
+    {
+     "fn": "MAXIFS",
+     "l": 45,
+     "q": [
+      "ما نتيجة =MAXIFS(C2:C5,B2:B5,\"Cake\") في الجدول؟",
+      "What does =MAXIFS(C2:C5,B2:B5,\"Cake\") return for the table?"
+     ],
+     "o": [
+      "200",
+      "300",
+      "150",
+      "100"
+     ],
+     "a": 0,
+     "x": [
+      "صف Cake واحد فقط وقيمته 200، أما 300 فهي مبيعات Tea",
+      "There is only one Cake row and its value is 200, while 300 belongs to Tea"
+     ],
+     "d": [
+      [
+       "City",
+       "Item",
+       "Sales"
+      ],
+      [
+       "Cairo",
+       "Tea",
+       100
+      ],
+      [
+       "Cairo",
+       "Cake",
+       200
+      ],
+      [
+       "Giza",
+       "Tea",
+       150
+      ],
+      [
+       "Cairo",
+       "Tea",
+       300
+      ]
+     ]
+    },
+    {
+     "fn": "MAXIFS",
+     "l": 45,
+     "q": [
+      "تريد أعلى درجة في فصل واحد من جدول فيه كل الفصول. أي دالة تناسبك؟",
+      "You want the top score of one class from a table of all classes. Which function fits?"
+     ],
+     "o": [
+      "MAXIFS",
+      "MAX",
+      "COUNTIFS",
+      "SUMIFS"
+     ],
+     "a": 0,
+     "x": [
+      "MAXIFS تنظر إلى صفوف الفصل المطلوب فقط، أما MAX فتنظر إلى الجدول كله",
+      "MAXIFS looks only at the rows of that class, while MAX looks at the whole table"
+     ]
+    },
+    {
+     "fn": "MINIFS",
+     "l": 46,
+     "q": [
+      "ما نتيجة =MINIFS(C2:C5,B2:B5,\"Tea\") في الجدول؟",
+      "What does =MINIFS(C2:C5,B2:B5,\"Tea\") return for the table?"
+     ],
+     "o": [
+      "100",
+      "150",
+      "200",
+      "300"
+     ],
+     "a": 0,
+     "x": [
+      "مبيعات Tea هي 100 و150 و300، وأصغرها 100",
+      "The Tea sales are 100, 150 and 300, and the smallest is 100"
+     ],
+     "d": [
+      [
+       "City",
+       "Item",
+       "Sales"
+      ],
+      [
+       "Cairo",
+       "Tea",
+       100
+      ],
+      [
+       "Cairo",
+       "Cake",
+       200
+      ],
+      [
+       "Giza",
+       "Tea",
+       150
+      ],
+      [
+       "Cairo",
+       "Tea",
+       300
+      ]
+     ]
+    },
+    {
+     "fn": "MINIFS",
+     "l": 46,
+     "q": [
+      "أي معادلة تعطي أصغر رقم في C2:C5 مع تجاهل الأصفار؟",
+      "Which formula gives the smallest number in C2:C5 while skipping zeros?"
+     ],
+     "o": [
+      "=MINIFS(C2:C5,C2:C5,\">0\")",
+      "=MIN(C2:C5)",
+      "=MINIFS(C2:C5,C2:C5,\"0\")",
+      "=MINIFS(C2:C5,C2:C5,\"<0\")"
+     ],
+     "a": 0,
+     "x": [
+      "الشرط \">0\" يستبعد الأصفار قبل البحث عن أصغر رقم",
+      "The condition \">0\" leaves the zeros out before the smallest number is found"
+     ]
+    },
+    {
+     "fn": "STDEV",
+     "l": 50,
+     "q": [
+      "ما نتيجة =STDEV.S(C2:C4) في الجدول؟",
+      "What does =STDEV.S(C2:C4) return for the table?"
+     ],
+     "o": [
+      "9",
+      "1",
+      "10",
+      "18"
+     ],
+     "a": 0,
+     "x": [
+      "المتوسط 10، والرقمان 1 و19 يبعدان عنه 9",
+      "The average is 10, and 1 and 19 are both 9 away from it"
+     ],
+     "d": [
+      [
+       "Day",
+       "North",
+       "South"
+      ],
+      [
+       "Sat",
+       9,
+       1
+      ],
+      [
+       "Sun",
+       10,
+       10
+      ],
+      [
+       "Mon",
+       11,
+       19
+      ]
+     ]
+    },
+    {
+     "fn": "STDEV",
+     "l": 50,
+     "q": [
+      "لديك درجات كل موظفي الشركة بلا استثناء. أي دالة تقيس تباعدها؟",
+      "You have the scores of every employee in the company. Which function measures their spread?"
+     ],
+     "o": [
+      "STDEV.P",
+      "STDEV.S",
+      "MEDIAN",
+      "RANK"
+     ],
+     "a": 0,
+     "x": [
+      "البيانات كاملة وليست عيّنة، فنستخدم النسخة المنتهية بحرف P",
+      "The data is complete, not a sample, so we use the version that ends in P"
+     ]
+    },
+    {
+     "fn": "PERCENTILE",
+     "l": 51,
+     "q": [
+      "ما نتيجة =PERCENTILE.INC(B2:B6,0.5) في الجدول؟",
+      "What does =PERCENTILE.INC(B2:B6,0.5) return for the table?"
+     ],
+     "o": [
+      "6",
+      "5",
+      "8",
+      "0.5"
+     ],
+     "a": 0,
+     "x": [
+      "النسبة 0.5 هي القيمة الوسطى بعد الترتيب",
+      "A share of 0.5 is the middle value once sorted"
+     ],
+     "d": [
+      [
+       "Task",
+       "Hours"
+      ],
+      [
+       "A-1",
+       8
+      ],
+      [
+       "A-2",
+       2
+      ],
+      [
+       "A-3",
+       6
+      ],
+      [
+       "A-4",
+       4
+      ],
+      [
+       "A-5",
+       10
+      ]
+     ]
+    },
+    {
+     "fn": "PERCENTILE",
+     "l": 51,
+     "q": [
+      "تريد الحد الذي يبدأ عنده أعلى 10% من الأرقام في B2:B90. ماذا تكتب؟",
+      "You want the limit where the top 10% of B2:B90 begins. What do you write?"
+     ],
+     "o": [
+      "=PERCENTILE.INC(B2:B90,0.9)",
+      "=PERCENTILE.INC(B2:B90,0.1)",
+      "=PERCENTILE.INC(B2:B90,10)",
+      "=LARGE(B2:B90,0.9)"
+     ],
+     "a": 0,
+     "x": [
+      "أعلى 10% تبدأ بعد 90% من الأرقام",
+      "The top 10% starts after 90% of the numbers"
+     ]
+    },
+    {
+     "fn": "QUARTILE",
+     "l": 52,
+     "q": [
+      "ما نتيجة =QUARTILE.INC(B2:B6,3) في الجدول؟",
+      "What does =QUARTILE.INC(B2:B6,3) return for the table?"
+     ],
+     "o": [
+      "8",
+      "10",
+      "6",
+      "4"
+     ],
+     "a": 0,
+     "x": [
+      "بعد الترتيب، ثلاثة أرباع الأرقام تنتهي عند 8",
+      "Once sorted, three quarters of the numbers end at 8"
+     ],
+     "d": [
+      [
+       "Task",
+       "Hours"
+      ],
+      [
+       "A-1",
+       8
+      ],
+      [
+       "A-2",
+       2
+      ],
+      [
+       "A-3",
+       6
+      ],
+      [
+       "A-4",
+       4
+      ],
+      [
+       "A-5",
+       10
+      ]
+     ]
+    },
+    {
+     "fn": "QUARTILE",
+     "l": 52,
+     "q": [
+      "كيف تحسب مدى النصف الأوسط من الأرقام؟",
+      "How do you work out the width of the middle half of the numbers?"
+     ],
+     "o": [
+      [
+       "الربع الثالث ناقص الربع الأول",
+       "The third quartile minus the first"
+      ],
+      [
+       "أكبر رقم ناقص أصغر رقم",
+       "The largest number minus the smallest"
+      ],
+      [
+       "المتوسط ناقص الربع الأول",
+       "The average minus the first quartile"
+      ],
+      [
+       "الربع الثاني في 2",
+       "The second quartile times 2"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "لا يتأثر هذا المدى بأكبر رقم أو أصغر رقم",
+      "The largest and smallest numbers do not affect this width"
+     ]
     }
    ]
   },
@@ -2553,20 +3014,20 @@
     "ar": "التواريخ والتقارير",
     "en": "Dates & Reports"
    },
-   "size": 17,
+   "size": 24,
    "pass": 0.75,
-   "max_lesson": 71,
-   "after_lesson": 71,
-   "topic_count": 17,
+   "max_lesson": 84,
+   "after_lesson": 84,
+   "topic_count": 24,
    "card": {
-    "after_lesson": 71,
+    "after_lesson": 84,
     "badge": {
      "ar": "اختبار المستوى",
      "en": "Level test"
     },
     "tasks": {
-     "ar": "17 سؤالًا",
-     "en": "17 questions"
+     "ar": "24 سؤالًا",
+     "en": "24 questions"
     },
     "locked": {
      "ar": "خلّص دروس المرحلة الأول",
@@ -2593,7 +3054,7 @@
       "ar": "تنسيق النص",
       "en": "TEXT"
      },
-     "lesson": 54,
+     "lesson": 60,
      "count": 3
     },
     {
@@ -2602,7 +3063,7 @@
       "ar": "أجزاء التاريخ",
       "en": "Date parts"
      },
-     "lesson": 55,
+     "lesson": 61,
      "count": 3
     },
     {
@@ -2611,7 +3072,7 @@
       "ar": "Pivot Table",
       "en": "Pivot table"
      },
-     "lesson": 68,
+     "lesson": 79,
      "count": 2
     },
     {
@@ -2620,7 +3081,7 @@
       "ar": "التنسيق الشرطي",
       "en": "Conditional formatting"
      },
-     "lesson": 69,
+     "lesson": 80,
      "count": 2
     },
     {
@@ -2629,7 +3090,7 @@
       "ar": "التحقق من البيانات",
       "en": "Data validation"
      },
-     "lesson": 70,
+     "lesson": 81,
      "count": 2
     },
     {
@@ -2638,7 +3099,7 @@
       "ar": "أجزاء الوقت",
       "en": "Parts of a time"
      },
-     "lesson": 56,
+     "lesson": 62,
      "count": 2
     },
     {
@@ -2647,7 +3108,7 @@
       "ar": "الوقت الآن وبناء وقت",
       "en": "Now and building a time"
      },
-     "lesson": 57,
+     "lesson": 63,
      "count": 2
     },
     {
@@ -2656,7 +3117,7 @@
       "ar": "نص إلى تاريخ أو وقت",
       "en": "Text to date or time"
      },
-     "lesson": 58,
+     "lesson": 68,
      "count": 2
     },
     {
@@ -2665,7 +3126,7 @@
       "ar": "شهور وأيام",
       "en": "Months and days"
      },
-     "lesson": 59,
+     "lesson": 69,
      "count": 2
     },
     {
@@ -2674,7 +3135,7 @@
       "ar": "رقم الأسبوع",
       "en": "Week number"
      },
-     "lesson": 60,
+     "lesson": 71,
      "count": 2
     },
     {
@@ -2683,7 +3144,7 @@
       "ar": "أيام العمل",
       "en": "Working days"
      },
-     "lesson": 61,
+     "lesson": 72,
      "count": 2
     },
     {
@@ -2692,7 +3153,7 @@
       "ar": "دمج النصوص",
       "en": "Joining texts"
      },
-     "lesson": 62,
+     "lesson": 73,
      "count": 2
     },
     {
@@ -2701,7 +3162,7 @@
       "ar": "نص إلى رقم",
       "en": "Text to number"
      },
-     "lesson": 63,
+     "lesson": 74,
      "count": 2
     },
     {
@@ -2710,7 +3171,7 @@
       "ar": "النص قبل وبعد علامة",
       "en": "Text before and after a delimiter"
      },
-     "lesson": 64,
+     "lesson": 75,
      "count": 2
     },
     {
@@ -2719,7 +3180,7 @@
       "ar": "تكرار ومقارنة",
       "en": "Repeat and compare"
      },
-     "lesson": 65,
+     "lesson": 76,
      "count": 2
     },
     {
@@ -2728,7 +3189,7 @@
       "ar": "أرقام الحروف",
       "en": "Letter codes"
      },
-     "lesson": 66,
+     "lesson": 77,
      "count": 2
     },
     {
@@ -2737,14 +3198,77 @@
       "ar": "تنسيق المبالغ",
       "en": "Money formatting"
      },
+     "lesson": 78,
+     "count": 2
+    },
+    {
+     "key": "SUBTOTAL",
+     "name": {
+      "ar": "حساب الصفوف الظاهرة",
+      "en": "SUBTOTAL"
+     },
+     "lesson": 82,
+     "count": 2
+    },
+    {
+     "key": "MOD",
+     "name": {
+      "ar": "باقي القسمة",
+      "en": "MOD"
+     },
+     "lesson": 64,
+     "count": 2
+    },
+    {
+     "key": "MROUND",
+     "name": {
+      "ar": "أقرب مضاعف",
+      "en": "MROUND"
+     },
+     "lesson": 65,
+     "count": 2
+    },
+    {
+     "key": "CEILING",
+     "name": {
+      "ar": "المضاعف التالي",
+      "en": "CEILING"
+     },
+     "lesson": 66,
+     "count": 2
+    },
+    {
+     "key": "FLOOR",
+     "name": {
+      "ar": "المضاعف السابق",
+      "en": "FLOOR"
+     },
      "lesson": 67,
+     "count": 2
+    },
+    {
+     "key": "YEARFRAC",
+     "name": {
+      "ar": "المدة بالسنوات",
+      "en": "Time in years"
+     },
+     "lesson": 70,
+     "count": 2
+    },
+    {
+     "key": "AGGREGATE",
+     "name": {
+      "ar": "الحساب مع أخطاء",
+      "en": "Totals with errors"
+     },
+     "lesson": 83,
      "count": 2
     }
    ],
    "questions": [
     {
      "fn": "TEXT",
-     "l": 54,
+     "l": 60,
      "q": [
       "ما نتيجة =TEXT(7,\"000\")؟",
       "What does =TEXT(7,\"000\") return?"
@@ -2763,7 +3287,7 @@
     },
     {
      "fn": "TEXT",
-     "l": 54,
+     "l": 60,
      "q": [
       "ما نتيجة =TEXT(0.378,\"0%\")؟",
       "What does =TEXT(0.378,\"0%\") return?"
@@ -2782,7 +3306,7 @@
     },
     {
      "fn": "TEXT",
-     "l": 54,
+     "l": 60,
      "q": [
       "ما نتيجة =TEXT(1234.5,\"#,##0.00\")؟",
       "What does =TEXT(1234.5,\"#,##0.00\") return?"
@@ -2801,7 +3325,7 @@
     },
     {
      "fn": "DATEPART",
-     "l": 55,
+     "l": 61,
      "q": [
       "ما نتيجة =DAY(DATE(2026,3,20))؟",
       "What does =DAY(DATE(2026,3,20)) return?"
@@ -2820,7 +3344,7 @@
     },
     {
      "fn": "DATEPART",
-     "l": 55,
+     "l": 61,
      "q": [
       "ما نتيجة =MONTH(DATE(2026,3,20))؟",
       "What does =MONTH(DATE(2026,3,20)) return?"
@@ -2839,7 +3363,7 @@
     },
     {
      "fn": "DATEPART",
-     "l": 55,
+     "l": 61,
      "q": [
       "ما نتيجة =WEEKDAY(DATE(2026,3,20))؟",
       "What does =WEEKDAY(DATE(2026,3,20)) return?"
@@ -2858,7 +3382,7 @@
     },
     {
      "fn": "PIVOT",
-     "l": 68,
+     "l": 79,
      "q": [
       "ماذا يحدث لو وضعت المنطقة في Rows والمبيعات في Values؟",
       "What happens when you put the region in Rows and the sales in Values?"
@@ -2889,7 +3413,7 @@
     },
     {
      "fn": "PIVOT",
-     "l": 68,
+     "l": 79,
      "q": [
       "كيف تغيّر الحساب من Sum إلى Average في Pivot؟",
       "How do you change the summary from Sum to Average in a Pivot?"
@@ -2920,7 +3444,7 @@
     },
     {
      "fn": "CF",
-     "l": 69,
+     "l": 80,
      "q": [
       "من أين تلوّن الدرجات الأقل من 50 تلقائيًا؟",
       "Where do you colour the scores below 50 automatically?"
@@ -2951,7 +3475,7 @@
     },
     {
      "fn": "CF",
-     "l": 69,
+     "l": 80,
      "q": [
       "غيّرت درجة من 45 إلى 60 بعد تلوين الأقل من 50. ماذا يحدث للون؟",
       "You changed a score from 45 to 60 after colouring the ones below 50. What happens to the colour?"
@@ -2982,7 +3506,7 @@
     },
     {
      "fn": "DV",
-     "l": 70,
+     "l": 81,
      "q": [
       "تريد أن تقبل الخلية أرقامًا من 1 إلى 100 فقط. ماذا تستخدم؟",
       "You want the cell to accept only numbers from 1 to 100. What do you use?"
@@ -3013,7 +3537,7 @@
     },
     {
      "fn": "DV",
-     "l": 70,
+     "l": 81,
      "q": [
       "أي Error Alert يمنع إدخال القيمة الخاطئة؟",
       "Which Error Alert blocks the wrong entry?"
@@ -3044,7 +3568,7 @@
     },
     {
      "fn": "TIME_PARTS",
-     "l": 56,
+     "l": 62,
      "q": [
       "ما نتيجة =MINUTE(\"09:05:00\")؟",
       "What does =MINUTE(\"09:05:00\") return?"
@@ -3063,7 +3587,7 @@
     },
     {
      "fn": "TIME_PARTS",
-     "l": 56,
+     "l": 62,
      "q": [
       "في الوقت 14:35:20، ما نتيجة =SECOND(\"14:35:20\")؟",
       "For the time 14:35:20, what does =SECOND(\"14:35:20\") return?"
@@ -3082,7 +3606,7 @@
     },
     {
      "fn": "NOW_TIME",
-     "l": 57,
+     "l": 63,
      "q": [
       "أي دالة ترجع التاريخ والوقت معًا؟",
       "Which function returns the date and the time together?"
@@ -3113,7 +3637,7 @@
     },
     {
      "fn": "NOW_TIME",
-     "l": 57,
+     "l": 63,
      "q": [
       "ما نتيجة =TIME(17,45,30)؟",
       "What does =TIME(17,45,30) return?"
@@ -3132,7 +3656,7 @@
     },
     {
      "fn": "TEXTTODATE",
-     "l": 58,
+     "l": 68,
      "q": [
       "ما نتيجة =YEAR(DATEVALUE(\"2026-03-20\"))؟",
       "What does =YEAR(DATEVALUE(\"2026-03-20\")) return?"
@@ -3151,7 +3675,7 @@
     },
     {
      "fn": "TEXTTODATE",
-     "l": 58,
+     "l": 68,
      "q": [
       "ما نتيجة =MONTH(DATEVALUE(\"2026-03-20\"))؟",
       "What does =MONTH(DATEVALUE(\"2026-03-20\")) return?"
@@ -3170,7 +3694,7 @@
     },
     {
      "fn": "EDATE_DAYS",
-     "l": 59,
+     "l": 69,
      "q": [
       "ما نتيجة =EDATE(\"2026-01-31\",1)؟",
       "What does =EDATE(\"2026-01-31\",1) return?"
@@ -3189,7 +3713,7 @@
     },
     {
      "fn": "EDATE_DAYS",
-     "l": 59,
+     "l": 69,
      "q": [
       "ما نتيجة =DAYS(\"2026-04-20\",\"2026-03-20\")؟",
       "What does =DAYS(\"2026-04-20\",\"2026-03-20\") return?"
@@ -3208,7 +3732,7 @@
     },
     {
      "fn": "WEEKNUM",
-     "l": 60,
+     "l": 71,
      "q": [
       "ما نتيجة =WEEKNUM(\"2026-01-04\")؟",
       "What does =WEEKNUM(\"2026-01-04\") return?"
@@ -3227,7 +3751,7 @@
     },
     {
      "fn": "WEEKNUM",
-     "l": 60,
+     "l": 71,
      "q": [
       "ما نتيجة =ISOWEEKNUM(\"2026-01-04\")؟",
       "What does =ISOWEEKNUM(\"2026-01-04\") return?"
@@ -3246,7 +3770,7 @@
     },
     {
      "fn": "WORKDAY",
-     "l": 61,
+     "l": 72,
      "q": [
       "ما نتيجة =WORKDAY(\"2026-10-02\",3)؟",
       "What does =WORKDAY(\"2026-10-02\",3) return?"
@@ -3265,7 +3789,7 @@
     },
     {
      "fn": "WORKDAY",
-     "l": 61,
+     "l": 72,
      "q": [
       "ما نتيجة =WORKDAY.INTL(\"2026-10-02\",3,7)؟",
       "What does =WORKDAY.INTL(\"2026-10-02\",3,7) return?"
@@ -3284,7 +3808,7 @@
     },
     {
      "fn": "TEXTJOINCONCAT",
-     "l": 62,
+     "l": 73,
      "q": [
       "في TEXTJOIN، ما معنى TRUE في الوسيط الثاني؟",
       "In TEXTJOIN, what does TRUE mean in the second argument?"
@@ -3315,7 +3839,7 @@
     },
     {
      "fn": "TEXTJOINCONCAT",
-     "l": 62,
+     "l": 73,
      "q": [
       "ما نتيجة =CONCAT(A2,A3) في الجدول؟",
       "What does =CONCAT(A2,A3) return for the table?"
@@ -3345,7 +3869,7 @@
     },
     {
      "fn": "VALUENUMBERVALUE",
-     "l": 63,
+     "l": 74,
      "q": [
       "ما نتيجة =VALUE(\"125.50\")؟",
       "What does =VALUE(\"125.50\") return?"
@@ -3367,7 +3891,7 @@
     },
     {
      "fn": "VALUENUMBERVALUE",
-     "l": 63,
+     "l": 74,
      "q": [
       "أي دالة تحوّل نص إلى رقم؟",
       "Which function turns text into a number?"
@@ -3389,7 +3913,7 @@
     },
     {
      "fn": "TEXTBEFORETEXTAFTER",
-     "l": 64,
+     "l": 75,
      "q": [
       "ما نتيجة =TEXTAFTER(\"a-b-c\",\"-\",2)؟",
       "What does =TEXTAFTER(\"a-b-c\",\"-\",2) return?"
@@ -3420,7 +3944,7 @@
     },
     {
      "fn": "TEXTBEFORETEXTAFTER",
-     "l": 64,
+     "l": 75,
      "q": [
       "أي دالة ترجع النص الذي قبل علامة؟",
       "Which function returns the text before a delimiter?"
@@ -3439,7 +3963,7 @@
     },
     {
      "fn": "REPTEXACT",
-     "l": 65,
+     "l": 76,
      "q": [
       "ما نتيجة =REPT(\"go\",2)؟",
       "What does =REPT(\"go\",2) return?"
@@ -3458,7 +3982,7 @@
     },
     {
      "fn": "REPTEXACT",
-     "l": 65,
+     "l": 76,
      "q": [
       "ما نتيجة =EXACT(\"Excel\",\"excel\")؟",
       "What does =EXACT(\"Excel\",\"excel\") return?"
@@ -3477,7 +4001,7 @@
     },
     {
      "fn": "CHARCODE",
-     "l": 66,
+     "l": 77,
      "q": [
       "ما نتيجة =CHAR(67)؟",
       "What does =CHAR(67) return?"
@@ -3496,7 +4020,7 @@
     },
     {
      "fn": "CHARCODE",
-     "l": 66,
+     "l": 77,
      "q": [
       "ما نتيجة =CODE(\"B\")؟",
       "What does =CODE(\"B\") return?"
@@ -3515,7 +4039,7 @@
     },
     {
      "fn": "DOLLARFIXED",
-     "l": 67,
+     "l": 78,
      "q": [
       "ما نتيجة =DOLLAR(980,0)؟",
       "What does =DOLLAR(980,0) return?"
@@ -3546,7 +4070,7 @@
     },
     {
      "fn": "DOLLARFIXED",
-     "l": 67,
+     "l": 78,
      "q": [
       "ما نتيجة =FIXED(1234.5,2,TRUE)؟",
       "What does =FIXED(1234.5,2,TRUE) return?"
@@ -3574,6 +4098,423 @@
       "الوسيط الثالث شال فاصلة الآلاف، فالناتج 1234.50",
       "The third argument removed the thousands separator, so the result is 1234.50"
      ]
+    },
+    {
+     "fn": "SUBTOTAL",
+     "l": 82,
+     "q": [
+      "ما الذي يميّز =SUBTOTAL(9,C2:C20) عن =SUM(C2:C20)؟",
+      "What sets =SUBTOTAL(9,C2:C20) apart from =SUM(C2:C20)?"
+     ],
+     "o": [
+      [
+       "تجمع الصفوف الظاهرة فقط بعد الفلتر",
+       "It adds only the rows visible after a filter"
+      ],
+      [
+       "تجمع أول تسع خلايا",
+       "It adds the first nine cells"
+      ],
+      [
+       "تضيف 9 إلى المجموع",
+       "It adds 9 to the total"
+      ],
+      [
+       "تحسب المتوسط",
+       "It calculates the average"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "الرقم 9 يعني الجمع، وSUBTOTAL تتجاهل الصفوف التي أخفاها الفلتر",
+      "The number 9 means sum, and SUBTOTAL skips rows hidden by the filter"
+     ]
+    },
+    {
+     "fn": "SUBTOTAL",
+     "l": 82,
+     "q": [
+      "أي معادلة تعطي متوسط الصفوف الظاهرة في C2:C20؟",
+      "Which formula gives the average of the visible rows in C2:C20?"
+     ],
+     "o": [
+      "=SUBTOTAL(1,C2:C20)",
+      "=SUBTOTAL(9,C2:C20)",
+      "=SUBTOTAL(4,C2:C20)",
+      "=AVERAGE(C2:C20)"
+     ],
+     "a": 0,
+     "x": [
+      "الرقم 1 داخل SUBTOTAL يعني المتوسط، أما AVERAGE فتحسب الصفوف المخفية أيضًا",
+      "The number 1 inside SUBTOTAL means average, while AVERAGE counts hidden rows too"
+     ]
+    },
+    {
+     "fn": "MOD",
+     "l": 64,
+     "q": [
+      "ما نتيجة =MOD(B3,C3) في الجدول؟",
+      "What does =MOD(B3,C3) return for the table?"
+     ],
+     "o": [
+      "0",
+      "5",
+      "12",
+      "1"
+     ],
+     "a": 0,
+     "x": [
+      "الكمية تملأ العلب تمامًا، فلا يبقى شيء",
+      "The quantity fills the boxes exactly, so nothing is left"
+     ],
+     "d": [
+      [
+       "Item",
+       "Qty",
+       "Box"
+      ],
+      [
+       "Cups",
+       38,
+       8
+      ],
+      [
+       "Pens",
+       60,
+       12
+      ],
+      [
+       "Bags",
+       21,
+       5
+      ]
+     ]
+    },
+    {
+     "fn": "MOD",
+     "l": 64,
+     "q": [
+      "أي معادلة تختبر أن الرقم في A2 زوجي؟",
+      "Which formula tests that the number in A2 is even?"
+     ],
+     "o": [
+      "=MOD(A2,2)=0",
+      "=MOD(2,A2)=0",
+      "=MOD(A2,2)=1",
+      "=A2/2=0"
+     ],
+     "a": 0,
+     "x": [
+      "الرقم الزوجي لا يترك باقيًا عند القسمة على 2",
+      "An even number leaves nothing when divided by 2"
+     ]
+    },
+    {
+     "fn": "MROUND",
+     "l": 65,
+     "q": [
+      "ما نتيجة =MROUND(B2,10) في الجدول؟",
+      "What does =MROUND(B2,10) return for the table?"
+     ],
+     "o": [
+      "40",
+      "30",
+      "38",
+      "50"
+     ],
+     "a": 0,
+     "x": [
+      "الرقم 38 أقرب إلى 40 منه إلى 30",
+      "38 is closer to 40 than to 30"
+     ],
+     "d": [
+      [
+       "Item",
+       "Qty",
+       "Box"
+      ],
+      [
+       "Cups",
+       38,
+       8
+      ],
+      [
+       "Pens",
+       60,
+       12
+      ],
+      [
+       "Bags",
+       21,
+       5
+      ]
+     ]
+    },
+    {
+     "fn": "MROUND",
+     "l": 65,
+     "q": [
+      "تريد تقريب المدة في B2 إلى أقرب 5 دقائق مكتوبة كرقم. ماذا تكتب؟",
+      "You want the minutes in B2, stored as a number, rounded to the nearest 5. What do you write?"
+     ],
+     "o": [
+      "=MROUND(B2,5)",
+      "=ROUND(B2,5)",
+      "=MOD(B2,5)",
+      "=ROUNDUP(B2,5)"
+     ],
+     "a": 0,
+     "x": [
+      "MROUND تقرّب إلى مضاعف، أما ROUND فالرقم 5 فيها يعني خمس خانات عشرية",
+      "MROUND rounds to a multiple, while in ROUND the 5 means five decimal places"
+     ]
+    },
+    {
+     "fn": "CEILING",
+     "l": 66,
+     "q": [
+      "ما نتيجة =CEILING(B4/C4,1) في الجدول؟",
+      "What does =CEILING(B4/C4,1) return for the table?"
+     ],
+     "o": [
+      "5",
+      "4",
+      "4.2",
+      "25"
+     ],
+     "a": 0,
+     "x": [
+      "أربع علب لا تكفي كل الحقائب، فاحتجنا إلى علبة خامسة",
+      "Four boxes do not hold every bag, so a fifth one is needed"
+     ],
+     "d": [
+      [
+       "Item",
+       "Qty",
+       "Box"
+      ],
+      [
+       "Cups",
+       38,
+       8
+      ],
+      [
+       "Pens",
+       60,
+       12
+      ],
+      [
+       "Bags",
+       21,
+       5
+      ]
+     ]
+    },
+    {
+     "fn": "CEILING",
+     "l": 66,
+     "q": [
+      "ما نتيجة =CEILING(20,10)؟",
+      "What does =CEILING(20,10) return?"
+     ],
+     "o": [
+      "20",
+      "30",
+      "10",
+      "0"
+     ],
+     "a": 0,
+     "x": [
+      "الرقم مضاعف أصلًا، فلا تصعد الدالة إلى المضاعف التالي",
+      "The number is already a multiple, so the function does not move up"
+     ]
+    },
+    {
+     "fn": "FLOOR",
+     "l": 67,
+     "q": [
+      "ما نتيجة =FLOOR(B2/C2,1) في الجدول؟",
+      "What does =FLOOR(B2/C2,1) return for the table?"
+     ],
+     "o": [
+      "4",
+      "5",
+      "4.75",
+      "32"
+     ],
+     "a": 0,
+     "x": [
+      "نحسب العلب التي امتلأت فقط، والعلبة الخامسة لم تكتمل",
+      "Only full boxes count, and the fifth one is not full"
+     ],
+     "d": [
+      [
+       "Item",
+       "Qty",
+       "Box"
+      ],
+      [
+       "Cups",
+       38,
+       8
+      ],
+      [
+       "Pens",
+       60,
+       12
+      ],
+      [
+       "Bags",
+       21,
+       5
+      ]
+     ]
+    },
+    {
+     "fn": "FLOOR",
+     "l": 67,
+     "q": [
+      "أي دالة تنزل بالرقم إلى المضاعف السابق دائمًا؟",
+      "Which function always moves a number down to the previous multiple?"
+     ],
+     "o": [
+      "FLOOR",
+      "CEILING",
+      "MROUND",
+      "MOD"
+     ],
+     "a": 0,
+     "x": [
+      "FLOOR تنزل دائمًا، وCEILING تصعد دائمًا، وMROUND تختار الأقرب",
+      "FLOOR always goes down, CEILING always goes up and MROUND picks the nearest"
+     ]
+    },
+    {
+     "fn": "YEARFRAC",
+     "l": 70,
+     "q": [
+      "ما نتيجة =YEARFRAC(B2,C2) في الجدول؟",
+      "What does =YEARFRAC(B2,C2) return for the table?"
+     ],
+     "o": [
+      "2.25",
+      "2.3",
+      "2",
+      "27"
+     ],
+     "a": 0,
+     "x": [
+      "المدة سنتان وثلاثة شهور، وثلاثة شهور هي ربع سنة",
+      "The period is two years and three months, and three months is a quarter of a year"
+     ],
+     "d": [
+      [
+       "Name",
+       "Start",
+       "End"
+      ],
+      [
+       "Laila",
+       "2024-03-01",
+       "2026-06-01"
+      ],
+      [
+       "Karim",
+       "2025-10-01",
+       "2026-04-01"
+      ]
+     ]
+    },
+    {
+     "fn": "YEARFRAC",
+     "l": 70,
+     "q": [
+      "أي معادلة تعطي العمر بالسنوات المكتملة من تاريخ الميلاد في B2؟",
+      "Which formula gives an age in full years from the birth date in B2?"
+     ],
+     "o": [
+      "=ROUNDDOWN(YEARFRAC(B2,TODAY(),1),0)",
+      "=ROUND(YEARFRAC(B2,TODAY(),1),0)",
+      "=YEARFRAC(B2,TODAY(),1)",
+      "=DAYS(TODAY(),B2)"
+     ],
+     "a": 0,
+     "x": [
+      "ROUNDDOWN تحذف الكسر، أما ROUND فقد تزيد سنة لم تكتمل",
+      "ROUNDDOWN drops the fraction, while ROUND can add a year that is not complete"
+     ]
+    },
+    {
+     "fn": "AGGREGATE",
+     "l": 83,
+     "q": [
+      "ما نتيجة =AGGREGATE(9,6,B2:B5) في الجدول؟",
+      "What does =AGGREGATE(9,6,B2:B5) return for the table?"
+     ],
+     "o": [
+      "24",
+      "#N/A",
+      "0",
+      "8"
+     ],
+     "a": 0,
+     "x": [
+      "الرقم 6 يتجاهل الخطأ، والرقم 9 يجمع 12 و7 و5",
+      "The 6 skips the error and the 9 adds 12, 7 and 5"
+     ],
+     "d": [
+      [
+       "City",
+       "Orders"
+      ],
+      [
+       "Cairo",
+       12
+      ],
+      [
+       "Giza",
+       "#N/A"
+      ],
+      [
+       "Tanta",
+       7
+      ],
+      [
+       "Aswan",
+       5
+      ]
+     ]
+    },
+    {
+     "fn": "AGGREGATE",
+     "l": 83,
+     "q": [
+      "ما وظيفة الرقم 6 في =AGGREGATE(1,6,B2:B90)؟",
+      "What does the 6 do in =AGGREGATE(1,6,B2:B90)?"
+     ],
+     "o": [
+      [
+       "يتجاهل الخلايا التي فيها أخطاء",
+       "It skips the cells that contain errors"
+      ],
+      [
+       "يحسب أول ستة صفوف",
+       "It calculates the first six rows"
+      ],
+      [
+       "يقرّب الناتج إلى ستة أرقام",
+       "It rounds the result to six digits"
+      ],
+      [
+       "يختار عملية الجمع",
+       "It picks the sum operation"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "الوسيط الأول يحدد العملية، والثاني يحدد ما تتجاهله الدالة",
+      "The first argument sets the operation and the second sets what to skip"
+     ]
     }
    ]
   },
@@ -3584,20 +4525,20 @@
     "ar": "معادلات ذكية",
     "en": "Smart Formulas"
    },
-   "size": 20,
+   "size": 25,
    "pass": 0.75,
-   "max_lesson": 89,
-   "after_lesson": 89,
-   "topic_count": 20,
+   "max_lesson": 107,
+   "after_lesson": 107,
+   "topic_count": 25,
    "card": {
-    "after_lesson": 89,
+    "after_lesson": 107,
     "badge": {
      "ar": "اختبار المستوى",
      "en": "Level test"
     },
     "tasks": {
-     "ar": "20 سؤالًا",
-     "en": "20 questions"
+     "ar": "25 سؤالًا",
+     "en": "25 questions"
     },
     "locked": {
      "ar": "خلّص دروس المرحلة الأول",
@@ -3624,7 +4565,7 @@
       "ar": "Charts",
       "en": "Charts"
      },
-     "lesson": 72,
+     "lesson": 85,
      "count": 2
     },
     {
@@ -3633,7 +4574,7 @@
       "ar": "بحث أفقي",
       "en": "Horizontal lookup"
      },
-     "lesson": 73,
+     "lesson": 86,
      "count": 2
     },
     {
@@ -3642,7 +4583,7 @@
       "ar": "قلب الجدول",
       "en": "Flipping a table"
      },
-     "lesson": 74,
+     "lesson": 87,
      "count": 2
     },
     {
@@ -3651,7 +4592,7 @@
       "ar": "دمج جداول",
       "en": "Joining tables"
      },
-     "lesson": 75,
+     "lesson": 88,
      "count": 2
     },
     {
@@ -3660,7 +4601,7 @@
       "ar": "اختيار قيمة وعنوان",
       "en": "Picking a value and an address"
      },
-     "lesson": 76,
+     "lesson": 89,
      "count": 2
     },
     {
@@ -3669,7 +4610,7 @@
       "ar": "نص المعادلة",
       "en": "The formula text"
      },
-     "lesson": 77,
+     "lesson": 90,
      "count": 2
     },
     {
@@ -3678,7 +4619,7 @@
       "ar": "التصفية",
       "en": "FILTER"
      },
-     "lesson": 78,
+     "lesson": 91,
      "count": 3
     },
     {
@@ -3687,7 +4628,7 @@
       "ar": "الترتيب",
       "en": "SORT"
      },
-     "lesson": 79,
+     "lesson": 92,
      "count": 3
     },
     {
@@ -3696,7 +4637,7 @@
       "ar": "القيم الفريدة",
       "en": "UNIQUE"
      },
-     "lesson": 80,
+     "lesson": 93,
      "count": 3
     },
     {
@@ -3705,7 +4646,7 @@
       "ar": "دمج الدوال",
       "en": "Combining functions"
      },
-     "lesson": 81,
+     "lesson": 95,
      "count": 3
     },
     {
@@ -3714,7 +4655,7 @@
       "ar": "الضرب الشرطي",
       "en": "SUMPRODUCT"
      },
-     "lesson": 81,
+     "lesson": 95,
      "count": 3
     },
     {
@@ -3723,7 +4664,7 @@
       "ar": "الشروط المتعددة",
       "en": "IFS"
      },
-     "lesson": 82,
+     "lesson": 96,
      "count": 3
     },
     {
@@ -3732,7 +4673,7 @@
       "ar": "التبديل بين الحالات",
       "en": "SWITCH"
      },
-     "lesson": 82,
+     "lesson": 96,
      "count": 3
     },
     {
@@ -3741,7 +4682,7 @@
       "ar": "موضع القيمة",
       "en": "MATCH"
      },
-     "lesson": 83,
+     "lesson": 97,
      "count": 3
     },
     {
@@ -3750,7 +4691,7 @@
       "ar": "القيمة بالموقع",
       "en": "INDEX"
      },
-     "lesson": 83,
+     "lesson": 97,
      "count": 3
     },
     {
@@ -3759,7 +4700,7 @@
       "ar": "البحث بمعيارين",
       "en": "Lookup with two keys"
      },
-     "lesson": 84,
+     "lesson": 98,
      "count": 3
     },
     {
@@ -3768,7 +4709,7 @@
       "ar": "تسمية القيم",
       "en": "LET"
      },
-     "lesson": 85,
+     "lesson": 103,
      "count": 3
     },
     {
@@ -3777,7 +4718,7 @@
       "ar": "الدوال المخصصة",
       "en": "LAMBDA"
      },
-     "lesson": 86,
+     "lesson": 104,
      "count": 3
     },
     {
@@ -3786,7 +4727,7 @@
       "ar": "الدوال المتطايرة",
       "en": "Volatile functions"
      },
-     "lesson": 87,
+     "lesson": 105,
      "count": 3
     },
     {
@@ -3795,14 +4736,59 @@
       "ar": "مخططات متقدمة",
       "en": "Advanced charts"
      },
-     "lesson": 88,
+     "lesson": 106,
      "count": 3
+    },
+    {
+     "key": "PMT",
+     "name": {
+      "ar": "قسط القرض",
+      "en": "Loan instalment"
+     },
+     "lesson": 99,
+     "count": 2
+    },
+    {
+     "key": "FV",
+     "name": {
+      "ar": "قيمة الادخار",
+      "en": "Savings value"
+     },
+     "lesson": 100,
+     "count": 2
+    },
+    {
+     "key": "NPV",
+     "name": {
+      "ar": "القيمة الحالية",
+      "en": "Present value"
+     },
+     "lesson": 101,
+     "count": 2
+    },
+    {
+     "key": "IRR",
+     "name": {
+      "ar": "نسبة العائد",
+      "en": "Rate of return"
+     },
+     "lesson": 102,
+     "count": 2
+    },
+    {
+     "key": "SEQUENCE",
+     "name": {
+      "ar": "أرقام متتالية",
+      "en": "Runs of numbers"
+     },
+     "lesson": 94,
+     "count": 2
     }
    ],
    "questions": [
     {
      "fn": "CHARTS",
-     "l": 72,
+     "l": 85,
      "q": [
       "مبيعات شهرية مقسومة إلى إنترنت ومحل. أي مخطط يوضح الجزء والكل؟",
       "Monthly sales split into online and shop. Which chart shows parts of a whole?"
@@ -3833,7 +4819,7 @@
     },
     {
      "fn": "CHARTS",
-     "l": 72,
+     "l": 85,
      "q": [
       "تريد المبيعات بمبلغ ونسبة النمو في مخطط واحد. أي مخطط؟",
       "You want sales amounts and growth percentage in one chart. Which chart?"
@@ -3864,7 +4850,7 @@
     },
     {
      "fn": "HLOOKUPLOOKUP",
-     "l": 73,
+     "l": 86,
      "q": [
       "ما نتيجة =LOOKUP(105,B2:B5,C2:C5) في الجدول؟",
       "What does =LOOKUP(105,B2:B5,C2:C5) return for the table?"
@@ -3910,7 +4896,7 @@
     },
     {
      "fn": "HLOOKUPLOOKUP",
-     "l": 73,
+     "l": 86,
      "q": [
       "أي دالة تبحث في أول صف من الجدول؟",
       "Which function looks in the first row of the table?"
@@ -3929,7 +4915,7 @@
     },
     {
      "fn": "TRANSPOSE",
-     "l": 74,
+     "l": 87,
      "q": [
       "ما نتيجة =TRANSPOSE(A1:A3) في الجدول؟",
       "What does =TRANSPOSE(A1:A3) return for the table?"
@@ -3971,7 +4957,7 @@
     },
     {
      "fn": "TRANSPOSE",
-     "l": 74,
+     "l": 87,
      "q": [
       "TRANSPOSE تعمل ما؟",
       "What does TRANSPOSE do?"
@@ -4002,7 +4988,7 @@
     },
     {
      "fn": "HSTACKVSTACK",
-     "l": 75,
+     "l": 88,
      "q": [
       "كم صفًّا يرجع =VSTACK(A1:B2,C1:C2) في الجدول؟",
       "How many rows does =VSTACK(A1:B2,C1:C2) return for the table?"
@@ -4033,7 +5019,7 @@
     },
     {
      "fn": "HSTACKVSTACK",
-     "l": 75,
+     "l": 88,
      "q": [
       "HSTACK تلصق الجداول في ما؟",
       "Where does HSTACK glue the tables?"
@@ -4064,7 +5050,7 @@
     },
     {
      "fn": "CHOOSEADDRESS",
-     "l": 76,
+     "l": 89,
      "q": [
       "ما نتيجة =ADDRESS(1,1)؟",
       "What does =ADDRESS(1,1) return?"
@@ -4083,7 +5069,7 @@
     },
     {
      "fn": "CHOOSEADDRESS",
-     "l": 76,
+     "l": 89,
      "q": [
       "CHOOSE تأخذ رقم العنصر منين؟",
       "Where does CHOOSE take the item number from?"
@@ -4114,7 +5100,7 @@
     },
     {
      "fn": "FORMULATEXT",
-     "l": 77,
+     "l": 90,
      "q": [
       "ما نتيجة =FORMULATEXT(A2) في الجدول؟",
       "What does =FORMULATEXT(A2) return for the table?"
@@ -4144,7 +5130,7 @@
     },
     {
      "fn": "FORMULATEXT",
-     "l": 77,
+     "l": 90,
      "q": [
       "ما الفرق بين FORMULATEXT و VALUE؟",
       "What is the difference between FORMULATEXT and VALUE?"
@@ -4175,7 +5161,7 @@
     },
     {
      "fn": "FILTER",
-     "l": 78,
+     "l": 91,
      "q": [
       "ما نتيجة =FILTER(A2:C6,C2:C6>120) في الجدول؟",
       "What does =FILTER(A2:C6,C2:C6>120) return for the table?"
@@ -4238,7 +5224,7 @@
     },
     {
      "fn": "FILTER",
-     "l": 78,
+     "l": 91,
      "q": [
       "ما نتيجة =FILTER(A2:C6,C2:C6>500) بلا وسيط ثالث في الجدول؟",
       "What does =FILTER(A2:C6,C2:C6>500) return, with no third argument, for the table?"
@@ -4292,7 +5278,7 @@
     },
     {
      "fn": "FILTER",
-     "l": 78,
+     "l": 91,
      "q": [
       "ماذا تعني Spill في نتائج FILTER؟",
       "What does Spill mean in FILTER results?"
@@ -4323,7 +5309,7 @@
     },
     {
      "fn": "SORT",
-     "l": 79,
+     "l": 92,
      "q": [
       "ما نتيجة =SORT(A2:C6,3,-1) في الجدول؟",
       "What does =SORT(A2:C6,3,-1) return for the table?"
@@ -4386,7 +5372,7 @@
     },
     {
      "fn": "SORT",
-     "l": 79,
+     "l": 92,
      "q": [
       "هل يتغيّر الجدول الأصلي عند استخدام SORT؟",
       "Does the original table change when you use SORT?"
@@ -4417,7 +5403,7 @@
     },
     {
      "fn": "SORT",
-     "l": 79,
+     "l": 92,
      "q": [
       "ما نتيجة =SORT(A2:A6) بلا وسائط أخرى في الجدول؟",
       "What does =SORT(A2:A6) return, with no other arguments, for the table?"
@@ -4480,7 +5466,7 @@
     },
     {
      "fn": "UNIQUE",
-     "l": 80,
+     "l": 93,
      "q": [
       "كم قيمة ترجع =UNIQUE(B2:B6) في الجدول؟",
       "How many values does =UNIQUE(B2:B6) return for the table?"
@@ -4543,7 +5529,7 @@
     },
     {
      "fn": "UNIQUE",
-     "l": 80,
+     "l": 93,
      "q": [
       "ما نتيجة =SORT(UNIQUE(B2:B6)) في الجدول؟",
       "What does =SORT(UNIQUE(B2:B6)) return for the table?"
@@ -4606,7 +5592,7 @@
     },
     {
      "fn": "UNIQUE",
-     "l": 80,
+     "l": 93,
      "q": [
       "ماذا تفعل UNIQUE على عمودين معًا؟",
       "What does UNIQUE do on two columns together?"
@@ -4637,7 +5623,7 @@
     },
     {
      "fn": "COMBINE",
-     "l": 81,
+     "l": 95,
      "q": [
       "ما نتيجة =COUNTA(UNIQUE(A2:A6)) في الجدول؟",
       "What does =COUNTA(UNIQUE(A2:A6)) return for the table?"
@@ -4688,7 +5674,7 @@
     },
     {
      "fn": "COMBINE",
-     "l": 81,
+     "l": 95,
      "q": [
       "ما نتيجة =SUM(FILTER(C2:C6,B2:B6=\"Cairo\")) في الجدول؟",
       "What does =SUM(FILTER(C2:C6,B2:B6=\"Cairo\")) return for the table?"
@@ -4739,7 +5725,7 @@
     },
     {
      "fn": "COMBINE",
-     "l": 81,
+     "l": 95,
      "q": [
       "ما نتيجة =SORT(FILTER(A2:C6,B2:B6=\"Cairo\"),3,-1) في الجدول؟",
       "What does =SORT(FILTER(A2:C6,B2:B6=\"Cairo\"),3,-1) return for the table?"
@@ -4802,7 +5788,7 @@
     },
     {
      "fn": "SUMPRODUCT",
-     "l": 81,
+     "l": 95,
      "q": [
       "ما نتيجة =SUMPRODUCT((B2:B6=\"Cairo\")*C2:C6) في الجدول؟",
       "What does =SUMPRODUCT((B2:B6=\"Cairo\")*C2:C6) return for the table?"
@@ -4853,7 +5839,7 @@
     },
     {
      "fn": "SUMPRODUCT",
-     "l": 81,
+     "l": 95,
      "q": [
       "ماذا يعطي الشرط (B2:B6=\"Cairo\") داخل SUMPRODUCT في الجدول؟",
       "What does the condition (B2:B6=\"Cairo\") give inside SUMPRODUCT for the table?"
@@ -4916,7 +5902,7 @@
     },
     {
      "fn": "SUMPRODUCT",
-     "l": 81,
+     "l": 95,
      "q": [
       "ما نتيجة =SUMPRODUCT(C2:C6) في الجدول؟",
       "What does =SUMPRODUCT(C2:C6) return for the table?"
@@ -4967,7 +5953,7 @@
     },
     {
      "fn": "IFS",
-     "l": 82,
+     "l": 96,
      "q": [
       "ما نتيجة =IFS(95>=90,\"A\",95>=75,\"B\",TRUE,\"C\")؟",
       "What does =IFS(95>=90,\"A\",95>=75,\"B\",TRUE,\"C\") return?"
@@ -4986,7 +5972,7 @@
     },
     {
      "fn": "IFS",
-     "l": 82,
+     "l": 96,
      "q": [
       "ما نتيجة =IFS(70>=90,\"A\",70>=75,\"B\",TRUE,\"C\")؟",
       "What does =IFS(70>=90,\"A\",70>=75,\"B\",TRUE,\"C\") return?"
@@ -5005,7 +5991,7 @@
     },
     {
      "fn": "IFS",
-     "l": 82,
+     "l": 96,
      "q": [
       "لماذا نضع TRUE كآخر شرط في IFS؟",
       "Why do we put TRUE as the last condition in IFS?"
@@ -5036,7 +6022,7 @@
     },
     {
      "fn": "SWITCH",
-     "l": 82,
+     "l": 96,
      "q": [
       "ما نتيجة =SWITCH(\"SA\",\"EG\",\"Egypt\",\"SA\",\"Saudi\",\"Other\")؟",
       "What does =SWITCH(\"SA\",\"EG\",\"Egypt\",\"SA\",\"Saudi\",\"Other\") return?"
@@ -5055,7 +6041,7 @@
     },
     {
      "fn": "SWITCH",
-     "l": 82,
+     "l": 96,
      "q": [
       "ما نتيجة =SWITCH(\"XX\",\"EG\",\"Egypt\",\"SA\",\"Saudi\",\"Other\")؟",
       "What does =SWITCH(\"XX\",\"EG\",\"Egypt\",\"SA\",\"Saudi\",\"Other\") return?"
@@ -5074,7 +6060,7 @@
     },
     {
      "fn": "SWITCH",
-     "l": 82,
+     "l": 96,
      "q": [
       "متى تختار SWITCH بدل IFS؟",
       "When would you choose SWITCH instead of IFS?"
@@ -5105,7 +6091,7 @@
     },
     {
      "fn": "MATCH",
-     "l": 83,
+     "l": 97,
      "q": [
       "ما نتيجة =MATCH(102,{101,102,103},0)؟",
       "What does =MATCH(102,{101,102,103},0) return?"
@@ -5124,7 +6110,7 @@
     },
     {
      "fn": "MATCH",
-     "l": 83,
+     "l": 97,
      "q": [
       "ما نتيجة =MATCH(\"Juice\",A2:A6,0) في الجدول؟",
       "What does =MATCH(\"Juice\",A2:A6,0) return for the table?"
@@ -5175,7 +6161,7 @@
     },
     {
      "fn": "MATCH",
-     "l": 83,
+     "l": 97,
      "q": [
       "ماذا يعني الوسيط 0 في MATCH؟",
       "What does the argument 0 mean in MATCH?"
@@ -5206,7 +6192,7 @@
     },
     {
      "fn": "INDEX",
-     "l": 83,
+     "l": 97,
      "q": [
       "ما نتيجة =INDEX({10,50,80},2)؟",
       "What does =INDEX({10,50,80},2) return?"
@@ -5225,7 +6211,7 @@
     },
     {
      "fn": "INDEX",
-     "l": 83,
+     "l": 97,
      "q": [
       "ما نتيجة =INDEX(A2:A4,MATCH(102,B2:B4,0)) في الجدول؟",
       "What does =INDEX(A2:A4,MATCH(102,B2:B4,0)) return for the table?"
@@ -5262,7 +6248,7 @@
     },
     {
      "fn": "INDEX",
-     "l": 83,
+     "l": 97,
      "q": [
       "ما نتيجة =INDEX(C2:C6,3) في الجدول؟",
       "What does =INDEX(C2:C6,3) return for the table?"
@@ -5313,7 +6299,7 @@
     },
     {
      "fn": "TWOKEY",
-     "l": 84,
+     "l": 98,
      "q": [
       "ما نتيجة =INDEX(C2:C4,MATCH(\"Tea\"&\"Giza\",A2:A4&B2:B4,0)) في الجدول؟",
       "What does =INDEX(C2:C4,MATCH(\"Tea\"&\"Giza\",A2:A4&B2:B4,0)) return for the table?"
@@ -5354,7 +6340,7 @@
     },
     {
      "fn": "TWOKEY",
-     "l": 84,
+     "l": 98,
      "q": [
       "ما نتيجة =INDEX(C2:C4,MATCH(\"Cake\"&\"Giza\",A2:A4&B2:B4,0)) في الجدول؟",
       "What does =INDEX(C2:C4,MATCH(\"Cake\"&\"Giza\",A2:A4&B2:B4,0)) return for the table?"
@@ -5395,7 +6381,7 @@
     },
     {
      "fn": "TWOKEY",
-     "l": 84,
+     "l": 98,
      "q": [
       "لماذا ندمج الشرطين بعلامة & بدل جمعهما بعلامة +؟",
       "Why do we join the two conditions with & instead of adding them with +?"
@@ -5426,7 +6412,7 @@
     },
     {
      "fn": "LET",
-     "l": 85,
+     "l": 103,
      "q": [
       "ما نتيجة =LET(total,A2*B2,total*1.14) في الجدول؟",
       "What does =LET(total,A2*B2,total*1.14) return for the table?"
@@ -5455,7 +6441,7 @@
     },
     {
      "fn": "LET",
-     "l": 85,
+     "l": 103,
      "q": [
       "ما نتيجة =LET(t,SUM(C2:C6),t/5) في الجدول؟",
       "What does =LET(t,SUM(C2:C6),t/5) return for the table?"
@@ -5506,7 +6492,7 @@
     },
     {
      "fn": "LET",
-     "l": 85,
+     "l": 103,
      "q": [
       "ما فائدة LET؟",
       "What is LET useful for?"
@@ -5537,7 +6523,7 @@
     },
     {
      "fn": "LAMBDA",
-     "l": 86,
+     "l": 104,
      "q": [
       "ما نتيجة =LAMBDA(x,x*x)(5)؟",
       "What does =LAMBDA(x,x*x)(5) return?"
@@ -5556,7 +6542,7 @@
     },
     {
      "fn": "LAMBDA",
-     "l": 86,
+     "l": 104,
      "q": [
       "ما نتيجة =LAMBDA(a,b,a+b)(3,4)؟",
       "What does =LAMBDA(a,b,a+b)(3,4) return?"
@@ -5575,7 +6561,7 @@
     },
     {
      "fn": "LAMBDA",
-     "l": 86,
+     "l": 104,
      "q": [
       "فيمَ تُستخدم LAMBDA؟",
       "What is LAMBDA used for?"
@@ -5606,7 +6592,7 @@
     },
     {
      "fn": "VOLATILE",
-     "l": 87,
+     "l": 105,
      "q": [
       "أي دالة متطايرة تعيد الحساب مع كل تغيير؟",
       "Which volatile function recalculates on every change?"
@@ -5625,7 +6611,7 @@
     },
     {
      "fn": "VOLATILE",
-     "l": 87,
+     "l": 105,
      "q": [
       "ما البديل غير المتطاير لدالة OFFSET في كثير من الحالات؟",
       "What is the non-volatile alternative to OFFSET in many cases?"
@@ -5644,7 +6630,7 @@
     },
     {
      "fn": "VOLATILE",
-     "l": 87,
+     "l": 105,
      "q": [
       "أي مجموعة كلها دوال متطايرة؟",
       "Which group is entirely volatile functions?"
@@ -5675,7 +6661,7 @@
     },
     {
      "fn": "CHARTSADV",
-     "l": 88,
+     "l": 106,
      "q": [
       "تريد إظهار العلاقة بين مصروف الإعلانات والمبيعات. أي مخطط؟",
       "You want to show the relationship between ad spend and sales. Which chart?"
@@ -5694,7 +6680,7 @@
     },
     {
      "fn": "CHARTSADV",
-     "l": 88,
+     "l": 106,
      "q": [
       "تريد توزيع أوقات التوصيل في فئات. أي مخطط؟",
       "You want the distribution of delivery times in buckets. Which chart?"
@@ -5713,7 +6699,7 @@
     },
     {
      "fn": "CHARTSADV",
-     "l": 88,
+     "l": 106,
      "q": [
       "تريد إظهار الربح بداية ثم زيادات ونقصانًا حتى النهاية. أي مخطط؟",
       "You want to show profit starting out then rises and falls to the end. Which chart?"
@@ -5729,6 +6715,324 @@
       "Waterfall يوضح كيف يتراكم الأثر خطوة بخطوة",
       "A Waterfall shows how the effect accumulates step by step"
      ]
+    },
+    {
+     "fn": "PMT",
+     "l": 99,
+     "q": [
+      "ما نتيجة =PMT(C2/12,D2*12,B2) في الجدول؟",
+      "What does =PMT(C2/12,D2*12,B2) return for the table?"
+     ],
+     "o": [
+      "-1000",
+      "1000",
+      "-12000",
+      "-144000"
+     ],
+     "a": 0,
+     "x": [
+      "النسبة صفر، فالمبلغ يتوزع على 12 شهرًا، والقسط يظهر سالبًا لأنه يخرج منك",
+      "The rate is zero, so the amount spreads over 12 months, and the instalment is negative because it leaves you"
+     ],
+     "d": [
+      [
+       "Item",
+       "Amount",
+       "Rate",
+       "Years"
+      ],
+      [
+       "Fridge",
+       12000,
+       "0%",
+       1
+      ],
+      [
+       "Deposit",
+       1000,
+       "10%",
+       2
+      ]
+     ]
+    },
+    {
+     "fn": "PMT",
+     "l": 99,
+     "q": [
+      "القرض في B2 والنسبة السنوية في C2 والسنوات في D2. أي معادلة تعطي قسطًا شهريًا؟",
+      "The loan is in B2, the yearly rate in C2 and the years in D2. Which formula gives a monthly instalment?"
+     ],
+     "o": [
+      "=PMT(C2/12,D2*12,B2)",
+      "=PMT(C2,D2*12,B2)",
+      "=PMT(C2*12,D2/12,B2)",
+      "=PMT(B2,C2/12,D2*12)"
+     ],
+     "a": 0,
+     "x": [
+      "النسبة وعدد الأقساط يجب أن يكونا بالوحدة نفسها، وهي الشهر هنا",
+      "The rate and the number of payments must use the same unit, which is the month here"
+     ]
+    },
+    {
+     "fn": "FV",
+     "l": 100,
+     "q": [
+      "ما نتيجة =FV(C3,D3,0,-B3) في الجدول؟",
+      "What does =FV(C3,D3,0,-B3) return for the table?"
+     ],
+     "o": [
+      "1210",
+      "1200",
+      "1100",
+      "-1210"
+     ],
+     "a": 0,
+     "x": [
+      "في السنة الثانية تُحسب النسبة على المبلغ وعلى فائدة السنة الأولى معًا",
+      "In year two the rate applies to the amount plus the first year's interest"
+     ],
+     "d": [
+      [
+       "Item",
+       "Amount",
+       "Rate",
+       "Years"
+      ],
+      [
+       "Fridge",
+       12000,
+       "0%",
+       1
+      ],
+      [
+       "Deposit",
+       1000,
+       "10%",
+       2
+      ]
+     ]
+    },
+    {
+     "fn": "FV",
+     "l": 100,
+     "q": [
+      "لماذا نكتب المبلغ المدّخر بالسالب داخل FV؟",
+      "Why is the saved amount written as a negative inside FV?"
+     ],
+     "o": [
+      [
+       "لأنه مال يخرج منك",
+       "Because it is money leaving you"
+      ],
+      [
+       "لأن النسبة سنوية",
+       "Because the rate is yearly"
+      ],
+      [
+       "لأن المبلغ يقل مع الوقت",
+       "Because the amount shrinks over time"
+      ],
+      [
+       "لأن FV لا تقبل الموجب",
+       "Because FV rejects positive numbers"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "وبذلك يظهر المبلغ الذي ستستلمه موجبًا",
+      "That way the amount you will receive shows as positive"
+     ]
+    },
+    {
+     "fn": "NPV",
+     "l": 101,
+     "q": [
+      "ما نتيجة =NPV(C2,B3:B4) في الجدول؟",
+      "What does =NPV(C2,B3:B4) return for the table?"
+     ],
+     "o": [
+      "2000",
+      "2310",
+      "500",
+      "810"
+     ],
+     "a": 0,
+     "x": [
+      "كل سنة تساوي 1000 بقيمة اليوم. وتكلفة البداية ليست داخل النطاق",
+      "Each year is worth 1000 in today's money. The starting cost is not in the range"
+     ],
+     "d": [
+      [
+       "Year",
+       "Cash",
+       "Rate"
+      ],
+      [
+       0,
+       -1500,
+       "10%"
+      ],
+      [
+       1,
+       1100,
+       ""
+      ],
+      [
+       2,
+       1210,
+       ""
+      ]
+     ]
+    },
+    {
+     "fn": "NPV",
+     "l": 101,
+     "q": [
+      "أين تضع التكلفة التي تُدفع اليوم عند استخدام NPV؟",
+      "Where does a cost paid today go when you use NPV?"
+     ],
+     "o": [
+      [
+       "خارج الدالة، وتُجمع على ناتجها",
+       "Outside the function, added to its result"
+      ],
+      [
+       "أول خلية في النطاق",
+       "In the first cell of the range"
+      ],
+      [
+       "مكان النسبة",
+       "In place of the rate"
+      ],
+      [
+       "لا تُكتب أبدًا",
+       "Nowhere at all"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "الدالة تعتبر أول رقم في النطاق مدفوعًا بعد فترة كاملة",
+      "The function treats the first number in the range as paid one full period later"
+     ]
+    },
+    {
+     "fn": "IRR",
+     "l": 102,
+     "q": [
+      "ما نتيجة =IRR(B2:B4) في الجدول؟",
+      "What does =IRR(B2:B4) return for the table?"
+     ],
+     "o": [
+      "10%",
+      "21%",
+      "12%",
+      "#NUM!"
+     ],
+     "a": 0,
+     "x": [
+      "المبلغ زاد 10% في كل سنة من السنتين حتى وصل إلى 1210",
+      "The money grew by 10% in each of the two years to reach 1210"
+     ],
+     "d": [
+      [
+       "Year",
+       "Cash"
+      ],
+      [
+       0,
+       -1000
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       1210
+      ]
+     ]
+    },
+    {
+     "fn": "IRR",
+     "l": 102,
+     "q": [
+      "ما شرط الأرقام حتى تعمل IRR؟",
+      "What must the numbers contain for IRR to work?"
+     ],
+     "o": [
+      [
+       "رقم سالب ورقم موجب على الأقل",
+       "At least one negative and one positive number"
+      ],
+      [
+       "كلها موجبة",
+       "All of them positive"
+      ],
+      [
+       "كلها متساوية",
+       "All of them equal"
+      ],
+      [
+       "مرتبة من الأصغر",
+       "Sorted from the smallest"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "السالب هو ما دفعته، والموجب هو ما عاد إليك",
+      "The negative is what you paid and the positive is what came back"
+     ]
+    },
+    {
+     "fn": "SEQUENCE",
+     "l": 94,
+     "q": [
+      "ماذا تعرض =SEQUENCE(3,1,2,2)؟",
+      "What does =SEQUENCE(3,1,2,2) show?"
+     ],
+     "o": [
+      [
+       "2 ثم 4 ثم 6 في عمود",
+       "2, then 4, then 6 in a column"
+      ],
+      [
+       "1 ثم 2 ثم 3 في عمود",
+       "1, then 2, then 3 in a column"
+      ],
+      [
+       "2 ثم 3 ثم 4 في صف",
+       "2, then 3, then 4 in a row"
+      ],
+      [
+       "3 ثم 5 ثم 7 في عمود",
+       "3, then 5, then 7 in a column"
+      ]
+     ],
+     "a": 0,
+     "x": [
+      "ثلاثة صفوف وعمود واحد، والبداية 2 والزيادة 2",
+      "Three rows and one column, starting at 2 with a step of 2"
+     ]
+    },
+    {
+     "fn": "SEQUENCE",
+     "l": 94,
+     "q": [
+      "أي معادلة ترقّم الأسماء في A2:A50 مهما زاد عددها داخل المدى؟",
+      "Which formula numbers the names in A2:A50 however many the range holds?"
+     ],
+     "o": [
+      "=SEQUENCE(COUNTA(A2:A50))",
+      "=SEQUENCE(A2:A50)",
+      "=COUNTA(SEQUENCE(50))",
+      "=SEQUENCE(1,50)"
+     ],
+     "a": 0,
+     "x": [
+      "COUNTA تعدّ الأسماء، وSEQUENCE تكتب رقمًا لكل اسم",
+      "COUNTA counts the names and SEQUENCE writes one number for each"
+     ]
     }
    ]
   },
@@ -5741,11 +7045,11 @@
    },
    "size": 22,
    "pass": 0.75,
-   "max_lesson": 112,
-   "after_lesson": 112,
+   "max_lesson": 130,
+   "after_lesson": 130,
    "topic_count": 22,
    "card": {
-    "after_lesson": 112,
+    "after_lesson": 130,
     "badge": {
      "ar": "اختبار المستوى",
      "en": "Level test"
@@ -5779,7 +7083,7 @@
       "ar": "أيام العمل",
       "en": "Working days"
      },
-     "lesson": 90,
+     "lesson": 108,
      "count": 2
     },
     {
@@ -5788,7 +7092,7 @@
       "ar": "بحث بدقة",
       "en": "Precise lookup"
      },
-     "lesson": 92,
+     "lesson": 110,
      "count": 2
     },
     {
@@ -5797,7 +7101,7 @@
       "ar": "ترتيب حسب عمود",
       "en": "Sort by a column"
      },
-     "lesson": 93,
+     "lesson": 111,
      "count": 2
     },
     {
@@ -5806,7 +7110,7 @@
       "ar": "خذ أول أو آخر صفوف",
       "en": "Take first or last rows"
      },
-     "lesson": 94,
+     "lesson": 112,
      "count": 2
     },
     {
@@ -5815,7 +7119,7 @@
       "ar": "احذف أول أو آخر صفوف",
       "en": "Drop first or last rows"
      },
-     "lesson": 95,
+     "lesson": 113,
      "count": 2
     },
     {
@@ -5824,7 +7128,7 @@
       "ar": "تقسيم النص",
       "en": "Split text"
      },
-     "lesson": 96,
+     "lesson": 114,
      "count": 2
     },
     {
@@ -5833,7 +7137,7 @@
       "ar": "أيام العمل بمعيار مخصص",
       "en": "Working days with a custom weekend"
      },
-     "lesson": 91,
+     "lesson": 109,
      "count": 2
     },
     {
@@ -5842,7 +7146,7 @@
       "ar": "نصوص متقدمة",
       "en": "Advanced text"
      },
-     "lesson": 97,
+     "lesson": 115,
      "count": 2
     },
     {
@@ -5851,7 +7155,7 @@
       "ar": "الأنماط",
       "en": "Patterns"
      },
-     "lesson": 98,
+     "lesson": 116,
      "count": 2
     },
     {
@@ -5860,7 +7164,7 @@
       "ar": "رموز يونيكود",
       "en": "Unicode codes"
      },
-     "lesson": 99,
+     "lesson": 117,
      "count": 2
     },
     {
@@ -5869,7 +7173,7 @@
       "ar": "اختيار صفوف وأعمدة",
       "en": "Picking rows and columns"
      },
-     "lesson": 100,
+     "lesson": 118,
      "count": 2
     },
     {
@@ -5878,7 +7182,7 @@
       "ar": "صف أو عمود واحد",
       "en": "One row or one column"
      },
-     "lesson": 101,
+     "lesson": 119,
      "count": 2
     },
     {
@@ -5887,7 +7191,7 @@
       "ar": "لف الجداول",
       "en": "Wrapping tables"
      },
-     "lesson": 102,
+     "lesson": 120,
      "count": 2
     },
     {
@@ -5896,7 +7200,7 @@
       "ar": "قص الفراغ",
       "en": "Trimming the blanks"
      },
-     "lesson": 103,
+     "lesson": 121,
      "count": 2
     },
     {
@@ -5905,7 +7209,7 @@
       "ar": "تجميع بالبرمجة",
       "en": "Grouping by formula"
      },
-     "lesson": 104,
+     "lesson": 122,
      "count": 2
     },
     {
@@ -5914,7 +7218,7 @@
       "ar": "جلب من Pivot",
       "en": "Reading from a Pivot"
      },
-     "lesson": 105,
+     "lesson": 123,
      "count": 2
     },
     {
@@ -5923,7 +7227,7 @@
       "ar": "القيم المنطقية",
       "en": "Logical values"
      },
-     "lesson": 106,
+     "lesson": 124,
      "count": 2
     },
     {
@@ -5932,7 +7236,7 @@
       "ar": "الاختيار الحصري",
       "en": "Exclusive choice"
      },
-     "lesson": 107,
+     "lesson": 125,
      "count": 2
     },
     {
@@ -5941,7 +7245,7 @@
       "ar": "التطبيق على كل عنصر",
       "en": "Applying to every element"
      },
-     "lesson": 108,
+     "lesson": 126,
      "count": 2
     },
     {
@@ -5950,7 +7254,7 @@
       "ar": "المتراكم",
       "en": "The accumulator"
      },
-     "lesson": 109,
+     "lesson": 127,
      "count": 2
     },
     {
@@ -5959,7 +7263,7 @@
       "ar": "صفًا صفًا وعمودًا عمودًا",
       "en": "Row by row and column by column"
      },
-     "lesson": 110,
+     "lesson": 128,
      "count": 2
     },
     {
@@ -5968,14 +7272,14 @@
       "ar": "بناء جدول",
       "en": "Building a table"
      },
-     "lesson": 111,
+     "lesson": 129,
      "count": 2
     }
    ],
    "questions": [
     {
      "fn": "NETWORKDAYS",
-     "l": 90,
+     "l": 108,
      "q": [
       "ما نتيجة =NETWORKDAYS(DATE(2026,10,1),DATE(2026,10,7))؟",
       "What does =NETWORKDAYS(DATE(2026,10,1),DATE(2026,10,7)) return?"
@@ -5994,7 +7298,7 @@
     },
     {
      "fn": "NETWORKDAYS",
-     "l": 90,
+     "l": 108,
      "q": [
       "أي دالة تعدّ أيام العمل بين تاريخين؟",
       "Which function counts the working days between two dates?"
@@ -6013,7 +7317,7 @@
     },
     {
      "fn": "XMATCH",
-     "l": 92,
+     "l": 110,
      "q": [
       "ما نتيجة =XMATCH(\"Cake\",A2:A5) في الجدول؟",
       "What does =XMATCH(\"Cake\",A2:A5) return for the table?"
@@ -6049,7 +7353,7 @@
     },
     {
      "fn": "XMATCH",
-     "l": 92,
+     "l": 110,
      "q": [
       "في XMATCH ما معنى اتجاه البحث -1؟",
       "In XMATCH what does the search direction -1 mean?"
@@ -6080,7 +7384,7 @@
     },
     {
      "fn": "SORTBY",
-     "l": 93,
+     "l": 111,
      "q": [
       "ما نتيجة =SORTBY(A2:C6,C2:C6,-1) في الجدول؟",
       "What does =SORTBY(A2:C6,C2:C6,-1) return for the table?"
@@ -6143,7 +7447,7 @@
     },
     {
      "fn": "SORTBY",
-     "l": 93,
+     "l": 111,
      "q": [
       "SORT تحدّد رقم العمود وSORTBY تحدّد المدى: ما الفرق؟",
       "What is the difference between SORT and SORTBY?"
@@ -6174,7 +7478,7 @@
     },
     {
      "fn": "TAKE",
-     "l": 94,
+     "l": 112,
      "q": [
       "ما نتيجة =TAKE(A2:B6,2) في الجدول؟",
       "What does =TAKE(A2:B6,2) return for the table?"
@@ -6237,7 +7541,7 @@
     },
     {
      "fn": "TAKE",
-     "l": 94,
+     "l": 112,
      "q": [
       "ما معنى -3 في عدد الصفوف؟",
       "What does -3 mean in the rows argument?"
@@ -6268,7 +7572,7 @@
     },
     {
      "fn": "DROP",
-     "l": 95,
+     "l": 113,
      "q": [
       "ما نتيجة =DROP(A2:B6,1) في الجدول؟",
       "What does =DROP(A2:B6,1) return for the table?"
@@ -6331,7 +7635,7 @@
     },
     {
      "fn": "DROP",
-     "l": 95,
+     "l": 113,
      "q": [
       "أي دالة من DROP و TAKE هي التي تحذف الصفوف التي لا نحتاجها؟",
       "Which of DROP and TAKE is the one that removes the rows you do not need?"
@@ -6362,7 +7666,7 @@
     },
     {
      "fn": "TEXTSPLIT",
-     "l": 96,
+     "l": 114,
      "q": [
       "ما نتيجة =TEXTSPLIT(\"a,b,c\",\",\")؟",
       "What does =TEXTSPLIT(\"a,b,c\",\",\") return?"
@@ -6393,7 +7697,7 @@
     },
     {
      "fn": "TEXTSPLIT",
-     "l": 96,
+     "l": 114,
      "q": [
       "في أي حالة نستخدم TEXTSPLIT؟",
       "When do we use TEXTSPLIT?"
@@ -6424,7 +7728,7 @@
     },
     {
      "fn": "NETWORKDAYSINTL",
-     "l": 91,
+     "l": 109,
      "q": [
       "ما نتيجة =NETWORKDAYS.INTL(\"2026-10-05\",\"2026-10-09\",11)؟",
       "What does =NETWORKDAYS.INTL(\"2026-10-05\",\"2026-10-09\",11) return?"
@@ -6443,7 +7747,7 @@
     },
     {
      "fn": "NETWORKDAYSINTL",
-     "l": 91,
+     "l": 109,
      "q": [
       "ما نتيجة =NETWORKDAYS.INTL(\"2026-10-01\",\"2026-10-02\",1)؟",
       "What does =NETWORKDAYS.INTL(\"2026-10-01\",\"2026-10-02\",1) return?"
@@ -6462,7 +7766,7 @@
     },
     {
      "fn": "CLEANTRANSLATE",
-     "l": 97,
+     "l": 115,
      "q": [
       "ما نتيجة =ARRAYTOTEXT(A2:A3) في الجدول؟",
       "What does =ARRAYTOTEXT(A2:A3) return for the table?"
@@ -6495,7 +7799,7 @@
     },
     {
      "fn": "CLEANTRANSLATE",
-     "l": 97,
+     "l": 115,
      "q": [
       "أي دالة تمسح المحارف غير القابلة للطباعة من النص؟",
       "Which function removes the non-printable characters from a text?"
@@ -6514,7 +7818,7 @@
     },
     {
      "fn": "REGEX",
-     "l": 98,
+     "l": 116,
      "q": [
       "ما نتيجة =REGEXEXTRACT(\"ID 2026\",\"\\\\d+\")؟",
       "What does =REGEXEXTRACT(\"ID 2026\",\"\\\\d+\") return?"
@@ -6545,7 +7849,7 @@
     },
     {
      "fn": "REGEX",
-     "l": 98,
+     "l": 116,
      "q": [
       "ما نتيجة =REGEXTEST(\"abc\",\"\\\\d+\")؟",
       "What does =REGEXTEST(\"abc\",\"\\\\d+\") return?"
@@ -6564,7 +7868,7 @@
     },
     {
      "fn": "UNICODE",
-     "l": 99,
+     "l": 117,
      "q": [
       "ما نتيجة =UNICHAR(233)؟",
       "What does =UNICHAR(233) return?"
@@ -6595,7 +7899,7 @@
     },
     {
      "fn": "UNICODE",
-     "l": 99,
+     "l": 117,
      "q": [
       "ما نتيجة =UNICODE(\"B\")؟",
       "What does =UNICODE(\"B\") return?"
@@ -6614,7 +7918,7 @@
     },
     {
      "fn": "CHOOSECOLSROWS",
-     "l": 100,
+     "l": 118,
      "q": [
       "ما عناوين الأعمدة في ناتج =CHOOSECOLS(A1:C4,1,2) في الجدول؟",
       "Which column headers does =CHOOSECOLS(A1:C4,1,2) return for the table?"
@@ -6655,7 +7959,7 @@
     },
     {
      "fn": "CHOOSECOLSROWS",
-     "l": 100,
+     "l": 118,
      "q": [
       "CHOOSEROWS تختار ما؟",
       "What does CHOOSEROWS pick?"
@@ -6686,7 +7990,7 @@
     },
     {
      "fn": "TOCOLTOROW",
-     "l": 101,
+     "l": 119,
      "q": [
       "ما نتيجة =TOROW(A1:A3) في الجدول؟",
       "What does =TOROW(A1:A3) return for the table?"
@@ -6728,7 +8032,7 @@
     },
     {
      "fn": "TOCOLTOROW",
-     "l": 101,
+     "l": 119,
      "q": [
       "ما الذي تفعله TOROW بالظبط؟",
       "What does TOROW do exactly?"
@@ -6759,7 +8063,7 @@
     },
     {
      "fn": "WRAPCOLSROWS",
-     "l": 102,
+     "l": 120,
      "q": [
       "ما قيم الصف الأول في ناتج =WRAPCOLS(A1:A6,2) في الجدول؟",
       "What are the first-row values of =WRAPCOLS(A1:A6,2) for the table?"
@@ -6798,7 +8102,7 @@
     },
     {
      "fn": "WRAPCOLSROWS",
-     "l": 102,
+     "l": 120,
      "q": [
       "الرقم الثاني في WRAPCOLS يعني ما؟",
       "What does the second number in WRAPCOLS mean?"
@@ -6829,7 +8133,7 @@
     },
     {
      "fn": "TRIMRANGE",
-     "l": 103,
+     "l": 121,
      "q": [
       "ما نتيجة =TRIMRANGE(A1:B3) في الجدول؟",
       "What does =TRIMRANGE(A1:B3) return for the table?"
@@ -6874,7 +8178,7 @@
     },
     {
      "fn": "TRIMRANGE",
-     "l": 103,
+     "l": 121,
      "q": [
       "ما الفرق بين TRIM و TRIMRANGE؟",
       "What is the difference between TRIM and TRIMRANGE?"
@@ -6905,7 +8209,7 @@
     },
     {
      "fn": "GROUPBYPIVOTBY",
-     "l": 104,
+     "l": 122,
      "q": [
       "PIVOTBY تعمل ما؟",
       "What does PIVOTBY do?"
@@ -6936,7 +8240,7 @@
     },
     {
      "fn": "GROUPBYPIVOTBY",
-     "l": 104,
+     "l": 122,
      "q": [
       "ما الذي تفعله GROUPBY بالظبط؟",
       "What does GROUPBY do exactly?"
@@ -6967,7 +8271,7 @@
     },
     {
      "fn": "GETPIVOTDATA",
-     "l": 105,
+     "l": 123,
      "q": [
       "ما نتيجة =GETPIVOTDATA(\"Sales\",\"Region\",\"Cairo\",\"Item\",\"Juice\")؟",
       "What does =GETPIVOTDATA(\"Sales\",\"Region\",\"Cairo\",\"Item\",\"Juice\") return?"
@@ -6986,7 +8290,7 @@
     },
     {
      "fn": "GETPIVOTDATA",
-     "l": 105,
+     "l": 123,
      "q": [
       "GETPIVOTDATA ترجع ما بالظبط؟",
       "What exactly does GETPIVOTDATA return?"
@@ -7017,7 +8321,7 @@
     },
     {
      "fn": "LOGICVALUES",
-     "l": 106,
+     "l": 124,
      "q": [
       "ما نتيجة =NOT(2>5)؟",
       "What does =NOT(2>5) return?"
@@ -7036,7 +8340,7 @@
     },
     {
      "fn": "LOGICVALUES",
-     "l": 106,
+     "l": 124,
      "q": [
       "أي دالة ترجع القيمة المنطقية المعاكسة لشرط؟",
       "Which function returns the opposite logical value of a condition?"
@@ -7055,7 +8359,7 @@
     },
     {
      "fn": "XOR",
-     "l": 107,
+     "l": 125,
      "q": [
       "ما نتيجة =XOR(TRUE,FALSE,FALSE)؟",
       "What does =XOR(TRUE,FALSE,FALSE) return?"
@@ -7074,7 +8378,7 @@
     },
     {
      "fn": "XOR",
-     "l": 107,
+     "l": 125,
      "q": [
       "في =XOR(A,B) متى تكون النتيجة TRUE؟",
       "In =XOR(A,B), when is the result TRUE?"
@@ -7093,7 +8397,7 @@
     },
     {
      "fn": "MAP",
-     "l": 108,
+     "l": 126,
      "q": [
       "ما نتيجة =MAP(A2:A3,LAMBDA(x,x*3)) في الجدول؟",
       "What does =MAP(A2:A3,LAMBDA(x,x*3)) return for the table?"
@@ -7123,7 +8427,7 @@
     },
     {
      "fn": "MAP",
-     "l": 108,
+     "l": 126,
      "q": [
       "في =MAP(A2:A4,B2:B4,LAMBDA(a,b,a+b)) بماذا تقابل كل قيمة من المدى الأول في الجدول؟",
       "In =MAP(A2:A4,B2:B4,LAMBDA(a,b,a+b)), what does each value of the first range pair with for the table?"
@@ -7160,7 +8464,7 @@
     },
     {
      "fn": "REDUCESCAN",
-     "l": 109,
+     "l": 127,
      "q": [
       "ما نتيجة =REDUCE(0,A2:A3,LAMBDA(acc,v,acc+v)) في الجدول؟",
       "What does =REDUCE(0,A2:A3,LAMBDA(acc,v,acc+v)) return for the table?"
@@ -7190,7 +8494,7 @@
     },
     {
      "fn": "REDUCESCAN",
-     "l": 109,
+     "l": 127,
      "q": [
       "ما نتيجة =SCAN(10,A2:A2,LAMBDA(acc,v,acc+v)) في الجدول؟",
       "What does =SCAN(10,A2:A2,LAMBDA(acc,v,acc+v)) return for the table?"
@@ -7217,7 +8521,7 @@
     },
     {
      "fn": "BYROWBYCOL",
-     "l": 110,
+     "l": 128,
      "q": [
       "ما نتيجة =BYROW(A2:B3,LAMBDA(r,SUM(r))) في الجدول؟",
       "What does =BYROW(A2:B3,LAMBDA(r,SUM(r))) return for the table?"
@@ -7250,7 +8554,7 @@
     },
     {
      "fn": "BYROWBYCOL",
-     "l": 110,
+     "l": 128,
      "q": [
       "ما نتيجة =BYCOL(A2:B3,LAMBDA(c,MAX(c))) في الجدول؟",
       "What does =BYCOL(A2:B3,LAMBDA(c,MAX(c))) return for the table?"
@@ -7283,7 +8587,7 @@
     },
     {
      "fn": "MAKEARRAY",
-     "l": 111,
+     "l": 129,
      "q": [
       "كم خلية تنتج =MAKEARRAY(2,4,LAMBDA(r,c,r*c))؟",
       "How many cells does =MAKEARRAY(2,4,LAMBDA(r,c,r*c)) produce?"
@@ -7302,7 +8606,7 @@
     },
     {
      "fn": "MAKEARRAY",
-     "l": 111,
+     "l": 129,
      "q": [
       "ما قيمة الخلية الأخيرة في =MAKEARRAY(2,3,LAMBDA(r,c,r*c))؟",
       "What is the last cell in =MAKEARRAY(2,3,LAMBDA(r,c,r*c))?"
@@ -7330,11 +8634,11 @@
    },
    "size": 18,
    "pass": 0.75,
-   "max_lesson": 134,
-   "after_lesson": 134,
+   "max_lesson": 152,
+   "after_lesson": 152,
    "topic_count": 18,
    "card": {
-    "after_lesson": 134,
+    "after_lesson": 152,
     "badge": {
      "ar": "اختبار المستوى",
      "en": "Level test"
@@ -7368,7 +8672,7 @@
       "ar": "فكرة الأتمتة",
       "en": "The idea of automation"
      },
-     "lesson": 113,
+     "lesson": 131,
      "count": 2
     },
     {
@@ -7377,7 +8681,7 @@
       "ar": "الجداول الذكية",
       "en": "Smart Tables"
      },
-     "lesson": 114,
+     "lesson": 132,
      "count": 2
     },
     {
@@ -7386,7 +8690,7 @@
       "ar": "قائمة منسدلة للتقرير",
       "en": "A dropdown for the report"
      },
-     "lesson": 115,
+     "lesson": 133,
      "count": 2
     },
     {
@@ -7395,7 +8699,7 @@
       "ar": "معادلات تتحدّث وحدها",
       "en": "Self-updating formulas"
      },
-     "lesson": 116,
+     "lesson": 134,
      "count": 2
     },
     {
@@ -7404,7 +8708,7 @@
       "ar": "التلوين التلقائي",
       "en": "Automatic colours"
      },
-     "lesson": 117,
+     "lesson": 135,
      "count": 2
     },
     {
@@ -7413,7 +8717,7 @@
       "ar": "استيراد البيانات",
       "en": "Getting the data"
      },
-     "lesson": 118,
+     "lesson": 136,
      "count": 2
     },
     {
@@ -7422,7 +8726,7 @@
       "ar": "تنظيف البيانات",
       "en": "Cleaning the data"
      },
-     "lesson": 119,
+     "lesson": 137,
      "count": 2
     },
     {
@@ -7431,7 +8735,7 @@
       "ar": "تحويل الأعمدة إلى صفوف",
       "en": "Columns to rows"
      },
-     "lesson": 120,
+     "lesson": 138,
      "count": 2
     },
     {
@@ -7440,7 +8744,7 @@
       "ar": "الدمج",
       "en": "Merge"
      },
-     "lesson": 121,
+     "lesson": 139,
      "count": 2
     },
     {
@@ -7449,7 +8753,7 @@
       "ar": "جمع الملفات",
       "en": "Combining files"
      },
-     "lesson": 122,
+     "lesson": 140,
      "count": 2
     },
     {
@@ -7458,7 +8762,7 @@
       "ar": "التجميع",
       "en": "Group By"
      },
-     "lesson": 123,
+     "lesson": 141,
      "count": 2
     },
     {
@@ -7467,7 +8771,7 @@
       "ar": "التحديث بضغطة",
       "en": "One-click refresh"
      },
-     "lesson": 124,
+     "lesson": 142,
      "count": 2
     },
     {
@@ -7476,7 +8780,7 @@
       "ar": "جداول محورية للأسئلة",
       "en": "Pivots for each question"
      },
-     "lesson": 125,
+     "lesson": 143,
      "count": 2
     },
     {
@@ -7485,7 +8789,7 @@
       "ar": "المخططات المحورية",
       "en": "Pivot Charts"
      },
-     "lesson": 127,
+     "lesson": 145,
      "count": 2
     },
     {
@@ -7494,7 +8798,7 @@
       "ar": "مقسّمات البيانات",
       "en": "Slicers"
      },
-     "lesson": 128,
+     "lesson": 146,
      "count": 2
     },
     {
@@ -7503,7 +8807,7 @@
       "ar": "تصميم الداشبورد",
       "en": "Dashboard design"
      },
-     "lesson": 129,
+     "lesson": 147,
      "count": 2
     },
     {
@@ -7512,7 +8816,7 @@
       "ar": "تسجيل ماكرو",
       "en": "Recording a macro"
      },
-     "lesson": 131,
+     "lesson": 149,
      "count": 2
     },
     {
@@ -7521,14 +8825,14 @@
       "ar": "زر الماكرو",
       "en": "The macro button"
      },
-     "lesson": 132,
+     "lesson": 150,
      "count": 2
     }
    ],
    "questions": [
     {
      "fn": "AUTOMATE",
-     "l": 113,
+     "l": 131,
      "q": [
       "ما الذي يتكرر وحده في التقرير المؤتمت؟",
       "What repeats by itself in an automated report?"
@@ -7559,7 +8863,7 @@
     },
     {
      "fn": "AUTOMATE",
-     "l": 113,
+     "l": 131,
      "q": [
       "أي مهمة لا تحتاج أتمتة غالبًا؟",
       "Which task usually does not need automation?"
@@ -7590,7 +8894,7 @@
     },
     {
      "fn": "TABLES",
-     "l": 114,
+     "l": 132,
      "q": [
       "ما الذي يميّز «Table» عن النطاق العادي؟",
       "What makes a Table different from a normal range?"
@@ -7621,7 +8925,7 @@
     },
     {
      "fn": "TABLES",
-     "l": 114,
+     "l": 132,
      "q": [
       "أي معادلة تشمل الصفوف الجديدة تلقائيًا؟",
       "Which formula includes new rows automatically?"
@@ -7640,7 +8944,7 @@
     },
     {
      "fn": "DROPDOWN",
-     "l": 115,
+     "l": 133,
      "q": [
       "ما الأداة التي تصنع قائمة منسدلة في خلية؟",
       "Which tool makes a dropdown list in a cell?"
@@ -7659,7 +8963,7 @@
     },
     {
      "fn": "DROPDOWN",
-     "l": 115,
+     "l": 133,
      "q": [
       "لماذا تربط المعادلة بخلية القائمة؟",
       "Why link the formula to the dropdown cell?"
@@ -7690,7 +8994,7 @@
     },
     {
      "fn": "DYNAMIC",
-     "l": 116,
+     "l": 134,
      "q": [
       "ماذا تعني D2# في المعادلة؟",
       "What does D2# mean in a formula?"
@@ -7721,7 +9025,7 @@
     },
     {
      "fn": "DYNAMIC",
-     "l": 116,
+     "l": 134,
      "q": [
       "أي دالة تُخرج قائمة بدون تكرار وتكبر مع البيانات؟",
       "Which function lists values without repeats and grows with the data?"
@@ -7740,7 +9044,7 @@
     },
     {
      "fn": "CFAUTO",
-     "l": 117,
+     "l": 135,
      "q": [
       "طبّقت قاعدة تلوين على عمود الجدول كله. ماذا يحدث للصف الجديد؟",
       "You applied a colour rule to a whole Table column. What happens to a new row?"
@@ -7771,7 +9075,7 @@
     },
     {
      "fn": "CFAUTO",
-     "l": 117,
+     "l": 135,
      "q": [
       "أين تعدّل قواعد التلوين؟",
       "Where do you edit the colour rules?"
@@ -7790,7 +9094,7 @@
     },
     {
      "fn": "PQGET",
-     "l": 118,
+     "l": 136,
      "q": [
       "ماذا تحفظ قائمة «Applied Steps»؟",
       "What does Applied Steps keep?"
@@ -7821,7 +9125,7 @@
     },
     {
      "fn": "PQGET",
-     "l": 118,
+     "l": 136,
      "q": [
       "ماذا يفعل «Close & Load»؟",
       "What does Close & Load do?"
@@ -7852,7 +9156,7 @@
     },
     {
      "fn": "PQCLEAN",
-     "l": 119,
+     "l": 137,
      "q": [
       "أي أمر يملأ الخلايا الفارغة بالقيمة التي فوقها؟",
       "Which command fills empty cells with the value above?"
@@ -7871,7 +9175,7 @@
     },
     {
      "fn": "PQCLEAN",
-     "l": 119,
+     "l": 137,
      "q": [
       "كيف تقسّم الكود TEA-CAI-001 إلى ثلاثة أعمدة؟",
       "How do you split TEA-CAI-001 into three columns?"
@@ -7902,7 +9206,7 @@
     },
     {
      "fn": "UNPIVOT",
-     "l": 120,
+     "l": 138,
      "q": [
       "جدول فيه عمود لكل شهر. ما الأمر الذي يجعله طويلًا مناسبًا للتحليل؟",
       "A table has one column per month. Which command makes it long and analysis-ready?"
@@ -7921,7 +9225,7 @@
     },
     {
      "fn": "UNPIVOT",
-     "l": 120,
+     "l": 138,
      "q": [
       "4 أقسام و3 أشهر. كم صفًا بعد التحويل؟",
       "4 departments and 3 months. How many rows after unpivot?"
@@ -7940,7 +9244,7 @@
     },
     {
      "fn": "MERGE",
-     "l": 121,
+     "l": 139,
      "q": [
       "ما البديل في «Power Query» لكتابة XLOOKUP في كل صف؟",
       "What replaces writing XLOOKUP in every row, in Power Query?"
@@ -7959,7 +9263,7 @@
     },
     {
      "fn": "MERGE",
-     "l": 121,
+     "l": 139,
      "q": [
       "نوع الربط «Left Outer» يحتفظ بـ:",
       "A Left Outer join keeps:"
@@ -7990,7 +9294,7 @@
     },
     {
      "fn": "APPEND",
-     "l": 122,
+     "l": 140,
      "q": [
       "ملفات الشهور بالأعمدة نفسها. كيف تضعها في جدول واحد؟",
       "Monthly files with the same columns. How do you put them in one table?"
@@ -8009,7 +9313,7 @@
     },
     {
      "fn": "APPEND",
-     "l": 122,
+     "l": 140,
      "q": [
       "أي طريقة تدخل الملف الجديد تلقائيًا كل شهر؟",
       "Which way brings in the new file automatically every month?"
@@ -8040,7 +9344,7 @@
     },
     {
      "fn": "GROUPBY",
-     "l": 123,
+     "l": 141,
      "q": [
       "تريد عدد الطلبات لكل بائع. أي عملية تختار في «Group By»؟",
       "You want the number of orders per salesperson. Which operation in Group By?"
@@ -8059,7 +9363,7 @@
     },
     {
      "fn": "GROUPBY",
-     "l": 123,
+     "l": 141,
      "q": [
       "ماذا يُخرج «Group By» حسب المنطقة مع «Sum»؟",
       "What does Group By region with Sum return?"
@@ -8090,7 +9394,7 @@
     },
     {
      "fn": "REFRESH",
-     "l": 124,
+     "l": 142,
      "q": [
       "وصلت بيانات جديدة لتقرير مبني بـ «Power Query». ماذا تفعل؟",
       "New data reached a Power Query report. What do you do?"
@@ -8109,7 +9413,7 @@
     },
     {
      "fn": "REFRESH",
-     "l": 124,
+     "l": 142,
      "q": [
       "هل يحذف «Refresh» الخطوات المسجّلة؟",
       "Does Refresh delete the recorded steps?"
@@ -8140,7 +9444,7 @@
     },
     {
      "fn": "PIVOTQ",
-     "l": 125,
+     "l": 143,
      "q": [
       "لماذا نبني الجدول المحوري على «Table»؟",
       "Why build a Pivot on a Table?"
@@ -8171,7 +9475,7 @@
     },
     {
      "fn": "PIVOTQ",
-     "l": 125,
+     "l": 143,
      "q": [
       "الداشبورد يجيب عن 4 أسئلة. كم جدولًا محوريًا نبني عادة؟",
       "A dashboard answers 4 questions. How many Pivots do we usually build?"
@@ -8190,7 +9494,7 @@
     },
     {
      "fn": "PCHART",
-     "l": 127,
+     "l": 145,
      "q": [
       "أي مخطط يناسب المبيعات عبر السنوات؟",
       "Which chart suits sales over the years?"
@@ -8221,7 +9525,7 @@
     },
     {
      "fn": "PCHART",
-     "l": 127,
+     "l": 145,
      "q": [
       "أي مخطط يناسب نصيب كل منطقة من الإجمالي؟",
       "Which chart suits each region's share of the total?"
@@ -8252,7 +9556,7 @@
     },
     {
      "fn": "SLICER",
-     "l": 128,
+     "l": 146,
      "q": [
       "المقسّم يفلتر مخططًا واحدًا فقط. ما الحل؟",
       "The slicer filters only one chart. What is the fix?"
@@ -8271,7 +9575,7 @@
     },
     {
      "fn": "SLICER",
-     "l": 128,
+     "l": 146,
      "q": [
       "أي أداة تفلتر التواريخ بسحب فترة زمنية؟",
       "Which tool filters dates by dragging a time period?"
@@ -8290,7 +9594,7 @@
     },
     {
      "fn": "DESIGN",
-     "l": 129,
+     "l": 147,
      "q": [
       "ما الذي نخفيه ليبدو الداشبورد نظيفًا؟",
       "What do we hide to make the dashboard clean?"
@@ -8321,7 +9625,7 @@
     },
     {
      "fn": "DESIGN",
-     "l": 129,
+     "l": 147,
      "q": [
       "ما أفضل اختيار للألوان في الداشبورد؟",
       "What is the best colour choice for a dashboard?"
@@ -8352,7 +9656,7 @@
     },
     {
      "fn": "MACRO",
-     "l": 131,
+     "l": 149,
      "q": [
       "بأي امتداد تحفظ ملفًا فيه ماكرو؟",
       "Which extension keeps a file with a macro?"
@@ -8371,7 +9675,7 @@
     },
     {
      "fn": "MACRO",
-     "l": 131,
+     "l": 149,
      "q": [
       "أي اسم صحيح للماكرو؟",
       "Which macro name is valid?"
@@ -8390,7 +9694,7 @@
     },
     {
      "fn": "BUTTON",
-     "l": 132,
+     "l": 150,
      "q": [
       "كيف تربط زرًا بالماكرو؟",
       "How do you link a button to a macro?"
@@ -8409,7 +9713,7 @@
     },
     {
      "fn": "BUTTON",
-     "l": 132,
+     "l": 150,
      "q": [
       "ما اختصار قائمة الماكرو؟",
       "What is the shortcut for the macro list?"

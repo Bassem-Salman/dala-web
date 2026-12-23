@@ -546,5 +546,81 @@
   "MAKEARRAY": [
     "تبني جدولًا بأبعاد تحدّدها وتولّد كل خلية بدالة LAMBDA",
     "Builds a table of the size you choose and generates each cell with a LAMBDA"
+  ],
+  "AVERAGEIFS": [
+    "تحسب المتوسط بأكثر من شرط",
+    "Averages with several conditions"
+  ],
+  "MAXIFS": [
+    "تُرجع أكبر رقم يحقق الشروط",
+    "Returns the largest number that meets the conditions"
+  ],
+  "MINIFS": [
+    "تُرجع أصغر رقم يحقق الشروط",
+    "Returns the smallest number that meets the conditions"
+  ],
+  "SUBTOTAL": [
+    "تحسب الصفوف الظاهرة فقط بعد الفلتر",
+    "Calculates only the rows visible after a filter"
+  ],
+  "MOD": [
+    "تُرجع الباقي بعد القسمة",
+    "Returns what is left after a division"
+  ],
+  "MROUND": [
+    "تقرّب الرقم إلى أقرب مضاعف",
+    "Rounds a number to the nearest multiple"
+  ],
+  "CEILING": [
+    "تصعد بالرقم إلى المضاعف التالي",
+    "Moves a number up to the next multiple"
+  ],
+  "FLOOR": [
+    "تنزل بالرقم إلى المضاعف السابق",
+    "Moves a number down to the previous multiple"
+  ],
+  "PMT": [
+    "تحسب القسط الثابت لقرض أو ادخار",
+    "Works out the fixed instalment of a loan or a savings goal"
+  ],
+  "FV": [
+    "تحسب المبلغ المتجمّع في نهاية المدة",
+    "Works out the amount you end up with"
+  ],
+  "NPV": [
+    "تحوّل أموال السنوات القادمة إلى قيمتها اليوم",
+    "Turns the money of future years into its value today"
+  ],
+  "IRR": [
+    "تحسب نسبة العائد من أرقام المشروع",
+    "Works out the rate of return from a project's figures"
+  ],
+  "STDEV.S": [
+    "تقيس تباعد عيّنة من الأرقام عن متوسطها",
+    "Measures how far a sample of numbers sits from its average"
+  ],
+  "STDEV.P": [
+    "تقيس تباعد كل الأرقام عن متوسطها",
+    "Measures how far all the numbers sit from their average"
+  ],
+  "PERCENTILE.INC": [
+    "تُرجع القيمة التي تقع تحتها نسبة من الأرقام",
+    "Returns the value a chosen share of the numbers falls under"
+  ],
+  "QUARTILE.INC": [
+    "تقسم الأرقام إلى أربعة أرباع",
+    "Splits the numbers into four quarters"
+  ],
+  "YEARFRAC": [
+    "تحسب المدة بين تاريخين بالسنوات مع الكسر",
+    "Gives the time between two dates in years, with the fraction"
+  ],
+  "AGGREGATE": [
+    "تحسب مع تجاهل الأخطاء أو الصفوف المخفية",
+    "Calculates while skipping errors or hidden rows"
+  ],
+  "SEQUENCE": [
+    "تكتب أرقامًا متتالية بمعادلة واحدة",
+    "Writes a run of numbers with one formula"
   ]
 }

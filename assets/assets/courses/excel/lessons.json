@@ -17043,6 +17043,1749 @@
  {
   "index": 44,
   "stage": 3,
+  "icon": "📊",
+  "name": {
+   "ar": "AVERAGEIFS",
+   "en": "AVERAGEIFS"
+  },
+  "steps": [
+   {
+    "t": "teach",
+    "m": [
+     "AVERAGEIFS تحسب المتوسط بأكثر من شرط. أولًا المدى الذي تحسب متوسطه (C)، ثم كل شرط: عمود ثم القيمة. هنا الشرطان IT وCairo، فمتوسط 9000 و11000 هو 10000.",
+     "AVERAGEIFS averages with more than one condition. First the range to average (C), then each condition: a column, then the value. Here IT and Cairo: the average of 9000 and 11000 is 10000."
+    ],
+    "d": [
+     [
+      "Dept",
+      "City",
+      "Salary"
+     ],
+     [
+      "HR",
+      "Cairo",
+      6000
+     ],
+     [
+      "IT",
+      "Cairo",
+      9000
+     ],
+     [
+      "IT",
+      "Giza",
+      8000
+     ],
+     [
+      "HR",
+      "Giza",
+      5000
+     ],
+     [
+      "IT",
+      "Cairo",
+      11000
+     ],
+     [
+      "Sales",
+      "Cairo",
+      7000
+     ]
+    ],
+    "h": {
+     "A2": "f",
+     "B2": "f",
+     "C2": "f"
+    },
+    "c": [
+     "=AVERAGEIFS(",
+     "C2:C7",
+     ",",
+     "A2:A7",
+     ",",
+     "\"IT\"",
+     ",",
+     "B2:B7",
+     ",",
+     "\"Cairo\"",
+     ")"
+    ],
+    "r": "10000",
+    "more": [
+     {
+      "t": "teach",
+      "m": [
+       "الشرط قد يكون نصًا، أو خلية، أو مقارنة. وإذا لم يحقق أي صف الشروط ظهر الخطأ #DIV/0! لأنه لا توجد أرقام نحسب متوسطها.",
+       "A condition can be text, a cell or a comparison. If no row meets the conditions you get #DIV/0!, because there are no numbers to average."
+      ],
+      "d": [
+       [
+        "Dept",
+        "City",
+        "Salary",
+        "",
+        "Dept",
+        "City"
+       ],
+       [
+        "HR",
+        "Cairo",
+        6000,
+        "",
+        "HR",
+        "Giza"
+       ],
+       [
+        "IT",
+        "Cairo",
+        9000,
+        "",
+        "",
+        ""
+       ],
+       [
+        "IT",
+        "Giza",
+        8000,
+        "",
+        "",
+        ""
+       ],
+       [
+        "HR",
+        "Giza",
+        5000,
+        "",
+        "",
+        ""
+       ],
+       [
+        "IT",
+        "Cairo",
+        11000,
+        "",
+        "",
+        ""
+       ],
+       [
+        "Sales",
+        "Cairo",
+        7000,
+        "",
+        "",
+        ""
+       ]
+      ],
+      "forms": [
+       [
+        "=AVERAGEIFS(C2:C7,B2:B7,\"Giza\")",
+        [
+         "شرط واحد فقط يعمل أيضًا",
+         "A single condition works too"
+        ],
+        "6500"
+       ],
+       [
+        "=AVERAGEIFS(C2:C7,A2:A7,E2,B2:B7,F2)",
+        [
+         "الشرطان من خليتين: HR وGiza",
+         "Both conditions from cells: HR and Giza"
+        ],
+        "5000"
+       ],
+       [
+        "=AVERAGEIFS(C2:C7,B2:B7,\"Cairo\",C2:C7,\">6500\")",
+        [
+         "نص ومعه مقارنة برقم",
+         "Text together with a number comparison"
+        ],
+        "9000"
+       ],
+       [
+        "=AVERAGEIFS(C2:C7,A2:A7,\"Legal\")",
+        [
+         "لا يوجد صف مطابق",
+         "No row matches"
+        ],
+        "#DIV/0!"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "ما نتيجة =AVERAGEIFS(C2:C7,A2:A7,\"Ali\",B2:B7,\"Tea\")؟",
+     "What does =AVERAGEIFS(C2:C7,A2:A7,\"Ali\",B2:B7,\"Tea\") return?"
+    ],
+    "o": [
+     "60",
+     "180",
+     "67.5",
+     "80"
+    ],
+    "a": 0,
+    "x": [
+     "المعادلة أخذت طلبات Ali من Tea فقط: 40 و60 و80، ومتوسطها 60.",
+     "The formula took only Ali's Tea orders: 40, 60 and 80, and their average is 60."
+    ],
+    "d": [
+     [
+      "Rep",
+      "Item",
+      "Amount"
+     ],
+     [
+      "Ali",
+      "Tea",
+      40
+     ],
+     [
+      "Mona",
+      "Tea",
+      70
+     ],
+     [
+      "Ali",
+      "Cake",
+      90
+     ],
+     [
+      "Ali",
+      "Tea",
+      60
+     ],
+     [
+      "Mona",
+      "Cake",
+      30
+     ],
+     [
+      "Ali",
+      "Tea",
+      80
+     ]
+    ]
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة متوسط كل طلبات Mona",
+     "Build a formula for the average of all of Mona's orders"
+    ],
+    "d": [
+     [
+      "Rep",
+      "Item",
+      "Amount"
+     ],
+     [
+      "Ali",
+      "Tea",
+      40
+     ],
+     [
+      "Mona",
+      "Tea",
+      70
+     ],
+     [
+      "Ali",
+      "Cake",
+      90
+     ],
+     [
+      "Ali",
+      "Tea",
+      60
+     ],
+     [
+      "Mona",
+      "Cake",
+      30
+     ],
+     [
+      "Ali",
+      "Tea",
+      80
+     ]
+    ],
+    "b": [
+     "\"Mona\"",
+     "C2:C7",
+     "B2:B7",
+     ")",
+     "A2:A7",
+     "=AVERAGEIFS(",
+     "\"Ali\"",
+     ",",
+     "SUMIFS(",
+     ","
+    ],
+    "a": "=AVERAGEIFS(C2:C7,A2:A7,\"Mona\")",
+    "fn": "AVERAGEIFS",
+    "res": 50,
+    "hn": [
+     "تلميح: ستحتاج AVERAGEIFS",
+     "Hint: you will need AVERAGEIFS"
+    ],
+    "x": [
+     "شرط واحد يكفي هنا: كل طلبات Mona هي 70 و30، ومتوسطها 50.",
+     "One condition is enough here: Mona's orders are 70 and 30, and their average is 50."
+    ]
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة متوسط رواتب قسم HR في مدينة Cairo",
+     "Build a formula for the average HR salary in Cairo"
+    ],
+    "d": [
+     [
+      "Dept",
+      "City",
+      "Salary"
+     ],
+     [
+      "HR",
+      "Cairo",
+      6000
+     ],
+     [
+      "IT",
+      "Cairo",
+      9000
+     ],
+     [
+      "IT",
+      "Giza",
+      8000
+     ],
+     [
+      "HR",
+      "Giza",
+      5000
+     ],
+     [
+      "IT",
+      "Cairo",
+      11000
+     ],
+     [
+      "Sales",
+      "Cairo",
+      7000
+     ]
+    ],
+    "b": [
+     "C2:C7",
+     "=AVERAGEIFS(",
+     "B2:B7",
+     ",",
+     "C2:C6",
+     "\"Giza\"",
+     "\"Cairo\"",
+     ",",
+     "AVERAGE(",
+     ")",
+     "\"HR\"",
+     ",",
+     ",",
+     "A2:A7"
+    ],
+    "a": "=AVERAGEIFS(C2:C7,A2:A7,\"HR\",B2:B7,\"Cairo\")",
+    "fn": "AVERAGEIFS",
+    "res": 6000,
+    "hn": [
+     "تلميح: ستحتاج AVERAGEIFS",
+     "Hint: you will need AVERAGEIFS"
+    ],
+    "x": [
+     "صف واحد فقط يجمع بين HR وCairo، فالمتوسط هو راتبه نفسه: 6000.",
+     "Only one row is both HR and Cairo, so the average is that salary itself: 6000."
+    ]
+   },
+   {
+    "t": "teach",
+    "m": [
+     "انتبه للترتيب: في AVERAGEIF مدى المتوسط هو الأخير، وفي AVERAGEIFS هو الأول، مثل SUMIF وSUMIFS تمامًا.",
+     "Watch the order: in AVERAGEIF the average range comes last, in AVERAGEIFS it comes first, exactly like SUMIF and SUMIFS."
+    ],
+    "d": [
+     [
+      "Rep",
+      "Item",
+      "Amount"
+     ],
+     [
+      "Ali",
+      "Tea",
+      40
+     ],
+     [
+      "Mona",
+      "Tea",
+      70
+     ],
+     [
+      "Ali",
+      "Cake",
+      90
+     ],
+     [
+      "Ali",
+      "Tea",
+      60
+     ],
+     [
+      "Mona",
+      "Cake",
+      30
+     ],
+     [
+      "Ali",
+      "Tea",
+      80
+     ]
+    ],
+    "h": {},
+    "forms": [
+     [
+      "=AVERAGEIF(A2:A7,\"Mona\",C2:C7)",
+      [
+       "مدى المتوسط في الآخر",
+       "The average range is last"
+      ],
+      "50"
+     ],
+     [
+      "=AVERAGEIFS(C2:C7,A2:A7,\"Mona\")",
+      [
+       "مدى المتوسط في الأول، والنتيجة نفسها",
+       "The average range is first, same result"
+      ],
+      "50"
+     ]
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "أين يُكتب المدى الذي نحسب متوسطه في AVERAGEIFS؟",
+     "Where does the range to average go in AVERAGEIFS?"
+    ],
+    "o": [
+     [
+      "في الأول، قبل الشروط",
+      "First, before the conditions"
+     ],
+     [
+      "في الآخر، بعد الشروط",
+      "Last, after the conditions"
+     ],
+     [
+      "بين الشرطين",
+      "Between the two conditions"
+     ],
+     [
+      "لا يُكتب",
+      "It is not written"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "مدى المتوسط يأتي أولًا، وبعده أزواج العمود والشرط.",
+     "The average range comes first, followed by the column and condition pairs."
+    ]
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة متوسط طلبات Ali الأكبر من 50",
+     "Build a formula for the average of Ali's orders above 50"
+    ],
+    "d": [
+     [
+      "Rep",
+      "Item",
+      "Amount"
+     ],
+     [
+      "Ali",
+      "Tea",
+      40
+     ],
+     [
+      "Mona",
+      "Tea",
+      70
+     ],
+     [
+      "Ali",
+      "Cake",
+      90
+     ],
+     [
+      "Ali",
+      "Tea",
+      60
+     ],
+     [
+      "Mona",
+      "Cake",
+      30
+     ],
+     [
+      "Ali",
+      "Tea",
+      80
+     ]
+    ],
+    "b": [
+     ">50",
+     "\"Ali\"",
+     "B2:B7",
+     "C2:C7",
+     ",",
+     ")",
+     "\"Mona\"",
+     "=AVERAGEIFS(",
+     "C2:C7",
+     ",",
+     "\">50\"",
+     "A2:A7",
+     ",",
+     ","
+    ],
+    "a": "=AVERAGEIFS(C2:C7,A2:A7,\"Ali\",C2:C7,\">50\")",
+    "fn": "AVERAGEIFS",
+    "res": 76.6666667,
+    "hn": [
+     "تلميح: ستحتاج AVERAGEIFS",
+     "Hint: you will need AVERAGEIFS"
+    ],
+    "x": [
+     "استُبعد الطلب 40 لأنه ليس أكبر من 50، فبقي 90 و60 و80. والمقارنة تُكتب بين علامتي تنصيص.",
+     "The 40 order is left out because it is not above 50, which leaves 90, 60 and 80. The comparison goes inside quotes."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "كتبت شرطًا لا يحققه أي صف في الجدول. ماذا تُرجع AVERAGEIFS؟",
+     "You wrote a condition that no row meets. What does AVERAGEIFS return?"
+    ],
+    "o": [
+     "#DIV/0!",
+     "0",
+     "#N/A",
+     "#NAME?"
+    ],
+    "a": 0,
+    "x": [
+     "لا توجد أرقام نحسب متوسطها، فتظهر #DIV/0!. ويمكنك إخفاء الخطأ بدالة IFERROR.",
+     "There are no numbers to average, so #DIV/0! appears. You can hide it with IFERROR."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "تريد متوسط رواتب قسم IT في Giza فقط. أي دالة تناسبك؟",
+     "You want the average IT salary in Giza only. Which function fits?"
+    ],
+    "o": [
+     "AVERAGEIFS",
+     "AVERAGE",
+     "SUMIFS",
+     "COUNTIFS"
+    ],
+    "a": 0,
+    "x": [
+     "المطلوب متوسط وله شرطان معًا، القسم والمدينة، وهذا عمل AVERAGEIFS.",
+     "You need an average with two conditions together, department and city, which is what AVERAGEIFS does."
+    ]
+   }
+  ]
+ },
+ {
+  "index": 45,
+  "stage": 3,
+  "icon": "🔺",
+  "name": {
+   "ar": "MAXIFS",
+   "en": "MAXIFS"
+  },
+  "steps": [
+   {
+    "t": "teach",
+    "m": [
+     "MAXIFS تُرجع أكبر رقم بين الصفوف التي تحقق الشروط. هنا أعلى درجة في الفصل A هي 91، مع أن أعلى درجة في الجدول كله 94.",
+     "MAXIFS returns the largest number among the rows that meet the conditions. Here the top score in class A is 91, even though the top score in the whole table is 94."
+    ],
+    "d": [
+     [
+      "Class",
+      "Gender",
+      "Score"
+     ],
+     [
+      "A",
+      "F",
+      88
+     ],
+     [
+      "B",
+      "M",
+      75
+     ],
+     [
+      "A",
+      "M",
+      91
+     ],
+     [
+      "B",
+      "F",
+      94
+     ],
+     [
+      "A",
+      "F",
+      79
+     ],
+     [
+      "B",
+      "M",
+      82
+     ]
+    ],
+    "h": {
+     "A2": "f",
+     "A4": "f",
+     "A6": "f",
+     "C2": "f",
+     "C4": "f",
+     "C6": "f"
+    },
+    "c": [
+     "=MAXIFS(",
+     "C2:C7",
+     ",",
+     "A2:A7",
+     ",",
+     "\"A\"",
+     ")"
+    ],
+    "r": "91",
+    "more": [
+     {
+      "t": "teach",
+      "m": [
+       "الترتيب هو ترتيب SUMIFS نفسه: مدى الأرقام أولًا ثم أزواج العمود والشرط. وتعمل MAXIFS في إكسل 2019 وما بعده وMicrosoft 365.",
+       "The order is the same as SUMIFS: the number range first, then the column and condition pairs. MAXIFS works in Excel 2019 and later and in Microsoft 365."
+      ],
+      "d": [
+       [
+        "Class",
+        "Gender",
+        "Score",
+        "",
+        "Class"
+       ],
+       [
+        "A",
+        "F",
+        88,
+        "",
+        "B"
+       ],
+       [
+        "B",
+        "M",
+        75,
+        "",
+        ""
+       ],
+       [
+        "A",
+        "M",
+        91,
+        "",
+        ""
+       ],
+       [
+        "B",
+        "F",
+        94,
+        "",
+        ""
+       ],
+       [
+        "A",
+        "F",
+        79,
+        "",
+        ""
+       ],
+       [
+        "B",
+        "M",
+        82,
+        "",
+        ""
+       ]
+      ],
+      "forms": [
+       [
+        "=MAXIFS(C2:C7,A2:A7,\"B\",B2:B7,\"M\")",
+        [
+         "شرطان معًا: الفصل B والنوع M",
+         "Two conditions: class B and gender M"
+        ],
+        "82"
+       ],
+       [
+        "=MAXIFS(C2:C7,A2:A7,E2)",
+        [
+         "الشرط من خلية",
+         "The condition from a cell"
+        ],
+        "94"
+       ],
+       [
+        "=MAXIFS(C2:C7,C2:C7,\"<90\")",
+        [
+         "أكبر رقم تحت 90",
+         "The largest number below 90"
+        ],
+        "88"
+       ],
+       [
+        "=MAXIFS(C2:C7,A2:A7,\"Z\")",
+        [
+         "لا يوجد صف مطابق: تُرجع 0",
+         "No row matches: it returns 0"
+        ],
+        "0"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "ما نتيجة =MAXIFS(C2:C7,A2:A7,\"Cairo\")؟",
+     "What does =MAXIFS(C2:C7,A2:A7,\"Cairo\") return?"
+    ],
+    "o": [
+     "510",
+     "450",
+     "320",
+     "890"
+    ],
+    "a": 0,
+    "x": [
+     "المعادلة نظرت إلى صفوف Cairo فقط: 320 و60 و510، وأكبرها 510.",
+     "The formula looked only at the Cairo rows: 320, 60 and 510, and the largest is 510."
+    ],
+    "d": [
+     [
+      "Store",
+      "Item",
+      "Sales"
+     ],
+     [
+      "Cairo",
+      "Phone",
+      320
+     ],
+     [
+      "Giza",
+      "Phone",
+      450
+     ],
+     [
+      "Cairo",
+      "Case",
+      60
+     ],
+     [
+      "Cairo",
+      "Phone",
+      510
+     ],
+     [
+      "Giza",
+      "Case",
+      85
+     ],
+     [
+      "Giza",
+      "Phone",
+      280
+     ]
+    ]
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة أعلى مبيعات في فرع Giza",
+     "Build a formula for the highest sales in the Giza store"
+    ],
+    "d": [
+     [
+      "Store",
+      "Item",
+      "Sales"
+     ],
+     [
+      "Cairo",
+      "Phone",
+      320
+     ],
+     [
+      "Giza",
+      "Phone",
+      450
+     ],
+     [
+      "Cairo",
+      "Case",
+      60
+     ],
+     [
+      "Cairo",
+      "Phone",
+      510
+     ],
+     [
+      "Giza",
+      "Case",
+      85
+     ],
+     [
+      "Giza",
+      "Phone",
+      280
+     ]
+    ],
+    "b": [
+     "B2:B7",
+     "=MAXIFS(",
+     "MAX(",
+     "A2:A7",
+     "\"Giza\"",
+     ",",
+     "\"Cairo\"",
+     ",",
+     ")",
+     "C2:C7"
+    ],
+    "a": "=MAXIFS(C2:C7,A2:A7,\"Giza\")",
+    "fn": "MAXIFS",
+    "res": 450,
+    "hn": [
+     "تلميح: ستحتاج MAXIFS",
+     "Hint: you will need MAXIFS"
+    ],
+    "x": [
+     "صفوف Giza هي 450 و85 و280، وأكبرها 450.",
+     "The Giza rows are 450, 85 and 280, and the largest is 450."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "ما الفرق بين MAX وMAXIFS؟",
+     "What is the difference between MAX and MAXIFS?"
+    ],
+    "o": [
+     [
+      "MAXIFS تنظر فقط إلى الصفوف التي تحقق الشروط",
+      "MAXIFS only looks at rows that meet the conditions"
+     ],
+     [
+      "MAXIFS تجمع الأرقام الكبيرة",
+      "MAXIFS adds the large numbers"
+     ],
+     [
+      "MAX أحدث من MAXIFS",
+      "MAX is newer than MAXIFS"
+     ],
+     [
+      "لا يوجد فرق",
+      "There is no difference"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "MAX تأخذ المدى كله، أما MAXIFS فتختار الصفوف المطابقة أولًا ثم تُرجع أكبر رقم فيها.",
+     "MAX takes the whole range, while MAXIFS first picks the matching rows and then returns their largest number."
+    ]
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة أعلى مبيعات للصنف Case في فرع Cairo",
+     "Build a formula for the highest Case sales in the Cairo store"
+    ],
+    "d": [
+     [
+      "Store",
+      "Item",
+      "Sales"
+     ],
+     [
+      "Cairo",
+      "Phone",
+      320
+     ],
+     [
+      "Giza",
+      "Phone",
+      450
+     ],
+     [
+      "Cairo",
+      "Case",
+      60
+     ],
+     [
+      "Cairo",
+      "Phone",
+      510
+     ],
+     [
+      "Giza",
+      "Case",
+      85
+     ],
+     [
+      "Giza",
+      "Phone",
+      280
+     ]
+    ],
+    "b": [
+     "=MAXIFS(",
+     "B2:B7",
+     ")",
+     "SUMIFS(",
+     "C2:C7",
+     "\"Phone\"",
+     "\"Cairo\"",
+     ",",
+     ",",
+     ",",
+     "\"Case\"",
+     "C2:C6",
+     ",",
+     "A2:A7"
+    ],
+    "a": "=MAXIFS(C2:C7,A2:A7,\"Cairo\",B2:B7,\"Case\")",
+    "fn": "MAXIFS",
+    "res": 60,
+    "hn": [
+     "تلميح: ستحتاج MAXIFS",
+     "Hint: you will need MAXIFS"
+    ],
+    "x": [
+     "صف واحد فقط يحقق الشرطين معًا، وقيمته 60.",
+     "Only one row meets both conditions, and its value is 60."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "الجدول فيه درجات الفصلين. ما نتيجة المعادلة هذه؟",
+     "The table holds the scores of two classes. What does this formula return?"
+    ],
+    "o": [
+     "82",
+     "94",
+     "75",
+     "91"
+    ],
+    "a": 0,
+    "x": [
+     "الشرطان معًا يختاران طلاب الفصل B من النوع M: الدرجتان 75 و82، وأكبرهما 82.",
+     "Together the conditions pick the class B students with gender M: scores 75 and 82, and the larger is 82."
+    ],
+    "d": [
+     [
+      "Class",
+      "Gender",
+      "Score"
+     ],
+     [
+      "A",
+      "F",
+      88
+     ],
+     [
+      "B",
+      "M",
+      75
+     ],
+     [
+      "A",
+      "M",
+      91
+     ],
+     [
+      "B",
+      "F",
+      94
+     ],
+     [
+      "A",
+      "F",
+      79
+     ],
+     [
+      "B",
+      "M",
+      82
+     ]
+    ],
+    "c": "=MAXIFS(C2:C7,A2:A7,\"B\",B2:B7,\"M\")"
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة تُرجع أعلى درجة في الفصل المكتوب في الخلية E2",
+     "Build a formula for the top score in the class written in cell E2"
+    ],
+    "d": [
+     [
+      "Class",
+      "Gender",
+      "Score",
+      "",
+      "Class"
+     ],
+     [
+      "A",
+      "F",
+      88,
+      "",
+      "B"
+     ],
+     [
+      "B",
+      "M",
+      75,
+      "",
+      ""
+     ],
+     [
+      "A",
+      "M",
+      91,
+      "",
+      ""
+     ],
+     [
+      "B",
+      "F",
+      94,
+      "",
+      ""
+     ],
+     [
+      "A",
+      "F",
+      79,
+      "",
+      ""
+     ],
+     [
+      "B",
+      "M",
+      82,
+      "",
+      ""
+     ]
+    ],
+    "b": [
+     "E2",
+     "B2:B7",
+     "C2:C7",
+     "MAX(",
+     ",",
+     "=MAXIFS(",
+     ")",
+     "A2:A7",
+     "\"E2\"",
+     ","
+    ],
+    "a": "=MAXIFS(C2:C7,A2:A7,E2)",
+    "fn": "MAXIFS",
+    "res": 94,
+    "hn": [
+     "تلميح: ستحتاج MAXIFS",
+     "Hint: you will need MAXIFS"
+    ],
+    "x": [
+     "الخلية E2 فيها B، فالنتيجة أعلى درجة في الفصل B. وعندما تغيّر الحرف في الخلية تتغيّر النتيجة وحدها.",
+     "Cell E2 holds B, so the result is the top score in class B. Change the letter in the cell and the result changes by itself."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "لا يوجد أي صف يحقق شرط MAXIFS. ما النتيجة؟",
+     "No row meets the MAXIFS condition. What is the result?"
+    ],
+    "o": [
+     "0",
+     "#DIV/0!",
+     "#N/A",
+     "#VALUE!"
+    ],
+    "a": 0,
+    "x": [
+     "MAXIFS تُرجع 0 وليس خطأ، فراجع كتابة الشرط إذا رأيت صفرًا لا تتوقعه.",
+     "MAXIFS returns 0, not an error, so check the spelling of the condition if you see a zero you did not expect."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "ما الترتيب الصحيح داخل MAXIFS؟",
+     "What is the correct order inside MAXIFS?"
+    ],
+    "o": [
+     [
+      "مدى الأرقام، ثم عمود الشرط، ثم الشرط",
+      "Number range, condition column, condition"
+     ],
+     [
+      "عمود الشرط، ثم الشرط، ثم مدى الأرقام",
+      "Condition column, condition, number range"
+     ],
+     [
+      "الشرط، ثم مدى الأرقام، ثم عمود الشرط",
+      "Condition, number range, condition column"
+     ],
+     [
+      "أي ترتيب صحيح",
+      "Any order works"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "مدى الأرقام يأتي أولًا، مثل كل الدوال التي تنتهي بحرفي IFS وتعمل على أرقام.",
+     "The number range comes first, as in SUMIFS and AVERAGEIFS."
+    ]
+   }
+  ]
+ },
+ {
+  "index": 46,
+  "stage": 3,
+  "icon": "🔻",
+  "name": {
+   "ar": "MINIFS",
+   "en": "MINIFS"
+  },
+  "steps": [
+   {
+    "t": "teach",
+    "m": [
+     "MINIFS تُرجع أصغر رقم بين الصفوف التي تحقق الشروط. هنا أرخص سعر للصنف Rice بين الموردين هو 29.",
+     "MINIFS returns the smallest number among the rows that meet the conditions. Here the cheapest Rice price among the suppliers is 29."
+    ],
+    "d": [
+     [
+      "Supplier",
+      "Item",
+      "Price"
+     ],
+     [
+      "Nour",
+      "Rice",
+      32
+     ],
+     [
+      "Amal",
+      "Rice",
+      29
+     ],
+     [
+      "Nour",
+      "Oil",
+      75
+     ],
+     [
+      "Badr",
+      "Rice",
+      35
+     ],
+     [
+      "Amal",
+      "Oil",
+      81
+     ],
+     [
+      "Badr",
+      "Oil",
+      70
+     ]
+    ],
+    "h": {
+     "B2": "f",
+     "B3": "f",
+     "B5": "f",
+     "C2": "f",
+     "C3": "f",
+     "C5": "f"
+    },
+    "c": [
+     "=MINIFS(",
+     "C2:C7",
+     ",",
+     "B2:B7",
+     ",",
+     "\"Rice\"",
+     ")"
+    ],
+    "r": "29",
+    "more": [
+     {
+      "t": "teach",
+      "m": [
+       "MINIFS مفيدة عندما تريد أقل سعر أو أول تاريخ أو أقصر وقت. وتعمل مثل MAXIFS في إكسل 2019 وما بعده وMicrosoft 365.",
+       "MINIFS helps when you want the lowest price, the first date or the shortest time. Like MAXIFS, it works in Excel 2019 and later and in Microsoft 365."
+      ],
+      "d": [
+       [
+        "Supplier",
+        "Item",
+        "Price",
+        "",
+        "Item"
+       ],
+       [
+        "Nour",
+        "Rice",
+        32,
+        "",
+        "Oil"
+       ],
+       [
+        "Amal",
+        "Rice",
+        29,
+        "",
+        ""
+       ],
+       [
+        "Nour",
+        "Oil",
+        75,
+        "",
+        ""
+       ],
+       [
+        "Badr",
+        "Rice",
+        35,
+        "",
+        ""
+       ],
+       [
+        "Amal",
+        "Oil",
+        81,
+        "",
+        ""
+       ],
+       [
+        "Badr",
+        "Oil",
+        70,
+        "",
+        ""
+       ]
+      ],
+      "forms": [
+       [
+        "=MINIFS(C2:C7,B2:B7,E2)",
+        [
+         "الشرط من خلية: Oil",
+         "The condition from a cell: Oil"
+        ],
+        "70"
+       ],
+       [
+        "=MINIFS(C2:C7,B2:B7,\"Oil\",A2:A7,\"<>Badr\")",
+        [
+         "أرخص Oil باستثناء المورد Badr",
+         "The cheapest Oil without the supplier Badr"
+        ],
+        "75"
+       ],
+       [
+        "=MINIFS(C2:C7,C2:C7,\">30\")",
+        [
+         "أصغر سعر أكبر من 30",
+         "The smallest price above 30"
+        ],
+        "32"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "ما نتيجة =MINIFS(C2:C7,A2:A7,\"Amal\")؟",
+     "What does =MINIFS(C2:C7,A2:A7,\"Amal\") return?"
+    ],
+    "o": [
+     "29",
+     "81",
+     "32",
+     "70"
+    ],
+    "a": 0,
+    "x": [
+     "أسعار Amal هي 29 و81، وأصغرهما 29.",
+     "Amal's prices are 29 and 81, and the smaller is 29."
+    ],
+    "d": [
+     [
+      "Supplier",
+      "Item",
+      "Price"
+     ],
+     [
+      "Nour",
+      "Rice",
+      32
+     ],
+     [
+      "Amal",
+      "Rice",
+      29
+     ],
+     [
+      "Nour",
+      "Oil",
+      75
+     ],
+     [
+      "Badr",
+      "Rice",
+      35
+     ],
+     [
+      "Amal",
+      "Oil",
+      81
+     ],
+     [
+      "Badr",
+      "Oil",
+      70
+     ]
+    ]
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة أرخص سعر للصنف Oil",
+     "Build a formula for the cheapest Oil price"
+    ],
+    "d": [
+     [
+      "Supplier",
+      "Item",
+      "Price"
+     ],
+     [
+      "Nour",
+      "Rice",
+      32
+     ],
+     [
+      "Amal",
+      "Rice",
+      29
+     ],
+     [
+      "Nour",
+      "Oil",
+      75
+     ],
+     [
+      "Badr",
+      "Rice",
+      35
+     ],
+     [
+      "Amal",
+      "Oil",
+      81
+     ],
+     [
+      "Badr",
+      "Oil",
+      70
+     ]
+    ],
+    "b": [
+     "B2:B7",
+     "C2:C7",
+     "MIN(",
+     "=MINIFS(",
+     "\"Oil\"",
+     "A2:A7",
+     "\"Rice\"",
+     ",",
+     ")",
+     ","
+    ],
+    "a": "=MINIFS(C2:C7,B2:B7,\"Oil\")",
+    "fn": "MINIFS",
+    "res": 70,
+    "hn": [
+     "تلميح: ستحتاج MINIFS",
+     "Hint: you will need MINIFS"
+    ],
+    "x": [
+     "أسعار Oil هي 75 و81 و70، وأصغرها 70 من المورد Badr.",
+     "The Oil prices are 75, 81 and 70, and the smallest is 70 from Badr."
+    ]
+   },
+   {
+    "t": "teach",
+    "m": [
+     "الأصفار تُفسد أصغر قيمة. الكمية 0 هنا تعني أن الصنف نفد، فنضيف الشرط \">0\" على عمود الأرقام نفسه لنتجاهلها.",
+     "Zeros spoil the smallest value. Here a quantity of 0 means the item ran out, so we add the condition \">0\" on the number column itself to skip it."
+    ],
+    "d": [
+     [
+      "Item",
+      "Store",
+      "Qty"
+     ],
+     [
+      "Pen",
+      "Main",
+      0
+     ],
+     [
+      "Bag",
+      "Main",
+      12
+     ],
+     [
+      "Cap",
+      "Branch",
+      7
+     ],
+     [
+      "Pen",
+      "Branch",
+      25
+     ],
+     [
+      "Bag",
+      "Branch",
+      0
+     ],
+     [
+      "Cap",
+      "Main",
+      18
+     ]
+    ],
+    "h": {
+     "C2": "f",
+     "C4": "f",
+     "C6": "f"
+    },
+    "c": [
+     "=MINIFS(",
+     "C2:C7",
+     ",",
+     "C2:C7",
+     ",",
+     "\">0\"",
+     ")"
+    ],
+    "r": "7"
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة أقل كمية في المخزن Main مع تجاهل الأصفار",
+     "Build a formula for the lowest quantity in the Main store, skipping zeros"
+    ],
+    "d": [
+     [
+      "Item",
+      "Store",
+      "Qty"
+     ],
+     [
+      "Pen",
+      "Main",
+      0
+     ],
+     [
+      "Bag",
+      "Main",
+      12
+     ],
+     [
+      "Cap",
+      "Branch",
+      7
+     ],
+     [
+      "Pen",
+      "Branch",
+      25
+     ],
+     [
+      "Bag",
+      "Branch",
+      0
+     ],
+     [
+      "Cap",
+      "Main",
+      18
+     ]
+    ],
+    "b": [
+     "\"Main\"",
+     "\">0\"",
+     ",",
+     ",",
+     "\"<0\"",
+     "=MINIFS(",
+     "A2:A7",
+     ")",
+     "C2:C7",
+     ",",
+     ",",
+     "\"Branch\"",
+     "B2:B7",
+     "C2:C7"
+    ],
+    "a": "=MINIFS(C2:C7,B2:B7,\"Main\",C2:C7,\">0\")",
+    "fn": "MINIFS",
+    "res": 12,
+    "hn": [
+     "تلميح: ستحتاج MINIFS",
+     "Hint: you will need MINIFS"
+    ],
+    "x": [
+     "كميات المخزن Main هي 0 و12 و18. الشرط الثاني تجاهل الصفر فكانت النتيجة 12.",
+     "The Main quantities are 0, 12 and 18. The second condition skipped the zero, so the result is 12."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "ما نتيجة المعادلة هذه؟",
+     "What does this formula return?"
+    ],
+    "o": [
+     "0",
+     "25",
+     "7",
+     "12"
+    ],
+    "a": 0,
+    "x": [
+     "لم نضع شرطًا يتجاهل الأصفار، والصنف Bag كميته 0 في هذا المخزن، فهي الأصغر.",
+     "There is no condition to skip zeros, and Bag has a quantity of 0 in Branch, so it is the smallest."
+    ],
+    "d": [
+     [
+      "Item",
+      "Store",
+      "Qty"
+     ],
+     [
+      "Pen",
+      "Main",
+      0
+     ],
+     [
+      "Bag",
+      "Main",
+      12
+     ],
+     [
+      "Cap",
+      "Branch",
+      7
+     ],
+     [
+      "Pen",
+      "Branch",
+      25
+     ],
+     [
+      "Bag",
+      "Branch",
+      0
+     ],
+     [
+      "Cap",
+      "Main",
+      18
+     ]
+    ],
+    "c": "=MINIFS(C2:C7,B2:B7,\"Branch\")"
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "كيف تجعل MINIFS تتجاهل الأصفار؟",
+     "How do you make MINIFS skip zeros?"
+    ],
+    "o": [
+     [
+      "أضيف الشرط \">0\" على عمود الأرقام",
+      "Add the condition \">0\" on the number column"
+     ],
+     [
+      "أحذف عمود الأرقام",
+      "Delete the number column"
+     ],
+     [
+      "أكتب 0 في آخر المعادلة",
+      "Write 0 at the end of the formula"
+     ],
+     [
+      "تتجاهلها وحدها دائمًا",
+      "It always skips them by itself"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "عمود الأرقام نفسه يمكن أن يكون عمود شرط أيضًا، فنكتب المدى مرتين.",
+     "The number column can also be a condition column, so its range is written twice."
+    ]
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة أرخص سعر عند المورد Nour للصنف المكتوب في E2",
+     "Build a formula for Nour's cheapest price for the item in E2"
+    ],
+    "d": [
+     [
+      "Supplier",
+      "Item",
+      "Price",
+      "",
+      "Item"
+     ],
+     [
+      "Nour",
+      "Rice",
+      32,
+      "",
+      "Oil"
+     ],
+     [
+      "Amal",
+      "Rice",
+      29,
+      "",
+      ""
+     ],
+     [
+      "Nour",
+      "Oil",
+      75,
+      "",
+      ""
+     ],
+     [
+      "Badr",
+      "Rice",
+      35,
+      "",
+      ""
+     ],
+     [
+      "Amal",
+      "Oil",
+      81,
+      "",
+      ""
+     ],
+     [
+      "Badr",
+      "Oil",
+      70,
+      "",
+      ""
+     ]
+    ],
+    "b": [
+     "MAXIFS(",
+     "\"E2\"",
+     "C2:C7",
+     "B2:B7",
+     "\"Nour\"",
+     "E2",
+     "\"Badr\"",
+     "=MINIFS(",
+     ",",
+     ",",
+     ")",
+     "A2:A7",
+     ",",
+     ","
+    ],
+    "a": "=MINIFS(C2:C7,A2:A7,\"Nour\",B2:B7,E2)",
+    "fn": "MINIFS",
+    "res": 75,
+    "hn": [
+     "تلميح: ستحتاج MINIFS",
+     "Hint: you will need MINIFS"
+    ],
+    "x": [
+     "الشرط الأول نص مكتوب والثاني من الخلية E2 وفيها Oil، فالسعر 75.",
+     "The first condition is typed text and the second comes from cell E2, which holds Oil, so the price is 75."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "تريد أقصر وقت توصيل في مدينة واحدة فقط. أي دالة تناسبك؟",
+     "You want the shortest delivery time in one city only. Which function fits?"
+    ],
+    "o": [
+     "MINIFS",
+     "MIN",
+     "MAXIFS",
+     "COUNTIFS"
+    ],
+    "a": 0,
+    "x": [
+     "المطلوب أصغر قيمة مع شرط المدينة، وهذا عمل MINIFS. أما MIN فتنظر إلى كل المدن.",
+     "You need the smallest value with a city condition, which is what MINIFS does. MIN would look at every city."
+    ]
+   }
+  ]
+ },
+ {
+  "index": 47,
+  "stage": 3,
   "icon": "⚖️",
   "name": {
    "ar": "MEDIAN",
@@ -17510,7 +19253,7 @@
   ]
  },
  {
-  "index": 45,
+  "index": 48,
   "stage": 3,
   "icon": "🥇",
   "name": {
@@ -17991,7 +19734,7 @@
   ]
  },
  {
-  "index": 46,
+  "index": 49,
   "stage": 3,
   "icon": "🏅",
   "name": {
@@ -18452,7 +20195,1467 @@
   ]
  },
  {
-  "index": 47,
+  "index": 50,
+  "stage": 3,
+  "icon": "〰️",
+  "name": {
+   "ar": "STDEV",
+   "en": "STDEV"
+  },
+  "steps": [
+   {
+    "t": "teach",
+    "m": [
+     "متوسط المبيعات في Shop وCafe واحد، وهو 50. لكن أرقام Shop متقاربة وأرقام Cafe تعلو وتهبط. STDEV.S تقيس هذا التباعد عن المتوسط، وكلما كبر الناتج كانت الأرقام أقل ثباتًا.",
+     "Shop and Cafe have the same average sales, 50. But the Shop numbers stay close together while the Cafe ones swing up and down. STDEV.S measures that distance from the average, and a bigger result means less steady numbers."
+    ],
+    "d": [
+     [
+      "Day",
+      "Shop",
+      "Cafe"
+     ],
+     [
+      "Sat",
+      48,
+      30
+     ],
+     [
+      "Sun",
+      52,
+      70
+     ],
+     [
+      "Mon",
+      48,
+      30
+     ],
+     [
+      "Tue",
+      52,
+      70
+     ],
+     [
+      "Wed",
+      50,
+      50
+     ]
+    ],
+    "h": {
+     "B2": "f",
+     "B3": "f",
+     "B4": "f",
+     "B5": "f",
+     "B6": "f"
+    },
+    "c": [
+     "=STDEV.S(",
+     "B2:B6",
+     ")"
+    ],
+    "r": "2",
+    "more": [
+     {
+      "t": "teach",
+      "m": [
+       "توجد نسختان. STDEV.S لعيّنة من البيانات، وSTDEV.P إذا كانت لديك كل البيانات. وSTDEV اسم قديم يعطي نتيجة STDEV.S نفسها.",
+       "There are two versions. STDEV.S is for a sample of the data, and STDEV.P is for when you have all of it. STDEV is an older name that gives the same result as STDEV.S."
+      ],
+      "d": [
+       [
+        "Day",
+        "Shop",
+        "Cafe"
+       ],
+       [
+        "Sat",
+        48,
+        30
+       ],
+       [
+        "Sun",
+        52,
+        70
+       ],
+       [
+        "Mon",
+        48,
+        30
+       ],
+       [
+        "Tue",
+        52,
+        70
+       ],
+       [
+        "Wed",
+        50,
+        50
+       ]
+      ],
+      "forms": [
+       [
+        "=STDEV.S(C2:C6)",
+        [
+         "تباعد أكبر بكثير في Cafe",
+         "A much wider spread in Cafe"
+        ],
+        "20"
+       ],
+       [
+        "=STDEV.P(B2:B6)",
+        [
+         "كل البيانات وليست عيّنة",
+         "All the data, not a sample"
+        ],
+        "1.79"
+       ],
+       [
+        "=STDEV(B2:B6)",
+        [
+         "الاسم القديم، وما زال يعمل",
+         "The older name, which still works"
+        ],
+        "2"
+       ],
+       [
+        "=STDEV.S(B2)",
+        [
+         "رقم واحد لا يكفي لقياس التباعد",
+         "One number is not enough to measure spread"
+        ],
+        "#DIV/0!"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "متجران متوسط مبيعاتهما واحد، والأول STDEV له 3 والثاني 25. أيهما أسهل في توقع مبيعات الغد؟",
+     "Two shops have the same average sales. The first has a STDEV of 3 and the second 25. Whose sales are easier to predict for tomorrow?"
+    ],
+    "o": [
+     [
+      "الأول",
+      "The first"
+     ],
+     [
+      "الثاني",
+      "The second"
+     ],
+     [
+      "كلاهما سواء",
+      "Both the same"
+     ],
+     [
+      "لا علاقة للدالة بذلك",
+      "The function says nothing about it"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "أرقام الأول تبقى قريبة من متوسطها كل يوم.",
+     "The first shop's numbers stay close to its average every day."
+    ]
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة تقيس تباعد مبيعات Cafe، والأيام عيّنة",
+     "Build a formula that measures the spread of the Cafe sales, where the days are a sample"
+    ],
+    "d": [
+     [
+      "Day",
+      "Shop",
+      "Cafe"
+     ],
+     [
+      "Sat",
+      48,
+      30
+     ],
+     [
+      "Sun",
+      52,
+      70
+     ],
+     [
+      "Mon",
+      48,
+      30
+     ],
+     [
+      "Tue",
+      52,
+      70
+     ],
+     [
+      "Wed",
+      50,
+      50
+     ]
+    ],
+    "b": [
+     "B2:B6",
+     "AVERAGE(",
+     "=STDEV.S(",
+     "C2:C6",
+     ")",
+     "STDEV.P("
+    ],
+    "a": "=STDEV.S(C2:C6)",
+    "fn": "STDEV.S",
+    "res": 20,
+    "hn": [
+     "تلميح: ستحتاج STDEV.S",
+     "Hint: you will need STDEV.S"
+    ],
+    "x": [
+     "المتوسط 50، وأغلب الأيام تبعد عنه 20 تقريبًا.",
+     "The average is 50 and most days sit about 20 away from it."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "سألت 50 عميلًا من أصل 3000 عن رضاهم. أي دالة تقيس تباعد إجاباتهم؟",
+     "You asked 50 of your 3000 customers how satisfied they are. Which function measures the spread of their answers?"
+    ],
+    "o": [
+     "STDEV.S",
+     "STDEV.P",
+     "COUNT",
+     "MEDIAN"
+    ],
+    "a": 0,
+    "x": [
+     "الخمسون جزء من الكل، أي عيّنة. إذا سألت كل العملاء فاستخدم STDEV.P.",
+     "The 50 are part of the whole, so they are a sample. If you asked every customer, use STDEV.P."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "ما نتيجة =STDEV.S(B2:B4)؟",
+     "What does =STDEV.S(B2:B4) return?"
+    ],
+    "o": [
+     "0",
+     "20",
+     "1",
+     "#DIV/0!"
+    ],
+    "a": 0,
+    "x": [
+     "كل الأرقام تساوي المتوسط، فلا يوجد أي تباعد.",
+     "Every number equals the average, so there is no spread at all."
+    ],
+    "d": [
+     [
+      "Day",
+      "Price"
+     ],
+     [
+      "Sat",
+      20
+     ],
+     [
+      "Sun",
+      20
+     ],
+     [
+      "Mon",
+      20
+     ]
+    ]
+   },
+   {
+    "t": "teach",
+    "m": [
+     "استخدم الدالة لتحدد المدى المعتاد. اطرح ضعف ناتجها من المتوسط، ثم أضفه إليه. القيمة خارج هذا المدى تستحق المراجعة، وليست خطأً بالضرورة.",
+     "Use the function to set the usual range. Subtract twice its result from the average, then add it. A value outside that range is worth checking, though it is not always a mistake."
+    ],
+    "d": [
+     [
+      "Day",
+      "Shop",
+      "Cafe"
+     ],
+     [
+      "Sat",
+      48,
+      30
+     ],
+     [
+      "Sun",
+      52,
+      70
+     ],
+     [
+      "Mon",
+      48,
+      30
+     ],
+     [
+      "Tue",
+      52,
+      70
+     ],
+     [
+      "Wed",
+      50,
+      50
+     ]
+    ],
+    "h": {},
+    "forms": [
+     [
+      "=AVERAGE(B2:B6)-2*STDEV.S(B2:B6)",
+      [
+       "أقل قيمة معتادة",
+       "The lowest usual value"
+      ],
+      "46"
+     ],
+     [
+      "=AVERAGE(B2:B6)+2*STDEV.S(B2:B6)",
+      [
+       "أعلى قيمة معتادة",
+       "The highest usual value"
+      ],
+      "54"
+     ]
+    ]
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة تُرجع Check إذا كان الرقم في C2 يبعد عن متوسط Shop أكثر من ضعف STDEV.S، وإلا تُرجع OK",
+     "Build a formula that returns Check when C2 is more than twice STDEV.S away from the Shop average, and OK otherwise"
+    ],
+    "d": [
+     [
+      "Day",
+      "Shop",
+      "New day"
+     ],
+     [
+      "Sat",
+      48,
+      57
+     ],
+     [
+      "Sun",
+      52,
+      ""
+     ],
+     [
+      "Mon",
+      48,
+      ""
+     ],
+     [
+      "Tue",
+      52,
+      ""
+     ],
+     [
+      "Wed",
+      50,
+      ""
+     ]
+    ],
+    "b": [
+     "C2-",
+     ")",
+     ",",
+     "=IF(",
+     "\"Check\"",
+     ")",
+     "SUM(B2:B6)",
+     "AVERAGE(B2:B6)",
+     "ABS(",
+     "<2*",
+     ">2*",
+     ",",
+     "STDEV.S(B2:B6)",
+     "\"OK\""
+    ],
+    "a": "=IF(ABS(C2-AVERAGE(B2:B6))>2*STDEV.S(B2:B6),\"Check\",\"OK\")",
+    "fn": "STDEV.S",
+    "res": "Check",
+    "hn": [
+     "تلميح: ستحتاج IF وABS وSTDEV.S",
+     "Hint: you will need IF, ABS and STDEV.S"
+    ],
+    "x": [
+     "الرقم 57 يبعد 7 عن المتوسط، والحد المسموح 4. وABS تجعل الفرق موجبًا في الاتجاهين.",
+     "57 is 7 away from the average and the limit is 4. ABS keeps the gap positive in both directions."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "الأرقام في العمود بالجنيه. ما وحدة ناتج STDEV.S؟",
+     "The numbers in the column are in pounds. What unit is the STDEV.S result in?"
+    ],
+    "o": [
+     [
+      "الجنيه",
+      "Pounds"
+     ],
+     [
+      "نسبة مئوية",
+      "A percentage"
+     ],
+     [
+      "عدد الأيام",
+      "Number of days"
+     ],
+     [
+      "بلا وحدة دائمًا",
+      "Never any unit"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "الناتج بوحدة الأرقام نفسها، ولذلك تستطيع جمعه على المتوسط أو طرحه منه.",
+     "The result uses the same unit as the numbers, which is why you can add it to the average or subtract it."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "متى لا يكفي المتوسط وحده؟",
+     "When is the average alone not enough?"
+    ],
+    "o": [
+     [
+      "عندما تختلف الأرقام كثيرًا فيما بينها",
+      "When the numbers differ a lot from each other"
+     ],
+     [
+      "عندما تكون الأرقام متساوية",
+      "When the numbers are equal"
+     ],
+     [
+      "عندما يكون العمود مرتبًا",
+      "When the column is sorted"
+     ],
+     [
+      "عندما تكون الأرقام موجبة",
+      "When the numbers are positive"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "رقمان مثل 1 و99 متوسطهما 50، وكلاهما بعيد عنه.",
+     "Two numbers like 1 and 99 average 50, and neither is close to it."
+    ]
+   }
+  ]
+ },
+ {
+  "index": 51,
+  "stage": 3,
+  "icon": "🎚️",
+  "name": {
+   "ar": "PERCENTILE",
+   "en": "PERCENTILE"
+  },
+  "steps": [
+   {
+    "t": "teach",
+    "m": [
+     "PERCENTILE.INC تُرجع القيمة التي يقع تحتها جزء تحدده من الأرقام. النسبة 0.75 تعني أن ثلاثة أرباع الطلبات تقريبًا وصلت في 40 دقيقة أو أقل. ولا يلزم أن يكون العمود مرتبًا.",
+     "PERCENTILE.INC returns the value that a chosen share of the numbers falls under. A share of 0.75 means about three quarters of the orders arrived in 40 minutes or less. The column does not need to be sorted."
+    ],
+    "d": [
+     [
+      "Order",
+      "Minutes"
+     ],
+     [
+      "D-1",
+      30
+     ],
+     [
+      "D-2",
+      20
+     ],
+     [
+      "D-3",
+      60
+     ],
+     [
+      "D-4",
+      25
+     ],
+     [
+      "D-5",
+      40
+     ]
+    ],
+    "h": {
+     "B2": "f",
+     "B3": "f",
+     "B4": "f",
+     "B5": "f",
+     "B6": "f"
+    },
+    "c": [
+     "=PERCENTILE.INC(",
+     "B2:B6",
+     ",",
+     "0.75",
+     ")"
+    ],
+    "r": "40",
+    "more": [
+     {
+      "t": "teach",
+      "m": [
+       "النسبة رقم من 0 إلى 1. وPERCENTILE اسم قديم للدالة نفسها.",
+       "The share is a number from 0 to 1. PERCENTILE is the older name of the same function."
+      ],
+      "d": [
+       [
+        "Order",
+        "Minutes"
+       ],
+       [
+        "D-1",
+        30
+       ],
+       [
+        "D-2",
+        20
+       ],
+       [
+        "D-3",
+        60
+       ],
+       [
+        "D-4",
+        25
+       ],
+       [
+        "D-5",
+        40
+       ]
+      ],
+      "forms": [
+       [
+        "=PERCENTILE.INC(B2:B6,0.5)",
+        [
+         "النصف، وهو ناتج MEDIAN نفسه",
+         "Half, the same result as MEDIAN"
+        ],
+        "30"
+       ],
+       [
+        "=PERCENTILE.INC(B2:B6,1)",
+        [
+         "أكبر رقم، مثل MAX",
+         "The largest number, like MAX"
+        ],
+        "60"
+       ],
+       [
+        "=PERCENTILE(B2:B6,0.75)",
+        [
+         "الاسم القديم",
+         "The older name"
+        ],
+        "40"
+       ],
+       [
+        "=PERCENTILE.INC(B2:B6,75)",
+        [
+         "النسبة أكبر من 1",
+         "The share is above 1"
+        ],
+        "#NUM!"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "ما نتيجة =PERCENTILE.INC(B2:B6,0.25)؟",
+     "What does =PERCENTILE.INC(B2:B6,0.25) return?"
+    ],
+    "o": [
+     "25",
+     "20",
+     "30",
+     "15"
+    ],
+    "a": 0,
+    "x": [
+     "رتّب الأرقام في ذهنك، فالربع الأول ينتهي عند ثاني أصغر رقم من خمسة.",
+     "Sort the numbers in your head, and the first quarter ends at the second smallest of the five."
+    ],
+    "d": [
+     [
+      "Order",
+      "Minutes"
+     ],
+     [
+      "D-1",
+      30
+     ],
+     [
+      "D-2",
+      20
+     ],
+     [
+      "D-3",
+      60
+     ],
+     [
+      "D-4",
+      25
+     ],
+     [
+      "D-5",
+      40
+     ]
+    ]
+   },
+   {
+    "t": "teach",
+    "m": [
+     "إذا وقعت النسبة بين رقمين، تحسب الدالة قيمة بينهما. ولهذا قد يظهر رقم غير موجود في العمود.",
+     "When the share falls between two numbers, the function works out a value between them. That is why you may see a number that is not in the column."
+    ],
+    "d": [
+     [
+      "Order",
+      "Minutes"
+     ],
+     [
+      "D-1",
+      30
+     ],
+     [
+      "D-2",
+      20
+     ],
+     [
+      "D-3",
+      60
+     ],
+     [
+      "D-4",
+      25
+     ],
+     [
+      "D-5",
+      40
+     ]
+    ],
+    "h": {},
+    "forms": [
+     [
+      "=PERCENTILE.INC(B2:B6,0.9)",
+      [
+       "قيمة بين 40 و60",
+       "A value between 40 and 60"
+      ],
+      "52"
+     ],
+     [
+      "=PERCENTILE.INC(B2:B6,0.1)",
+      [
+       "قيمة بين 20 و25",
+       "A value between 20 and 25"
+      ],
+      "22"
+     ]
+    ]
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة تُرجع المدة التي وصل خلالها 90% من الطلبات تقريبًا",
+     "Build a formula that returns the time within which about 90% of the orders arrived"
+    ],
+    "d": [
+     [
+      "Order",
+      "Minutes"
+     ],
+     [
+      "D-1",
+      30
+     ],
+     [
+      "D-2",
+      20
+     ],
+     [
+      "D-3",
+      60
+     ],
+     [
+      "D-4",
+      25
+     ],
+     [
+      "D-5",
+      40
+     ]
+    ],
+    "b": [
+     ")",
+     "0.9",
+     "B2:B6",
+     "90",
+     "=PERCENTILE.INC(",
+     ",",
+     "MAX(",
+     "0.1"
+    ],
+    "a": "=PERCENTILE.INC(B2:B6,0.9)",
+    "fn": "PERCENTILE.INC",
+    "res": 52,
+    "hn": [
+     "تلميح: ستحتاج PERCENTILE.INC",
+     "Hint: you will need PERCENTILE.INC"
+    ],
+    "x": [
+     "تكتب النسبة 0.9 أو 90%، ولا تكتب 90 وحدها.",
+     "Write the share as 0.9 or 90%, not as 90 on its own."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "تريد أن تعد العملاء بمدة توصيل تتحقق في أغلب الطلبات. أي رقم أنسب؟",
+     "You want to promise customers a delivery time that most orders meet. Which number suits best?"
+    ],
+    "o": [
+     [
+      "المدة التي لا يتجاوزها 90% من الطلبات",
+      "The time that 90% of orders do not exceed"
+     ],
+     [
+      "متوسط المدة",
+      "The average time"
+     ],
+     [
+      "أقل مدة",
+      "The shortest time"
+     ],
+     [
+      "عدد الطلبات",
+      "The number of orders"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "المتوسط قد يتجاوزه عدد كبير من الطلبات، أما هذا الرقم فلا يتجاوزه إلا القليل.",
+     "Many orders can run past the average, while only a few run past this number."
+    ]
+   },
+   {
+    "t": "teach",
+    "m": [
+     "لتجد أعلى الربع في قائمة، قارن كل رقم بناتج النسبة 0.75. ثبّتنا النطاق بعلامة $ حتى لا يتحرك عند النسخ.",
+     "To find the top quarter of a list, compare each number with the result for a share of 0.75. The range is locked with $ so it does not move when copied."
+    ],
+    "d": [
+     [
+      "Name",
+      "Sales"
+     ],
+     [
+      "Ali",
+      70
+     ],
+     [
+      "Mona",
+      90
+     ],
+     [
+      "Omar",
+      50
+     ],
+     [
+      "Sara",
+      60
+     ],
+     [
+      "Huda",
+      80
+     ]
+    ],
+    "h": {},
+    "forms": [
+     [
+      "=IF(B3>=PERCENTILE.INC($B$2:$B$6,0.75),\"Top\",\"-\")",
+      [
+       "مبيعات Mona ضمن أعلى الربع",
+       "Mona's sales are in the top quarter"
+      ],
+      "Top"
+     ],
+     [
+      "=IF(B4>=PERCENTILE.INC($B$2:$B$6,0.75),\"Top\",\"-\")",
+      [
+       "مبيعات Omar أقل من الحد",
+       "Omar's sales are below the limit"
+      ],
+      "-"
+     ]
+    ]
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة تُرجع Top إذا كان رقم الصف 6 ضمن أعلى الربع، وإلا تُرجع علامة -",
+     "Build a formula that returns Top when the number in row 6 is in the top quarter, and - otherwise"
+    ],
+    "d": [
+     [
+      "Name",
+      "Sales"
+     ],
+     [
+      "Ali",
+      70
+     ],
+     [
+      "Mona",
+      90
+     ],
+     [
+      "Omar",
+      50
+     ],
+     [
+      "Sara",
+      60
+     ],
+     [
+      "Huda",
+      80
+     ]
+    ],
+    "b": [
+     "\"-\"",
+     ")",
+     "=IF(",
+     ",",
+     "\"Top\"",
+     "$B$2:$B$6",
+     ">=",
+     "<=",
+     "0.25",
+     "PERCENTILE.INC(",
+     "0.75",
+     ")",
+     "B6",
+     ",",
+     ","
+    ],
+    "a": "=IF(B6>=PERCENTILE.INC($B$2:$B$6,0.75),\"Top\",\"-\")",
+    "fn": "PERCENTILE.INC",
+    "res": "Top",
+    "hn": [
+     "تلميح: ستحتاج IF وبداخلها PERCENTILE.INC",
+     "Hint: you will need IF with PERCENTILE.INC inside it"
+    ],
+    "x": [
+     "الحد هنا 80، ومبيعات الصف 6 تساويه، وعلامة >= تقبل التساوي.",
+     "The limit here is 80 and row 6 matches it, and >= accepts a tie."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "كتبت =PERCENTILE.INC(B2:B6,90) فظهر #NUM!. ما التصحيح؟",
+     "You wrote =PERCENTILE.INC(B2:B6,90) and got #NUM!. What fixes it?"
+    ],
+    "o": [
+     [
+      "كتابة 0.9 بدل 90",
+      "Writing 0.9 instead of 90"
+     ],
+     [
+      "ترتيب العمود أولًا",
+      "Sorting the column first"
+     ],
+     [
+      "حذف العناوين",
+      "Deleting the headers"
+     ],
+     [
+      "تنسيق الخلية كنص",
+      "Formatting the cell as text"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "النسبة يجب أن تكون بين 0 و1، ويمكن كتابتها 90% أيضًا.",
+     "The share must be between 0 and 1, and you can also write it as 90%."
+    ],
+    "d": [
+     [
+      "Order",
+      "Minutes"
+     ],
+     [
+      "D-1",
+      30
+     ],
+     [
+      "D-2",
+      20
+     ],
+     [
+      "D-3",
+      60
+     ],
+     [
+      "D-4",
+      25
+     ],
+     [
+      "D-5",
+      40
+     ]
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "ما الفرق بين LARGE وPERCENTILE.INC؟",
+     "What is the difference between LARGE and PERCENTILE.INC?"
+    ],
+    "o": [
+     [
+      "LARGE تأخذ ترتيبًا، وPERCENTILE.INC تأخذ نسبة",
+      "LARGE takes a position, PERCENTILE.INC takes a share"
+     ],
+     [
+      "LARGE للنصوص فقط",
+      "LARGE is only for text"
+     ],
+     [
+      "PERCENTILE.INC تحتاج عمودًا مرتبًا",
+      "PERCENTILE.INC needs a sorted column"
+     ],
+     [
+      "لا يوجد فرق",
+      "There is no difference"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "النسبة تبقى صالحة مهما زادت الصفوف، أما الترتيب فتغيّره بنفسك.",
+     "A share still works as rows are added, while a position has to be changed by hand."
+    ]
+   }
+  ]
+ },
+ {
+  "index": 52,
+  "stage": 3,
+  "icon": "🍰",
+  "name": {
+   "ar": "QUARTILE",
+   "en": "QUARTILE"
+  },
+  "steps": [
+   {
+    "t": "teach",
+    "m": [
+     "QUARTILE.INC تقسم الأرقام إلى أربعة أرباع. الرقم 1 يعطي نهاية الربع الأول، فربع العملاء تقريبًا أنفقوا 200 أو أقل.",
+     "QUARTILE.INC splits the numbers into four quarters. The number 1 gives the end of the first quarter, so about a quarter of the customers spent 200 or less."
+    ],
+    "d": [
+     [
+      "Customer",
+      "Spent"
+     ],
+     [
+      "Sara",
+      300
+     ],
+     [
+      "Adam",
+      100
+     ],
+     [
+      "Huda",
+      1000
+     ],
+     [
+      "Omar",
+      200
+     ],
+     [
+      "Mona",
+      400
+     ]
+    ],
+    "h": {
+     "B2": "f",
+     "B3": "f",
+     "B4": "f",
+     "B5": "f",
+     "B6": "f"
+    },
+    "c": [
+     "=QUARTILE.INC(",
+     "B2:B6",
+     ",",
+     "1",
+     ")"
+    ],
+    "r": "200",
+    "more": [
+     {
+      "t": "teach",
+      "m": [
+       "الوسيط الثاني رقم من 0 إلى 4. وQUARTILE اسم قديم للدالة نفسها.",
+       "The second argument is a number from 0 to 4. QUARTILE is the older name of the same function."
+      ],
+      "d": [
+       [
+        "Customer",
+        "Spent"
+       ],
+       [
+        "Sara",
+        300
+       ],
+       [
+        "Adam",
+        100
+       ],
+       [
+        "Huda",
+        1000
+       ],
+       [
+        "Omar",
+        200
+       ],
+       [
+        "Mona",
+        400
+       ]
+      ],
+      "forms": [
+       [
+        "=QUARTILE.INC(B2:B6,2)",
+        [
+         "المنتصف، مثل MEDIAN",
+         "The middle, like MEDIAN"
+        ],
+        "300"
+       ],
+       [
+        "=QUARTILE.INC(B2:B6,3)",
+        [
+         "بداية أعلى الربع",
+         "The start of the top quarter"
+        ],
+        "400"
+       ],
+       [
+        "=QUARTILE.INC(B2:B6,0)",
+        [
+         "أصغر رقم، والرقم 4 يعطي الأكبر",
+         "The smallest number, and 4 gives the largest"
+        ],
+        "100"
+       ],
+       [
+        "=QUARTILE.INC(B2:B6,5)",
+        [
+         "لا يوجد ربع خامس",
+         "There is no fifth quarter"
+        ],
+        "#NUM!"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "ما نتيجة =QUARTILE.INC(B2:B6,3)؟",
+     "What does =QUARTILE.INC(B2:B6,3) return?"
+    ],
+    "o": [
+     "18",
+     "20",
+     "15",
+     "12"
+    ],
+    "a": 0,
+    "x": [
+     "رتّب النقاط من الأصغر، فالربع الثالث ينتهي عند الرقم الرابع من خمسة.",
+     "Sort the points from the smallest, and the third quarter ends at the fourth of the five."
+    ],
+    "d": [
+     [
+      "Player",
+      "Points"
+     ],
+     [
+      "Ali",
+      12
+     ],
+     [
+      "Mona",
+      20
+     ],
+     [
+      "Omar",
+      15
+     ],
+     [
+      "Sara",
+      18
+     ],
+     [
+      "Adam",
+      10
+     ]
+    ]
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة تُرجع نهاية الربع الأول لعمود النقاط",
+     "Build a formula that returns the end of the first quarter of the points column"
+    ],
+    "d": [
+     [
+      "Player",
+      "Points"
+     ],
+     [
+      "Ali",
+      12
+     ],
+     [
+      "Mona",
+      20
+     ],
+     [
+      "Omar",
+      15
+     ],
+     [
+      "Sara",
+      18
+     ],
+     [
+      "Adam",
+      10
+     ]
+    ],
+    "b": [
+     ",",
+     "MIN(",
+     ")",
+     "=QUARTILE.INC(",
+     "B2:B6",
+     "A2:A6",
+     "0.25",
+     "1"
+    ],
+    "a": "=QUARTILE.INC(B2:B6,1)",
+    "fn": "QUARTILE.INC",
+    "res": 12,
+    "hn": [
+     "تلميح: ستحتاج QUARTILE.INC",
+     "Hint: you will need QUARTILE.INC"
+    ],
+    "x": [
+     "QUARTILE.INC تأخذ رقم الربع، أما النسبة 0.25 فتُكتب في PERCENTILE.INC.",
+     "QUARTILE.INC takes the quarter number, while the share 0.25 belongs in PERCENTILE.INC."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "أي معادلة تعطي ناتج =QUARTILE.INC(B2:B6,1) نفسه؟",
+     "Which formula gives the same result as =QUARTILE.INC(B2:B6,1)?"
+    ],
+    "o": [
+     "=PERCENTILE.INC(B2:B6,0.25)",
+     "=PERCENTILE.INC(B2:B6,1)",
+     "=MIN(B2:B6)",
+     "=AVERAGE(B2:B6)"
+    ],
+    "a": 0,
+    "x": [
+     "الربع الأول هو النسبة 0.25، والربع الثالث هو 0.75.",
+     "The first quarter is a share of 0.25, and the third is 0.75."
+    ],
+    "d": [
+     [
+      "Customer",
+      "Spent"
+     ],
+     [
+      "Sara",
+      300
+     ],
+     [
+      "Adam",
+      100
+     ],
+     [
+      "Huda",
+      1000
+     ],
+     [
+      "Omar",
+      200
+     ],
+     [
+      "Mona",
+      400
+     ]
+    ]
+   },
+   {
+    "t": "teach",
+    "m": [
+     "اطرح الربع الأول من الثالث لتعرف مدى النصف الأوسط من الأرقام. هذا المدى لا يتأثر برقم شاذ مثل 1000.",
+     "Subtract the first quartile from the third to see how wide the middle half of the numbers is. An odd value such as 1000 does not affect it."
+    ],
+    "d": [
+     [
+      "Customer",
+      "Spent"
+     ],
+     [
+      "Sara",
+      300
+     ],
+     [
+      "Adam",
+      100
+     ],
+     [
+      "Huda",
+      1000
+     ],
+     [
+      "Omar",
+      200
+     ],
+     [
+      "Mona",
+      400
+     ]
+    ],
+    "h": {},
+    "forms": [
+     [
+      "=QUARTILE.INC(B2:B6,3)-QUARTILE.INC(B2:B6,1)",
+      [
+       "مدى النصف الأوسط",
+       "The width of the middle half"
+      ],
+      "200"
+     ],
+     [
+      "=MAX(B2:B6)-MIN(B2:B6)",
+      [
+       "المدى كله، ورفعه الرقم 1000",
+       "The full range, stretched by 1000"
+      ],
+      "900"
+     ]
+    ]
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة مدى النصف الأوسط لعمود النقاط",
+     "Build a formula for the width of the middle half of the points column"
+    ],
+    "d": [
+     [
+      "Player",
+      "Points"
+     ],
+     [
+      "Ali",
+      12
+     ],
+     [
+      "Mona",
+      20
+     ],
+     [
+      "Omar",
+      15
+     ],
+     [
+      "Sara",
+      18
+     ],
+     [
+      "Adam",
+      10
+     ]
+    ],
+    "b": [
+     "-",
+     "B2:B6,3",
+     "+",
+     "B2:B6,1",
+     "=QUARTILE.INC(",
+     "QUARTILE.INC(",
+     ")",
+     ")",
+     "B2:B6,4"
+    ],
+    "a": "=QUARTILE.INC(B2:B6,3)-QUARTILE.INC(B2:B6,1)",
+    "fn": "QUARTILE.INC",
+    "res": 6,
+    "hn": [
+     "تلميح: ستحتاج QUARTILE.INC",
+     "Hint: you will need QUARTILE.INC"
+    ],
+    "x": [
+     "الربع الثالث 18 والأول 12، فنصف اللاعبين تقريبًا داخل 6 نقاط.",
+     "The third quartile is 18 and the first is 12, so about half the players sit within 6 points."
+    ]
+   },
+   {
+    "t": "teach",
+    "m": [
+     "قاعدة شائعة لاكتشاف الأرقام الشاذة: اضرب مدى النصف الأوسط في 1.5 وأضفه إلى الربع الثالث. ما زاد على هذا الحد يستحق المراجعة.",
+     "A common rule for spotting odd values: multiply the width of the middle half by 1.5 and add it to the third quartile. Anything above that limit is worth checking."
+    ],
+    "d": [
+     [
+      "Customer",
+      "Spent"
+     ],
+     [
+      "Sara",
+      300
+     ],
+     [
+      "Adam",
+      100
+     ],
+     [
+      "Huda",
+      1000
+     ],
+     [
+      "Omar",
+      200
+     ],
+     [
+      "Mona",
+      400
+     ]
+    ],
+    "h": {},
+    "forms": [
+     [
+      "=QUARTILE.INC(B2:B6,3)+1.5*(QUARTILE.INC(B2:B6,3)-QUARTILE.INC(B2:B6,1))",
+      [
+       "الحد الأعلى",
+       "The upper limit"
+      ],
+      "700"
+     ],
+     [
+      "=IF(B4>700,\"Check\",\"OK\")",
+      [
+       "إنفاق Huda فوق الحد",
+       "Huda's spending is above the limit"
+      ],
+      "Check"
+     ]
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "لماذا نستخدم الأرباع لاكتشاف الأرقام الشاذة بدل المتوسط؟",
+     "Why use quartiles instead of the average to spot odd values?"
+    ],
+    "o": [
+     [
+      "لأن الرقم الشاذ نفسه يغيّر المتوسط",
+      "Because the odd value itself moves the average"
+     ],
+     [
+      "لأن المتوسط لا يعمل مع الأرقام الكبيرة",
+      "Because the average fails with large numbers"
+     ],
+     [
+      "لأن الأرباع أسرع في الحساب",
+      "Because quartiles are faster to work out"
+     ],
+     [
+      "لأن المتوسط يحتاج عمودًا مرتبًا",
+      "Because the average needs a sorted column"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "الربع يعتمد على ترتيب الأرقام، فلا يهمه كم يبعد أكبرها.",
+     "A quartile depends on the order of the numbers, so it does not matter how far away the largest one is."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "تريد حد أعلى 10% من المبيعات. لماذا لا تصلح QUARTILE.INC؟",
+     "You want the limit for the top 10% of sales. Why does QUARTILE.INC not fit?"
+    ],
+    "o": [
+     [
+      "لأنها تقسم إلى أرباع فقط",
+      "Because it only splits into quarters"
+     ],
+     [
+      "لأنها تعمل مع النصوص",
+      "Because it works with text"
+     ],
+     [
+      "لأنها تُرجع عدد الصفوف",
+      "Because it returns the number of rows"
+     ],
+     [
+      "لأنها تحتاج ثلاثة وسائط",
+      "Because it needs three arguments"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "استخدم PERCENTILE.INC مع النسبة 0.9.",
+     "Use PERCENTILE.INC with a share of 0.9."
+    ]
+   }
+  ]
+ },
+ {
+  "index": 53,
   "stage": 3,
   "icon": "🔍",
   "name": {
@@ -19020,7 +22223,7 @@
   ]
  },
  {
-  "index": 48,
+  "index": 54,
   "stage": 3,
   "icon": "⬇",
   "name": {
@@ -19492,7 +22695,7 @@
   ]
  },
  {
-  "index": 49,
+  "index": 55,
   "stage": 3,
   "icon": "🕳️",
   "name": {
@@ -19862,7 +23065,7 @@
   ]
  },
  {
-  "index": 50,
+  "index": 56,
   "stage": 3,
   "icon": "📍",
   "name": {
@@ -20186,7 +23389,7 @@
   ]
  },
  {
-  "index": 51,
+  "index": 57,
   "stage": 3,
   "icon": "🔁",
   "name": {
@@ -20514,7 +23717,7 @@
   ]
  },
  {
-  "index": 52,
+  "index": 58,
   "stage": 3,
   "icon": "📅",
   "name": {
@@ -20983,7 +24186,7 @@
   ]
  },
  {
-  "index": 53,
+  "index": 59,
   "stage": 3,
   "icon": "🧾",
   "name": {
@@ -21508,7 +24711,7 @@
   ]
  },
  {
-  "index": 54,
+  "index": 60,
   "stage": 4,
   "icon": "🎛️",
   "name": {
@@ -21820,7 +25023,7 @@
   ]
  },
  {
-  "index": 55,
+  "index": 61,
   "stage": 4,
   "icon": "🗓️",
   "name": {
@@ -22549,7 +25752,7 @@
     ]
    }
   ],
-  "index": 56
+  "index": 62
  },
  {
   "at": 51,
@@ -22903,7 +26106,1754 @@
     ]
    }
   ],
-  "index": 57
+  "index": 63
+ },
+ {
+  "index": 64,
+  "stage": 4,
+  "icon": "➗",
+  "name": {
+   "ar": "MOD",
+   "en": "MOD"
+  },
+  "steps": [
+   {
+    "t": "teach",
+    "m": [
+     "MOD تُرجع ما يبقى بعد القسمة. لديك 17 بيضة، والعلبة تسع 6، فتمتلئ علبتان ويبقى 5 خارجهما. تكتب الرقم أولًا ثم ما تقسم عليه.",
+     "MOD returns what is left after a division. You have 17 eggs and a box holds 6, so two boxes fill up and 5 are left out. Write the number first, then what you divide by."
+    ],
+    "d": [
+     [
+      "Item",
+      "Qty",
+      "Box"
+     ],
+     [
+      "Eggs",
+      17,
+      6
+     ],
+     [
+      "Cups",
+      24,
+      6
+     ],
+     [
+      "Pens",
+      50,
+      12
+     ],
+     [
+      "Soap",
+      31,
+      10
+     ]
+    ],
+    "h": {
+     "B2": "f",
+     "C2": "f"
+    },
+    "c": [
+     "=MOD(",
+     "B2",
+     ",",
+     "C2",
+     ")"
+    ],
+    "r": "5",
+    "more": [
+     {
+      "t": "teach",
+      "m": [
+       "ما تقسم عليه قد يكون خلية أو رقمًا مكتوبًا. وإذا كانت القسمة تامة تُرجع MOD صفرًا.",
+       "What you divide by can be a cell or a typed number. When the division is exact, MOD returns zero."
+      ],
+      "d": [
+       [
+        "Item",
+        "Qty",
+        "Box"
+       ],
+       [
+        "Eggs",
+        17,
+        6
+       ],
+       [
+        "Cups",
+        24,
+        6
+       ],
+       [
+        "Pens",
+        50,
+        12
+       ],
+       [
+        "Soap",
+        31,
+        10
+       ]
+      ],
+      "forms": [
+       [
+        "=MOD(B3,C3)",
+        [
+         "قسمة تامة، فلا يبقى شيء",
+         "An exact division, so nothing is left"
+        ],
+        "0"
+       ],
+       [
+        "=MOD(B4,12)",
+        [
+         "القسمة على رقم مكتوب",
+         "Dividing by a typed number"
+        ],
+        "2"
+       ],
+       [
+        "=MOD(SUM(B2:B5),10)",
+        [
+         "باقي مجموع الكميات كلها",
+         "What is left from the total of all quantities"
+        ],
+        "2"
+       ],
+       [
+        "=MOD(B2,0)",
+        [
+         "القسمة على صفر خطأ",
+         "Dividing by zero is an error"
+        ],
+        "#DIV/0!"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "ما نتيجة =MOD(B5,C5)؟",
+     "What does =MOD(B5,C5) return?"
+    ],
+    "o": [
+     "1",
+     "3",
+     "3.1",
+     "10"
+    ],
+    "a": 0,
+    "x": [
+     "تمتلئ ثلاث علب وتبقى قطعة واحدة، وMOD تُرجع الباقي لا عدد العلب.",
+     "Three boxes fill up and one piece is left, and MOD returns the leftover, not the number of boxes."
+    ],
+    "d": [
+     [
+      "Item",
+      "Qty",
+      "Box"
+     ],
+     [
+      "Eggs",
+      17,
+      6
+     ],
+     [
+      "Cups",
+      24,
+      6
+     ],
+     [
+      "Pens",
+      50,
+      12
+     ],
+     [
+      "Soap",
+      31,
+      10
+     ]
+    ]
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة عدد الأقلام الباقية في الصف 4 بعد ملء العلب",
+     "Build a formula for the pens left in row 4 after filling the boxes"
+    ],
+    "d": [
+     [
+      "Item",
+      "Qty",
+      "Box"
+     ],
+     [
+      "Eggs",
+      17,
+      6
+     ],
+     [
+      "Cups",
+      24,
+      6
+     ],
+     [
+      "Pens",
+      50,
+      12
+     ],
+     [
+      "Soap",
+      31,
+      10
+     ]
+    ],
+    "b": [
+     ",",
+     "C4",
+     "=MOD(",
+     "\"C4\"",
+     "B3",
+     "SUM(",
+     "B4",
+     ")"
+    ],
+    "a": "=MOD(B4,C4)",
+    "fn": "MOD",
+    "res": 2,
+    "hn": [
+     "تلميح: ستحتاج MOD",
+     "Hint: you will need MOD"
+    ],
+    "x": [
+     "الكمية أولًا ثم سعة العلبة. لو عكست الترتيب لحصلت على رقم مختلف.",
+     "The quantity comes first, then the box size. Swap them and you get a different number."
+    ]
+   },
+   {
+    "t": "teach",
+    "m": [
+     "MOD مع الرقم 2 تكشف الزوجي والفردي: الباقي 0 يعني زوجي، والباقي 1 يعني فردي. وضعناها هنا شرطًا داخل IF.",
+     "MOD with 2 tells even from odd: a leftover of 0 means even, and 1 means odd. Here it is the condition inside IF."
+    ],
+    "d": [
+     [
+      "Order",
+      "Qty"
+     ],
+     [
+      101,
+      8
+     ],
+     [
+      102,
+      5
+     ],
+     [
+      103,
+      12
+     ],
+     [
+      104,
+      7
+     ]
+    ],
+    "h": {
+     "A2": "f"
+    },
+    "c": [
+     "=IF(",
+     "MOD(",
+     "A2",
+     ",",
+     "2",
+     ")",
+     "=0",
+     ",",
+     "\"Even\"",
+     ",",
+     "\"Odd\"",
+     ")"
+    ],
+    "r": "Odd"
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "ماذا يعني أن تكون نتيجة =MOD(B2,2) هي 0؟",
+     "What does it mean when =MOD(B2,2) returns 0?"
+    ],
+    "o": [
+     [
+      "الرقم زوجي",
+      "The number is even"
+     ],
+     [
+      "الرقم فردي",
+      "The number is odd"
+     ],
+     [
+      "الخلية فارغة",
+      "The cell is empty"
+     ],
+     [
+      "في المعادلة خطأ",
+      "The formula has an error"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "الرقم الزوجي يقبل القسمة على 2 ولا يترك باقيًا.",
+     "An even number divides by 2 and leaves nothing."
+    ]
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة تُرجع Even إذا كانت كمية الصف 3 زوجية، وإلا تُرجع Odd",
+     "Build a formula that returns Even when the quantity in row 3 is even, and Odd otherwise"
+    ],
+    "d": [
+     [
+      "Order",
+      "Qty"
+     ],
+     [
+      101,
+      8
+     ],
+     [
+      102,
+      5
+     ],
+     [
+      103,
+      12
+     ],
+     [
+      104,
+      7
+     ]
+    ],
+    "b": [
+     "=0",
+     ",",
+     "B3",
+     "=IF(",
+     "Even",
+     ")",
+     "B2",
+     ",",
+     "=1",
+     "\"Odd\"",
+     "\"Even\"",
+     "MOD(",
+     ",",
+     ")",
+     "2"
+    ],
+    "a": "=IF(MOD(B3,2)=0,\"Even\",\"Odd\")",
+    "fn": "MOD",
+    "res": "Odd",
+    "hn": [
+     "تلميح: ستحتاج IF وبداخلها MOD",
+     "Hint: you will need IF with MOD inside it"
+    ],
+    "x": [
+     "الكمية 5 تترك باقيًا عند القسمة على 2، فلم يتحقق الشرط وظهر النص الثاني.",
+     "A quantity of 5 leaves a remainder when divided by 2, so the condition fails and the second text appears."
+    ]
+   },
+   {
+    "t": "teach",
+    "m": [
+     "تنتهي بعض الورديات بعد منتصف الليل، فيصبح الطرح وحده سالبًا ويظهر #### في الخلية. اكتب الطرح داخل MOD مع الرقم 1، لأن اليوم الكامل في إكسل يساوي 1.",
+     "Some shifts end after midnight, so plain subtraction goes negative and the cell shows ####. Put the subtraction inside MOD with 1, because a full day in Excel equals 1."
+    ],
+    "d": [
+     [
+      "Start",
+      "End"
+     ],
+     [
+      "22:00",
+      "06:00"
+     ],
+     [
+      "09:00",
+      "17:00"
+     ]
+    ],
+    "h": {},
+    "forms": [
+     [
+      "=MOD(B2-A2,1)",
+      [
+       "من العاشرة مساءً إلى السادسة صباحًا (نسّق الخلية كوقت)",
+       "From 10 pm to 6 am (format the cell as time)"
+      ],
+      "8:00"
+     ],
+     [
+      "=MOD(B3-A3,1)",
+      [
+       "والوردية النهارية تبقى صحيحة أيضًا",
+       "A day shift stays correct too"
+      ],
+      "8:00"
+     ]
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "وردية تبدأ مساءً وتنتهي صباح اليوم التالي. أي معادلة تحسب مدتها؟",
+     "A shift starts in the evening and ends the next morning. Which formula gives its length?"
+    ],
+    "o": [
+     "=MOD(B2-A2,1)",
+     "=B2-A2",
+     "=MOD(A2,B2)",
+     "=B2+A2"
+    ],
+    "a": 0,
+    "x": [
+     "الرقم 1 هو يوم كامل، فتحوّل MOD الناتج السالب إلى مدة صحيحة.",
+     "The number 1 is a full day, so MOD turns the negative result into the right length."
+    ],
+    "d": [
+     [
+      "Start",
+      "End"
+     ],
+     [
+      "22:00",
+      "06:00"
+     ],
+     [
+      "09:00",
+      "17:00"
+     ]
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "أي عمل تناسبه MOD؟",
+     "Which job suits MOD?"
+    ],
+    "o": [
+     [
+      "معرفة الباقي بعد توزيع القطع على العلب",
+      "Finding what is left after packing items in boxes"
+     ],
+     [
+      "جمع عمود من الأرقام",
+      "Adding a column of numbers"
+     ],
+     [
+      "البحث عن اسم في جدول",
+      "Looking up a name in a table"
+     ],
+     [
+      "حذف المسافات من النص",
+      "Removing spaces from text"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "MOD تجيب عن سؤال واحد، وهو الباقي بعد القسمة.",
+     "MOD answers one question, which is what remains after dividing."
+    ]
+   }
+  ]
+ },
+ {
+  "index": 65,
+  "stage": 4,
+  "icon": "🎯",
+  "name": {
+   "ar": "MROUND",
+   "en": "MROUND"
+  },
+  "steps": [
+   {
+    "t": "teach",
+    "m": [
+     "MROUND تقرّب الرقم إلى أقرب مضاعف تختاره أنت. السعر 23 يقع بين 20 و25، وهو أقرب إلى 25.",
+     "MROUND rounds a number to the nearest multiple you choose. The price 23 sits between 20 and 25, and it is closer to 25."
+    ],
+    "d": [
+     [
+      "Item",
+      "Price"
+     ],
+     [
+      "Pen",
+      23
+     ],
+     [
+      "Bag",
+      147
+     ],
+     [
+      "Cap",
+      62
+     ],
+     [
+      "Mug",
+      38
+     ]
+    ],
+    "h": {
+     "B2": "f"
+    },
+    "c": [
+     "=MROUND(",
+     "B2",
+     ",",
+     "5",
+     ")"
+    ],
+    "r": "25",
+    "more": [
+     {
+      "t": "teach",
+      "m": [
+       "غيّر المضاعف فتتغيّر دقة التقريب. ويجب أن يكون للرقم والمضاعف الإشارة نفسها.",
+       "Change the multiple and the rounding changes with it. The number and the multiple must have the same sign."
+      ],
+      "d": [
+       [
+        "Item",
+        "Price"
+       ],
+       [
+        "Pen",
+        23
+       ],
+       [
+        "Bag",
+        147
+       ],
+       [
+        "Cap",
+        62
+       ],
+       [
+        "Mug",
+        38
+       ]
+      ],
+      "forms": [
+       [
+        "=MROUND(B3,10)",
+        [
+         "إلى أقرب 10",
+         "To the nearest 10"
+        ],
+        "150"
+       ],
+       [
+        "=MROUND(B4,50)",
+        [
+         "إلى أقرب 50",
+         "To the nearest 50"
+        ],
+        "50"
+       ],
+       [
+        "=MROUND(B4,0.5)",
+        [
+         "المضاعف قد يكون كسرًا، والرقم هنا مضاعف أصلًا",
+         "The multiple can be a fraction, and this number already fits"
+        ],
+        "62"
+       ],
+       [
+        "=MROUND(B2,-5)",
+        [
+         "رقم موجب ومضاعف سالب",
+         "A positive number with a negative multiple"
+        ],
+        "#NUM!"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "ما نتيجة =MROUND(B5,5)؟",
+     "What does =MROUND(B5,5) return?"
+    ],
+    "o": [
+     "40",
+     "35",
+     "38",
+     "45"
+    ],
+    "a": 0,
+    "x": [
+     "السعر 38 يقع بين 35 و40، وهو أقرب إلى 40.",
+     "The price 38 sits between 35 and 40, and it is closer to 40."
+    ],
+    "d": [
+     [
+      "Item",
+      "Price"
+     ],
+     [
+      "Pen",
+      23
+     ],
+     [
+      "Bag",
+      147
+     ],
+     [
+      "Cap",
+      62
+     ],
+     [
+      "Mug",
+      38
+     ]
+    ]
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة تقرّب سعر الصف 3 إلى أقرب 50",
+     "Build a formula that rounds the price in row 3 to the nearest 50"
+    ],
+    "d": [
+     [
+      "Item",
+      "Price"
+     ],
+     [
+      "Pen",
+      23
+     ],
+     [
+      "Bag",
+      147
+     ],
+     [
+      "Cap",
+      62
+     ],
+     [
+      "Mug",
+      38
+     ]
+    ],
+    "b": [
+     "B3",
+     "B2",
+     "ROUND(",
+     "5",
+     ")",
+     "50",
+     ",",
+     "=MROUND("
+    ],
+    "a": "=MROUND(B3,50)",
+    "fn": "MROUND",
+    "res": 150,
+    "hn": [
+     "تلميح: ستحتاج MROUND",
+     "Hint: you will need MROUND"
+    ],
+    "x": [
+     "المضاعف هو الوسيط الثاني، فكتبت 50 بعد السعر.",
+     "The multiple is the second argument, so 50 goes after the price."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "ما الفرق بين ROUND وMROUND؟",
+     "What is the difference between ROUND and MROUND?"
+    ],
+    "o": [
+     [
+      "ROUND تقرّب حسب عدد الخانات، وMROUND حسب مضاعف تختاره",
+      "ROUND works by number of digits, MROUND by a multiple you choose"
+     ],
+     [
+      "MROUND تقرّب إلى أعلى فقط",
+      "MROUND only rounds up"
+     ],
+     [
+      "ROUND تعمل مع الأسعار فقط",
+      "ROUND only works with prices"
+     ],
+     [
+      "لا يوجد فرق",
+      "There is no difference"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "في ROUND يحدد الوسيط الثاني عدد الخانات، وفي MROUND هو المضاعف نفسه.",
+     "In ROUND the second argument is the number of digits, in MROUND it is the multiple itself."
+    ]
+   },
+   {
+    "t": "teach",
+    "m": [
+     "إذا وقع الرقم في منتصف المسافة بين مضاعفين، تختار MROUND المضاعف الأكبر.",
+     "When a number sits exactly halfway between two multiples, MROUND picks the larger one."
+    ],
+    "d": [
+     [
+      "Item",
+      "Price"
+     ],
+     [
+      "Tea",
+      45
+     ],
+     [
+      "Rice",
+      44
+     ],
+     [
+      "Oil",
+      96
+     ]
+    ],
+    "h": {},
+    "forms": [
+     [
+      "=MROUND(B2,10)",
+      [
+       "الرقم 45 في المنتصف تمامًا",
+       "45 is exactly halfway"
+      ],
+      "50"
+     ],
+     [
+      "=MROUND(B3,10)",
+      [
+       "الرقم 44 أقرب إلى 40",
+       "44 is closer to 40"
+      ],
+      "40"
+     ]
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "ما نتيجة =MROUND(B2,30)؟",
+     "What does =MROUND(B2,30) return?"
+    ],
+    "o": [
+     "60",
+     "30",
+     "45",
+     "50"
+    ],
+    "a": 0,
+    "x": [
+     "الرقم 45 في منتصف المسافة بين 30 و60، فاختارت الدالة المضاعف الأكبر.",
+     "45 is halfway between 30 and 60, so the function picked the larger multiple."
+    ],
+    "d": [
+     [
+      "Item",
+      "Price"
+     ],
+     [
+      "Tea",
+      45
+     ],
+     [
+      "Rice",
+      44
+     ],
+     [
+      "Oil",
+      96
+     ]
+    ]
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة تجمع المبيعات في B2:B4 ثم تقرّب المجموع إلى أقرب 10",
+     "Build a formula that adds the sales in B2:B4 and rounds the total to the nearest 10"
+    ],
+    "d": [
+     [
+      "Day",
+      "Sales"
+     ],
+     [
+      "Sat",
+      132
+     ],
+     [
+      "Sun",
+      87
+     ],
+     [
+      "Mon",
+      215
+     ]
+    ],
+    "b": [
+     "B2:B4",
+     ",",
+     "SUM(",
+     ")",
+     "10",
+     "AVERAGE(",
+     ")",
+     "B2:B3",
+     "1",
+     "=MROUND("
+    ],
+    "a": "=MROUND(SUM(B2:B4),10)",
+    "fn": "MROUND",
+    "res": 430,
+    "hn": [
+     "تلميح: ستحتاج MROUND وبداخلها SUM",
+     "Hint: you will need MROUND with SUM inside it"
+    ],
+    "x": [
+     "SUM في الداخل تُحسب أولًا، ثم تقرّب MROUND المجموع كله مرة واحدة.",
+     "SUM on the inside runs first, then MROUND rounds the whole total once."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "تريد تقريب السعر في B2 إلى أقرب ربع جنيه. ماذا تكتب؟",
+     "You want the price in B2 rounded to the nearest quarter pound. What do you write?"
+    ],
+    "o": [
+     "=MROUND(B2,0.25)",
+     "=ROUND(B2,0.25)",
+     "=ROUND(B2,2)",
+     "=MOD(B2,0.25)"
+    ],
+    "a": 0,
+    "x": [
+     "ربع الجنيه مضاعف وليس عدد خانات، ولهذا لا تصلح ROUND هنا.",
+     "A quarter is a multiple, not a number of digits, which is why ROUND does not fit here."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "في الخلية B2 رقم سالب، وكتبت =MROUND(B2,5). ماذا يظهر؟",
+     "B2 holds a negative number and you wrote =MROUND(B2,5). What appears?"
+    ],
+    "o": [
+     "#NUM!",
+     "0",
+     "#DIV/0!",
+     "5"
+    ],
+    "a": 0,
+    "x": [
+     "إشارة الرقم تخالف إشارة المضاعف. اكتب المضاعف سالبًا مع الأرقام السالبة.",
+     "The number and the multiple have different signs. Use a negative multiple with negative numbers."
+    ]
+   }
+  ]
+ },
+ {
+  "index": 66,
+  "stage": 4,
+  "icon": "⬆️",
+  "name": {
+   "ar": "CEILING",
+   "en": "CEILING"
+  },
+  "steps": [
+   {
+    "t": "teach",
+    "m": [
+     "CEILING تصعد بالرقم إلى المضاعف التالي دائمًا. لديك 95 مسافرًا، والحافلة فيها 40 مقعدًا، فتحتاج إلى حجز 120 مقعدًا.",
+     "CEILING always moves a number up to the next multiple. You have 95 travellers and a bus has 40 seats, so you need to book 120 seats."
+    ],
+    "d": [
+     [
+      "Group",
+      "People",
+      "Seats"
+     ],
+     [
+      "North",
+      95,
+      40
+     ],
+     [
+      "South",
+      120,
+      40
+     ],
+     [
+      "East",
+      41,
+      40
+     ]
+    ],
+    "h": {
+     "B2": "f",
+     "C2": "f"
+    },
+    "c": [
+     "=CEILING(",
+     "B2",
+     ",",
+     "C2",
+     ")"
+    ],
+    "r": "120",
+    "more": [
+     {
+      "t": "teach",
+      "m": [
+       "اقسم داخل الدالة واكتب المضاعف 1 لتحصل على العدد الكامل من الحافلات. وإذا كان الرقم مضاعفًا أصلًا بقي كما هو.",
+       "Divide inside the function and use a multiple of 1 to get the full number of buses. A number that already fits stays the same."
+      ],
+      "d": [
+       [
+        "Group",
+        "People",
+        "Seats"
+       ],
+       [
+        "North",
+        95,
+        40
+       ],
+       [
+        "South",
+        120,
+        40
+       ],
+       [
+        "East",
+        41,
+        40
+       ]
+      ],
+      "forms": [
+       [
+        "=CEILING(B2/C2,1)",
+        [
+         "عدد الحافلات المطلوبة",
+         "The number of buses needed"
+        ],
+        "3"
+       ],
+       [
+        "=CEILING(B3,C3)",
+        [
+         "مضاعف تمامًا، فلا يتغيّر",
+         "Already a multiple, so it does not change"
+        ],
+        "120"
+       ],
+       [
+        "=CEILING(B4,10)",
+        [
+         "إلى العشرة التالية",
+         "Up to the next ten"
+        ],
+        "50"
+       ],
+       [
+        "=CEILING(SUM(B2:B4),40)",
+        [
+         "مقاعد المجموعات كلها معًا",
+         "Seats for all the groups together"
+        ],
+        "280"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "ما نتيجة =CEILING(B4,C4)؟",
+     "What does =CEILING(B4,C4) return?"
+    ],
+    "o": [
+     "80",
+     "40",
+     "41",
+     "50"
+    ],
+    "a": 0,
+    "x": [
+     "مسافر واحد زائد عن الحافلة الأولى يكفي لحجز حافلة ثانية كاملة.",
+     "One traveller beyond the first bus is enough to book a whole second bus."
+    ],
+    "d": [
+     [
+      "Group",
+      "People",
+      "Seats"
+     ],
+     [
+      "North",
+      95,
+      40
+     ],
+     [
+      "South",
+      120,
+      40
+     ],
+     [
+      "East",
+      41,
+      40
+     ]
+    ]
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة عدد الحافلات التي تحتاجها مجموعة الصف 4",
+     "Build a formula for the number of buses the group in row 4 needs"
+    ],
+    "d": [
+     [
+      "Group",
+      "People",
+      "Seats"
+     ],
+     [
+      "North",
+      95,
+      40
+     ],
+     [
+      "South",
+      120,
+      40
+     ],
+     [
+      "East",
+      41,
+      40
+     ]
+    ],
+    "b": [
+     ")",
+     "1",
+     ",",
+     "=CEILING(",
+     "0",
+     "B4",
+     "B3",
+     "C4",
+     "/",
+     "*"
+    ],
+    "a": "=CEILING(B4/C4,1)",
+    "fn": "CEILING",
+    "res": 2,
+    "hn": [
+     "تلميح: ستحتاج CEILING",
+     "Hint: you will need CEILING"
+    ],
+    "x": [
+     "ناتج القسمة أكبر من 1 بقليل، ولا يمكن حجز جزء من حافلة، فصعدت الدالة إلى 2.",
+     "The division gives a little more than 1, and you cannot book part of a bus, so the function moved up to 2."
+    ]
+   },
+   {
+    "t": "teach",
+    "m": [
+     "MROUND تختار الأقرب، وقد تنزل بالرقم. أما CEILING فلا تنزل أبدًا.",
+     "MROUND picks the nearest multiple, so it may go down. CEILING never goes down."
+    ],
+    "d": [
+     [
+      "Item",
+      "Price"
+     ],
+     [
+      "Pen",
+      61
+     ],
+     [
+      "Bag",
+      142
+     ],
+     [
+      "Cap",
+      80
+     ]
+    ],
+    "h": {},
+    "forms": [
+     [
+      "=MROUND(B2,5)",
+      [
+       "الأقرب إلى 61 هو 60",
+       "The nearest to 61 is 60"
+      ],
+      "60"
+     ],
+     [
+      "=CEILING(B2,5)",
+      [
+       "المضاعف التالي بعد 61",
+       "The next multiple after 61"
+      ],
+      "65"
+     ]
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "متى تختار CEILING بدلًا من MROUND؟",
+     "When do you pick CEILING over MROUND?"
+    ],
+    "o": [
+     [
+      "عندما لا يكفي رقم أقل من المطلوب",
+      "When anything below the number is not enough"
+     ],
+     [
+      "عندما تريد أقرب مضاعف",
+      "When you want the nearest multiple"
+     ],
+     [
+      "عندما تريد حذف الكسور فقط",
+      "When you only want to drop decimals"
+     ],
+     [
+      "عندما تريد رقمًا أصغر",
+      "When you want a smaller number"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "في المقاعد والعلب ومواد البناء، النقص مشكلة والزيادة مقبولة.",
+     "With seats, boxes and building materials, too few is a problem and a few extra is fine."
+    ]
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة ترفع سعر الصف 3 إلى مضاعف 5 التالي",
+     "Build a formula that raises the price in row 3 to the next multiple of 5"
+    ],
+    "d": [
+     [
+      "Item",
+      "Price"
+     ],
+     [
+      "Pen",
+      61
+     ],
+     [
+      "Bag",
+      142
+     ],
+     [
+      "Cap",
+      80
+     ]
+    ],
+    "b": [
+     "=CEILING(",
+     "5",
+     "1",
+     "B3",
+     ",",
+     "B2",
+     ")",
+     "MROUND("
+    ],
+    "a": "=CEILING(B3,5)",
+    "fn": "CEILING",
+    "res": 145,
+    "hn": [
+     "تلميح: ستحتاج CEILING",
+     "Hint: you will need CEILING"
+    ],
+    "x": [
+     "السعر 142 أقرب إلى 140، لكن CEILING تصعد دائمًا.",
+     "142 is closer to 140, but CEILING always goes up."
+    ]
+   },
+   {
+    "t": "teach",
+    "m": [
+     "CEILING تعمل مع الوقت أيضًا. اكتب المضاعف بين علامتي تنصيص، مثل \"0:15\" لربع ساعة.",
+     "CEILING works with time too. Write the multiple in quotes, such as \"0:15\" for a quarter of an hour."
+    ],
+    "d": [
+     [
+      "Call",
+      "Length"
+     ],
+     [
+      "C-1",
+      "0:08"
+     ],
+     [
+      "C-2",
+      "0:15"
+     ],
+     [
+      "C-3",
+      "0:31"
+     ]
+    ],
+    "h": {},
+    "forms": [
+     [
+      "=CEILING(B2,\"0:15\")",
+      [
+       "مكالمة 8 دقائق تُحسب ربع ساعة",
+       "An 8-minute call is billed as a quarter hour"
+      ],
+      "0:15"
+     ],
+     [
+      "=CEILING(B4,\"0:15\")",
+      [
+       "مكالمة 31 دقيقة تُحسب 45",
+       "A 31-minute call is billed as 45"
+      ],
+      "0:45"
+     ]
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "شركة تحاسب على كل ربع ساعة بدأت، حتى لو لم تكتمل. أي معادلة تناسبها؟",
+     "A company bills every quarter hour that starts, even if it is not finished. Which formula fits?"
+    ],
+    "o": [
+     "=CEILING(B2,\"0:15\")",
+     "=MROUND(B2,\"0:15\")",
+     "=CEILING(B2,15)",
+     "=CEILING(\"0:15\",B2)"
+    ],
+    "a": 0,
+    "x": [
+     "الرقم 15 وحده يعني 15 يومًا في إكسل، ولذلك نكتب الوقت بين علامتي تنصيص.",
+     "The number 15 alone means 15 days in Excel, so the time goes inside quotes."
+    ],
+    "d": [
+     [
+      "Call",
+      "Length"
+     ],
+     [
+      "C-1",
+      "0:08"
+     ],
+     [
+      "C-2",
+      "0:15"
+     ],
+     [
+      "C-3",
+      "0:31"
+     ]
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "ما نتيجة =CEILING(B4,5)؟",
+     "What does =CEILING(B4,5) return?"
+    ],
+    "o": [
+     "80",
+     "85",
+     "75",
+     "90"
+    ],
+    "a": 0,
+    "x": [
+     "السعر مضاعف للرقم 5 أصلًا، فلا تتحرك الدالة إلى المضاعف التالي.",
+     "The price is already a multiple of 5, so the function does not move to the next one."
+    ],
+    "d": [
+     [
+      "Item",
+      "Price"
+     ],
+     [
+      "Pen",
+      61
+     ],
+     [
+      "Bag",
+      142
+     ],
+     [
+      "Cap",
+      80
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "index": 67,
+  "stage": 4,
+  "icon": "⬇️",
+  "name": {
+   "ar": "FLOOR",
+   "en": "FLOOR"
+  },
+  "steps": [
+   {
+    "t": "teach",
+    "m": [
+     "FLOOR تنزل بالرقم إلى المضاعف السابق دائمًا، عكس CEILING. أنتج العامل 47 قطعة، والعبوة تسع 6، فالقطع داخل عبوات كاملة هي 42.",
+     "FLOOR always moves a number down to the previous multiple, the opposite of CEILING. The worker made 47 pieces and a pack holds 6, so 42 pieces are in full packs."
+    ],
+    "d": [
+     [
+      "Worker",
+      "Pieces",
+      "Pack"
+     ],
+     [
+      "Ali",
+      47,
+      6
+     ],
+     [
+      "Mona",
+      60,
+      6
+     ],
+     [
+      "Omar",
+      29,
+      6
+     ]
+    ],
+    "h": {
+     "B2": "f",
+     "C2": "f"
+    },
+    "c": [
+     "=FLOOR(",
+     "B2",
+     ",",
+     "C2",
+     ")"
+    ],
+    "r": "42",
+    "more": [
+     {
+      "t": "teach",
+      "m": [
+       "المضاعف 1 يحذف الكسر ويبقي العدد الكامل. ولا يصح أن يكون المضاعف صفرًا.",
+       "A multiple of 1 drops the fraction and keeps the whole count. The multiple cannot be zero."
+      ],
+      "d": [
+       [
+        "Worker",
+        "Pieces",
+        "Pack"
+       ],
+       [
+        "Ali",
+        47,
+        6
+       ],
+       [
+        "Mona",
+        60,
+        6
+       ],
+       [
+        "Omar",
+        29,
+        6
+       ]
+      ],
+      "forms": [
+       [
+        "=FLOOR(B2/C2,1)",
+        [
+         "عدد العبوات الكاملة",
+         "The number of full packs"
+        ],
+        "7"
+       ],
+       [
+        "=FLOOR(B3,C3)",
+        [
+         "مضاعف تمامًا، فلا يتغيّر",
+         "Already a multiple, so it does not change"
+        ],
+        "60"
+       ],
+       [
+        "=FLOOR(B4,10)",
+        [
+         "إلى العشرة السابقة",
+         "Down to the previous ten"
+        ],
+        "20"
+       ],
+       [
+        "=FLOOR(B4,0)",
+        [
+         "المضاعف صفر",
+         "A multiple of zero"
+        ],
+        "#DIV/0!"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "ما نتيجة =FLOOR(B4,C4)؟",
+     "What does =FLOOR(B4,C4) return?"
+    ],
+    "o": [
+     "24",
+     "30",
+     "29",
+     "5"
+    ],
+    "a": 0,
+    "x": [
+     "العدد 29 قريب جدًا من 30، لكن العبوة الأخيرة لم تكتمل فلا تُحسب.",
+     "29 is very close to 30, but the last pack is not full, so it does not count."
+    ],
+    "d": [
+     [
+      "Worker",
+      "Pieces",
+      "Pack"
+     ],
+     [
+      "Ali",
+      47,
+      6
+     ],
+     [
+      "Mona",
+      60,
+      6
+     ],
+     [
+      "Omar",
+      29,
+      6
+     ]
+    ]
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة عدد العبوات الكاملة للعامل في الصف 4",
+     "Build a formula for the number of full packs of the worker in row 4"
+    ],
+    "d": [
+     [
+      "Worker",
+      "Pieces",
+      "Pack"
+     ],
+     [
+      "Ali",
+      47,
+      6
+     ],
+     [
+      "Mona",
+      60,
+      6
+     ],
+     [
+      "Omar",
+      29,
+      6
+     ]
+    ],
+    "b": [
+     ")",
+     "1",
+     "B2",
+     "C4",
+     "=FLOOR(",
+     "B4",
+     "*",
+     "/",
+     ",",
+     "CEILING("
+    ],
+    "a": "=FLOOR(B4/C4,1)",
+    "fn": "FLOOR",
+    "res": 4,
+    "hn": [
+     "تلميح: ستحتاج FLOOR",
+     "Hint: you will need FLOOR"
+    ],
+    "x": [
+     "المضاعف 1 يُبقي العبوات التي اكتملت فقط.",
+     "A multiple of 1 keeps only the packs that are complete."
+    ]
+   },
+   {
+    "t": "teach",
+    "m": [
+     "الدوال الثلاث على الرقم 47 مع المضاعف 10. الأولى تنزل، والثانية تصعد، والثالثة تختار الأقرب.",
+     "The three functions on 47 with a multiple of 10. The first goes down, the second goes up and the third picks the nearest."
+    ],
+    "d": [
+     [
+      "Worker",
+      "Pieces",
+      "Pack"
+     ],
+     [
+      "Ali",
+      47,
+      6
+     ],
+     [
+      "Mona",
+      60,
+      6
+     ],
+     [
+      "Omar",
+      29,
+      6
+     ]
+    ],
+    "h": {},
+    "forms": [
+     [
+      "=FLOOR(B2,10)",
+      [
+       "تنزل دائمًا",
+       "Always down"
+      ],
+      "40"
+     ],
+     [
+      "=CEILING(B2,10)",
+      [
+       "تصعد دائمًا",
+       "Always up"
+      ],
+      "50"
+     ],
+     [
+      "=MROUND(B2,10)",
+      [
+       "الأقرب",
+       "The nearest"
+      ],
+      "50"
+     ]
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "متجر يعطي نقاطًا عن كل 100 جنيه كاملة فقط. أي دالة تناسبه؟",
+     "A shop gives points only for every full 100 pounds. Which function fits?"
+    ],
+    "o": [
+     "FLOOR",
+     "CEILING",
+     "MROUND",
+     "MOD"
+    ],
+    "a": 0,
+    "x": [
+     "المئة التي لم تكتمل لا تُحسب، فننزل إلى آخر مئة كاملة.",
+     "An unfinished hundred does not count, so we go down to the last full one."
+    ]
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة المبلغ الذي تُحسب عليه النقاط في الصف 3، بالمئات الكاملة فقط",
+     "Build a formula for the amount that earns points in row 3, in full hundreds only"
+    ],
+    "d": [
+     [
+      "Customer",
+      "Spent"
+     ],
+     [
+      "Sara",
+      370
+     ],
+     [
+      "Adam",
+      240
+     ],
+     [
+      "Huda",
+      500
+     ]
+    ],
+    "b": [
+     ")",
+     "=FLOOR(",
+     ",",
+     "B3",
+     "B2",
+     "100",
+     "CEILING(",
+     "10"
+    ],
+    "a": "=FLOOR(B3,100)",
+    "fn": "FLOOR",
+    "res": 200,
+    "hn": [
+     "تلميح: ستحتاج FLOOR",
+     "Hint: you will need FLOOR"
+    ],
+    "x": [
+     "دفع العميل 240، والمبلغ بعد آخر مئة كاملة لا يعطي نقاطًا.",
+     "The customer paid 240, and the amount after the last full hundred earns nothing."
+    ]
+   },
+   {
+    "t": "teach",
+    "m": [
+     "مع الوقت تجمع FLOOR الزيارات حسب ساعتها، لأن كل وقت ينزل إلى بداية الساعة.",
+     "With time, FLOOR groups visits by hour, because every time moves down to the start of its hour."
+    ],
+    "d": [
+     [
+      "Visitor",
+      "Time"
+     ],
+     [
+      "Sara",
+      "14:47"
+     ],
+     [
+      "Adam",
+      "09:05"
+     ],
+     [
+      "Huda",
+      "14:12"
+     ]
+    ],
+    "h": {},
+    "forms": [
+     [
+      "=FLOOR(B2,\"1:00\")",
+      [
+       "الزيارة 14:47 في ساعة 14",
+       "The 14:47 visit falls in hour 14"
+      ],
+      "14:00"
+     ],
+     [
+      "=FLOOR(B4,\"1:00\")",
+      [
+       "والزيارة 14:12 في الساعة نفسها",
+       "The 14:12 visit falls in the same hour"
+      ],
+      "14:00"
+     ]
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "ما نتيجة =FLOOR(B3,\"1:00\")؟",
+     "What does =FLOOR(B3,\"1:00\") return?"
+    ],
+    "o": [
+     "09:00",
+     "10:00",
+     "09:05",
+     "14:00"
+    ],
+    "a": 0,
+    "x": [
+     "الزيارة بدأت بعد التاسعة بقليل، فنزل الوقت إلى بداية الساعة.",
+     "The visit came just after nine, so the time moved down to the start of the hour."
+    ],
+    "d": [
+     [
+      "Visitor",
+      "Time"
+     ],
+     [
+      "Sara",
+      "14:47"
+     ],
+     [
+      "Adam",
+      "09:05"
+     ],
+     [
+      "Huda",
+      "14:12"
+     ]
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "جمعت نتيجة =FLOOR(B2,6) مع نتيجة =MOD(B2,6). علامَ تحصل؟",
+     "You add the result of =FLOOR(B2,6) to the result of =MOD(B2,6). What do you get?"
+    ],
+    "o": [
+     [
+      "الرقم الأصلي في B2",
+      "The original number in B2"
+     ],
+     [
+      "ضعف الرقم",
+      "Double the number"
+     ],
+     [
+      "صفر دائمًا",
+      "Always zero"
+     ],
+     [
+      "عدد العبوات",
+      "The number of packs"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "FLOOR تعطي الجزء المكتمل، وMOD تعطي الباقي، ومعًا يعود الرقم كاملًا.",
+     "FLOOR gives the complete part and MOD gives the leftover, so together they make the whole number."
+    ]
+   }
+  ]
  },
  {
   "at": 52,
@@ -23250,7 +28200,7 @@
     ]
    }
   ],
-  "index": 58
+  "index": 68
  },
  {
   "at": 53,
@@ -23633,7 +28583,456 @@
     ]
    }
   ],
-  "index": 59
+  "index": 69
+ },
+ {
+  "index": 70,
+  "stage": 4,
+  "icon": "🎂",
+  "name": {
+   "ar": "YEARFRAC",
+   "en": "YEARFRAC"
+  },
+  "steps": [
+   {
+    "t": "teach",
+    "m": [
+     "YEARFRAC تحسب المدة بين تاريخين بالسنوات، ومعها الكسر. عملت Sara أربع سنوات ونصفًا، فظهر الناتج 4.5.",
+     "YEARFRAC gives the time between two dates in years, including the fraction. Sara worked for four and a half years, so the result is 4.5."
+    ],
+    "d": [
+     [
+      "Name",
+      "Start",
+      "End"
+     ],
+     [
+      "Sara",
+      "2022-01-01",
+      "2026-07-01"
+     ],
+     [
+      "Adam",
+      "2025-04-01",
+      "2026-07-01"
+     ],
+     [
+      "Huda",
+      "2026-01-01",
+      "2026-03-01"
+     ]
+    ],
+    "h": {
+     "B2": "f",
+     "C2": "f"
+    },
+    "c": [
+     "=YEARFRAC(",
+     "B2",
+     ",",
+     "C2",
+     ")"
+    ],
+    "r": "4.5",
+    "more": [
+     {
+      "t": "teach",
+      "m": [
+       "الوسيط الثالث اختياري، ويحدد طريقة عدّ الأيام. بدونه يُحسب كل شهر 30 يومًا، والرقم 1 يعدّ الأيام الفعلية.",
+       "The third argument is optional and sets how days are counted. Without it every month counts as 30 days, while 1 counts the actual days."
+      ],
+      "d": [
+       [
+        "Name",
+        "Start",
+        "End"
+       ],
+       [
+        "Sara",
+        "2022-01-01",
+        "2026-07-01"
+       ],
+       [
+        "Adam",
+        "2025-04-01",
+        "2026-07-01"
+       ],
+       [
+        "Huda",
+        "2026-01-01",
+        "2026-03-01"
+       ]
+      ],
+      "forms": [
+       [
+        "=YEARFRAC(B3,C3)",
+        [
+         "سنة وربع",
+         "A year and a quarter"
+        ],
+        "1.25"
+       ],
+       [
+        "=YEARFRAC(B4,C4)",
+        [
+         "شهران من 30 يومًا",
+         "Two months of 30 days"
+        ],
+        "0.17"
+       ],
+       [
+        "=YEARFRAC(B4,C4,1)",
+        [
+         "المدة نفسها بالأيام الفعلية، وهي 59 يومًا",
+         "The same period in actual days, which is 59"
+        ],
+        "0.16"
+       ],
+       [
+        "=YEARFRAC(C2,B2)",
+        [
+         "عكس الترتيب لا يغيّر الناتج",
+         "Swapping the dates does not change the result"
+        ],
+        "4.5"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "موظف عمل 1.5 سنة حسب YEARFRAC. كم شهرًا عمل تقريبًا؟",
+     "YEARFRAC says an employee worked for 1.5 years. About how many months is that?"
+    ],
+    "o": [
+     "18",
+     "15",
+     "12",
+     "150"
+    ],
+    "a": 0,
+    "x": [
+     "الكسر جزء من السنة وليس عدد شهور، ونصف السنة 6 شهور.",
+     "The fraction is part of a year, not a number of months, and half a year is 6 months."
+    ]
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة مدة عمل الموظف في الصف 3 بالسنوات",
+     "Build a formula for how long the person in row 3 worked, in years"
+    ],
+    "d": [
+     [
+      "Name",
+      "Start",
+      "End"
+     ],
+     [
+      "Sara",
+      "2022-01-01",
+      "2026-07-01"
+     ],
+     [
+      "Adam",
+      "2025-04-01",
+      "2026-07-01"
+     ],
+     [
+      "Huda",
+      "2026-01-01",
+      "2026-03-01"
+     ]
+    ],
+    "b": [
+     "A3",
+     "12",
+     ",",
+     "C3",
+     "B3",
+     "DAYS(",
+     ")",
+     "=YEARFRAC("
+    ],
+    "a": "=YEARFRAC(B3,C3)",
+    "fn": "YEARFRAC",
+    "res": 1.25,
+    "hn": [
+     "تلميح: ستحتاج YEARFRAC",
+     "Hint: you will need YEARFRAC"
+    ],
+    "x": [
+     "من أبريل 2025 إلى يوليو 2026 سنة وثلاثة شهور، أي سنة وربع.",
+     "April 2025 to July 2026 is a year and three months, which is a year and a quarter."
+    ]
+   },
+   {
+    "t": "teach",
+    "m": [
+     "لحساب العمر نريد السنوات المكتملة فقط، فنحذف الكسر بالدالة ROUNDDOWN. واستخدمنا الرقم 1 ليعدّ الأيام الفعلية.",
+     "For an age we only want full years, so ROUNDDOWN drops the fraction. The 1 makes it count the actual days."
+    ],
+    "d": [
+     [
+      "Name",
+      "Born",
+      "Today"
+     ],
+     [
+      "Mona",
+      "2000-03-10",
+      "2026-07-01"
+     ],
+     [
+      "Omar",
+      "1995-11-20",
+      "2026-07-01"
+     ]
+    ],
+    "h": {
+     "B2": "f",
+     "C2": "f"
+    },
+    "c": [
+     "=ROUNDDOWN(",
+     "YEARFRAC(",
+     "B2",
+     ",",
+     "C2",
+     ",",
+     "1",
+     ")",
+     ",",
+     "0",
+     ")"
+    ],
+    "r": "26"
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة عمر Omar بالسنوات المكتملة، بالأيام الفعلية",
+     "Build a formula for Omar's age in full years, counting the actual days"
+    ],
+    "d": [
+     [
+      "Name",
+      "Born",
+      "Today"
+     ],
+     [
+      "Mona",
+      "2000-03-10",
+      "2026-07-01"
+     ],
+     [
+      "Omar",
+      "1995-11-20",
+      "2026-07-01"
+     ]
+    ],
+    "b": [
+     ",",
+     ")",
+     "ROUND(",
+     "0",
+     "B3",
+     "1",
+     ",",
+     ")",
+     "C3",
+     "B2",
+     "YEARFRAC(",
+     ",",
+     "=ROUNDDOWN("
+    ],
+    "a": "=ROUNDDOWN(YEARFRAC(B3,C3,1),0)",
+    "fn": "YEARFRAC",
+    "res": 30,
+    "hn": [
+     "تلميح: ستحتاج ROUNDDOWN وبداخلها YEARFRAC",
+     "Hint: you will need ROUNDDOWN with YEARFRAC inside it"
+    ],
+    "x": [
+     "لم يأتِ عيد ميلاده الحادي والثلاثون بعد، فعمره 30.",
+     "His thirty-first birthday has not come yet, so he is 30."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "لماذا لا نستخدم ROUND بدل ROUNDDOWN في حساب العمر؟",
+     "Why not use ROUND instead of ROUNDDOWN for an age?"
+    ],
+    "o": [
+     [
+      "لأنها قد تزيد العمر سنة لم تكتمل",
+      "It can add a year that is not complete"
+     ],
+     [
+      "لأنها لا تعمل مع التواريخ",
+      "It does not work with dates"
+     ],
+     [
+      "لأنها تُرجع نصًا",
+      "It returns text"
+     ],
+     [
+      "لأنها تحذف اليوم والشهر",
+      "It drops the day and the month"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "من عمره 30.6 سنة سيظهر 31 مع ROUND.",
+     "Someone aged 30.6 would show as 31 with ROUND."
+    ]
+   },
+   {
+    "t": "teach",
+    "m": [
+     "اضرب الناتج في أي رقم سنوي لتعرف نصيب المدة منه. رصيد الإجازات هنا 20 يومًا في السنة.",
+     "Multiply the result by any yearly number to get the share for that period. The leave here is 20 days a year."
+    ],
+    "d": [
+     [
+      "Name",
+      "Start",
+      "End",
+      "Days a year"
+     ],
+     [
+      "Ali",
+      "2026-01-01",
+      "2026-07-01",
+      20
+     ],
+     [
+      "Nour",
+      "2026-04-01",
+      "2026-07-01",
+      20
+     ]
+    ],
+    "h": {},
+    "forms": [
+     [
+      "=D2*YEARFRAC(B2,C2)",
+      [
+       "نصف سنة عمل",
+       "Half a year of work"
+      ],
+      "10"
+     ],
+     [
+      "=D3*YEARFRAC(B3,C3)",
+      [
+       "ربع سنة عمل",
+       "A quarter of a year of work"
+      ],
+      "5"
+     ]
+    ]
+   },
+   {
+    "t": "build",
+    "q": [
+     "ألغى صاحب خطة Home اشتراكه السنوي مبكرًا. اكتب معادلة المبلغ المتبقي له",
+     "The owner of the Home plan cancelled a yearly subscription early. Build a formula for the amount left"
+    ],
+    "d": [
+     [
+      "Plan",
+      "Cancelled",
+      "Ends",
+      "Price"
+     ],
+     [
+      "Home",
+      "2026-10-01",
+      "2027-01-01",
+      1200
+     ],
+     [
+      "Work",
+      "2026-07-01",
+      "2027-01-01",
+      3000
+     ]
+    ],
+    "b": [
+     "B2",
+     ")",
+     ",",
+     "=D2*",
+     "YEARFRAC(",
+     "=D2/",
+     "C2",
+     "D3"
+    ],
+    "a": "=D2*YEARFRAC(B2,C2)",
+    "fn": "YEARFRAC",
+    "res": 300,
+    "hn": [
+     "تلميح: ستحتاج YEARFRAC",
+     "Hint: you will need YEARFRAC"
+    ],
+    "x": [
+     "بقي ربع السنة، وربع 1200 هو 300.",
+     "A quarter of the year is left, and a quarter of 1200 is 300."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "تريد أن يتحدّث العمر وحده كل يوم. ماذا تكتب مكان تاريخ النهاية؟",
+     "You want the age to update by itself every day. What goes in place of the end date?"
+    ],
+    "o": [
+     "TODAY()",
+     "NOW",
+     "\"today\"",
+     "0"
+    ],
+    "a": 0,
+    "x": [
+     "TODAY() تُرجع تاريخ اليوم كلما فُتح الملف.",
+     "TODAY() returns today's date each time the file opens."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "ما الفرق بين DATEDIF مع \"Y\" وبين YEARFRAC؟",
+     "What is the difference between DATEDIF with \"Y\" and YEARFRAC?"
+    ],
+    "o": [
+     [
+      "DATEDIF تعطي السنوات المكتملة، وYEARFRAC تعطي الكسر أيضًا",
+      "DATEDIF gives full years, YEARFRAC also gives the fraction"
+     ],
+     [
+      "YEARFRAC تعمل مع الأيام فقط",
+      "YEARFRAC only works with days"
+     ],
+     [
+      "DATEDIF تحتاج تاريخًا واحدًا",
+      "DATEDIF needs a single date"
+     ],
+     [
+      "لا يوجد فرق",
+      "There is no difference"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "للعمر في يوم الميلاد نفسه DATEDIF أدق، ولنصيب جزء من السنة استخدم YEARFRAC.",
+     "For an age on the birthday itself DATEDIF is more exact, and for a share of a year use YEARFRAC."
+    ]
+   }
+  ]
  },
  {
   "at": 54,
@@ -23974,7 +29373,7 @@
     ]
    }
   ],
-  "index": 60
+  "index": 71
  },
  {
   "at": 55,
@@ -24331,7 +29730,7 @@
     ]
    }
   ],
-  "index": 61
+  "index": 72
  },
  {
   "at": 56,
@@ -24773,7 +30172,7 @@
     ]
    }
   ],
-  "index": 62
+  "index": 73
  },
  {
   "at": 57,
@@ -25103,7 +30502,7 @@
     ]
    }
   ],
-  "index": 63
+  "index": 74
  },
  {
   "at": 58,
@@ -25428,7 +30827,7 @@
     ]
    }
   ],
-  "index": 64
+  "index": 75
  },
  {
   "at": 59,
@@ -25821,7 +31220,7 @@
     ]
    }
   ],
-  "index": 65
+  "index": 76
  },
  {
   "at": 60,
@@ -26181,7 +31580,7 @@
     ]
    }
   ],
-  "index": 66
+  "index": 77
  },
  {
   "at": 61,
@@ -26551,10 +31950,10 @@
     ]
    }
   ],
-  "index": 67
+  "index": 78
  },
  {
-  "index": 68,
+  "index": 79,
   "stage": 4,
   "icon": "🧩",
   "name": {
@@ -27985,7 +33384,7 @@
   ]
  },
  {
-  "index": 69,
+  "index": 80,
   "stage": 4,
   "icon": "🚦",
   "name": {
@@ -28423,7 +33822,7 @@
   ]
  },
  {
-  "index": 70,
+  "index": 81,
   "stage": 4,
   "icon": "✅",
   "name": {
@@ -28726,7 +34125,1008 @@
   ]
  },
  {
-  "index": 71,
+  "index": 82,
+  "stage": 4,
+  "icon": "🧮",
+  "name": {
+   "ar": "SUBTOTAL",
+   "en": "SUBTOTAL"
+  },
+  "steps": [
+   {
+    "t": "teach",
+    "m": [
+     "SUBTOTAL تحسب الصفوف الظاهرة فقط بعد الفلتر. الرقم 9 يعني «اجمع». الجدول الثاني هو نفسه بعد فلتر Cairo، فأصبح المجموع 600، بينما SUM تبقى 1000.",
+     "SUBTOTAL calculates only the rows still visible after a filter. The number 9 means \"sum\". The second table is filtered to Cairo: the total is 600, while SUM stays 1000."
+    ],
+    "d": [
+     [
+      "City",
+      "Month",
+      "Cost"
+     ],
+     [
+      "Cairo",
+      "Jan",
+      100
+     ],
+     [
+      "Giza",
+      "Jan",
+      250
+     ],
+     [
+      "Cairo",
+      "Feb",
+      300
+     ],
+     [
+      "Giza",
+      "Feb",
+      150
+     ],
+     [
+      "Cairo",
+      "Mar",
+      200
+     ]
+    ],
+    "h": {},
+    "d2": [
+     [
+      "City",
+      "Month",
+      "Cost"
+     ],
+     [
+      "Cairo",
+      "Jan",
+      100
+     ],
+     [
+      "Cairo",
+      "Feb",
+      300
+     ],
+     [
+      "Cairo",
+      "Mar",
+      200
+     ]
+    ]
+   },
+   {
+    "t": "teach",
+    "m": [
+     "تركيب الدالة: رقم العملية أولًا، ثم المدى. وبدون فلتر تعطي SUBTOTAL نتيجة SUM نفسها.",
+     "How it is built: the operation number first, then the range. With no filter, SUBTOTAL gives the same result as SUM."
+    ],
+    "d": [
+     [
+      "City",
+      "Month",
+      "Cost"
+     ],
+     [
+      "Cairo",
+      "Jan",
+      100
+     ],
+     [
+      "Giza",
+      "Jan",
+      250
+     ],
+     [
+      "Cairo",
+      "Feb",
+      300
+     ],
+     [
+      "Giza",
+      "Feb",
+      150
+     ],
+     [
+      "Cairo",
+      "Mar",
+      200
+     ]
+    ],
+    "h": {
+     "C2": "f",
+     "C3": "f",
+     "C4": "f",
+     "C5": "f",
+     "C6": "f"
+    },
+    "c": [
+     "=SUBTOTAL(",
+     "9",
+     ",",
+     "C2:C6",
+     ")"
+    ],
+    "r": "1000",
+    "more": [
+     {
+      "t": "teach",
+      "m": [
+       "رقم العملية يحدد ما تفعله الدالة بالصفوف الظاهرة. وهذه أشهر الأرقام، والنتائج هنا بدون فلتر.",
+       "The operation number decides what the function does with the visible rows. These are the most used numbers, with results shown for no filter."
+      ],
+      "d": [
+       [
+        "City",
+        "Month",
+        "Cost"
+       ],
+       [
+        "Cairo",
+        "Jan",
+        100
+       ],
+       [
+        "Giza",
+        "Jan",
+        250
+       ],
+       [
+        "Cairo",
+        "Feb",
+        300
+       ],
+       [
+        "Giza",
+        "Feb",
+        150
+       ],
+       [
+        "Cairo",
+        "Mar",
+        200
+       ]
+      ],
+      "forms": [
+       [
+        "=SUBTOTAL(1,C2:C6)",
+        [
+         "الرقم 1 يعني AVERAGE",
+         "1 = AVERAGE"
+        ],
+        "200"
+       ],
+       [
+        "=SUBTOTAL(2,C2:C6)",
+        [
+         "الرقم 2 يعني COUNT",
+         "2 = COUNT"
+        ],
+        "5"
+       ],
+       [
+        "=SUBTOTAL(3,A2:A6)",
+        [
+         "الرقم 3 يعني COUNTA، ويعدّ النصوص أيضًا",
+         "3 = COUNTA: counts text too"
+        ],
+        "5"
+       ],
+       [
+        "=SUBTOTAL(4,C2:C6)",
+        [
+         "الرقم 4 يعني MAX",
+         "4 = MAX"
+        ],
+        "300"
+       ],
+       [
+        "=SUBTOTAL(5,C2:C6)",
+        [
+         "الرقم 5 يعني MIN",
+         "5 = MIN"
+        ],
+        "100"
+       ],
+       [
+        "=SUBTOTAL(9,C2:C6)",
+        [
+         "الرقم 9 يعني SUM",
+         "9 = SUM"
+        ],
+        "1000"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة تجمع الساعات الظاهرة فقط في C2:C6",
+     "Build a formula that adds only the visible hours in C2:C6"
+    ],
+    "d": [
+     [
+      "Owner",
+      "Task",
+      "Hours"
+     ],
+     [
+      "Sara",
+      "Design",
+      6
+     ],
+     [
+      "Omar",
+      "Test",
+      3
+     ],
+     [
+      "Sara",
+      "Review",
+      2
+     ],
+     [
+      "Omar",
+      "Build",
+      8
+     ],
+     [
+      "Sara",
+      "Report",
+      4
+     ]
+    ],
+    "b": [
+     "B2:B6",
+     "1",
+     "=SUBTOTAL(",
+     "SUM(",
+     ",",
+     ")",
+     "9",
+     "C2:C6"
+    ],
+    "a": "=SUBTOTAL(9,C2:C6)",
+    "fn": "SUBTOTAL",
+    "res": 23,
+    "hn": [
+     "تلميح: ستحتاج SUBTOTAL",
+     "Hint: you will need SUBTOTAL"
+    ],
+    "x": [
+     "الرقم 9 يعني الجمع. الآن كل الصفوف ظاهرة فالنتيجة 23، وستتغيّر وحدها عندما تضع فلترًا.",
+     "The number 9 means sum. All rows are visible now, so the result is 23, and it will change by itself when you add a filter."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "وضعت فلترًا على Sara فقط. ماذا تصبح نتيجة =SUBTOTAL(9,C2:C6)؟",
+     "You filter to Sara only. What does =SUBTOTAL(9,C2:C6) become?"
+    ],
+    "o": [
+     "12",
+     "23",
+     "11",
+     "3"
+    ],
+    "a": 0,
+    "x": [
+     "الصفوف الظاهرة هي صفوف Sara فقط: 6 و2 و4، ومجموعها 12.",
+     "The visible rows are Sara's only: 6, 2 and 4, and they add up to 12."
+    ],
+    "d": [
+     [
+      "Owner",
+      "Task",
+      "Hours"
+     ],
+     [
+      "Sara",
+      "Design",
+      6
+     ],
+     [
+      "Omar",
+      "Test",
+      3
+     ],
+     [
+      "Sara",
+      "Review",
+      2
+     ],
+     [
+      "Omar",
+      "Build",
+      8
+     ],
+     [
+      "Sara",
+      "Report",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "مع الفلتر نفسه على Sara، ماذا تُرجع =SUM(C2:C6)؟",
+     "With the same filter on Sara, what does =SUM(C2:C6) return?"
+    ],
+    "o": [
+     "23",
+     "12",
+     "11",
+     "0"
+    ],
+    "a": 0,
+    "x": [
+     "SUM لا تهتم بالفلتر، فتجمع الصفوف المخفية أيضًا. ولهذا نستخدم SUBTOTAL تحت الجداول التي نفلترها.",
+     "SUM ignores the filter and adds the hidden rows too. That is why we use SUBTOTAL under tables we filter."
+    ],
+    "d": [
+     [
+      "Owner",
+      "Task",
+      "Hours"
+     ],
+     [
+      "Sara",
+      "Design",
+      6
+     ],
+     [
+      "Omar",
+      "Test",
+      3
+     ],
+     [
+      "Sara",
+      "Review",
+      2
+     ],
+     [
+      "Omar",
+      "Build",
+      8
+     ],
+     [
+      "Sara",
+      "Report",
+      4
+     ]
+    ]
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة متوسط الساعات الظاهرة في C2:C6",
+     "Build a formula for the average of the visible hours in C2:C6"
+    ],
+    "d": [
+     [
+      "Owner",
+      "Task",
+      "Hours"
+     ],
+     [
+      "Sara",
+      "Design",
+      6
+     ],
+     [
+      "Omar",
+      "Test",
+      3
+     ],
+     [
+      "Sara",
+      "Review",
+      2
+     ],
+     [
+      "Omar",
+      "Build",
+      8
+     ],
+     [
+      "Sara",
+      "Report",
+      4
+     ]
+    ],
+    "b": [
+     ")",
+     "=SUBTOTAL(",
+     "AVERAGE(",
+     "4",
+     "9",
+     "C2:C6",
+     ",",
+     "1"
+    ],
+    "a": "=SUBTOTAL(1,C2:C6)",
+    "fn": "SUBTOTAL",
+    "res": 4.6,
+    "hn": [
+     "تلميح: ستحتاج SUBTOTAL",
+     "Hint: you will need SUBTOTAL"
+    ],
+    "x": [
+     "الرقم 1 يعني المتوسط. وبدون فلتر تكون النتيجة 4.6 مثل AVERAGE.",
+     "The number 1 means average. With no filter the result is 4.6, the same as AVERAGE."
+    ]
+   },
+   {
+    "t": "teach",
+    "m": [
+     "إذا أخفيت صفًا بيدك وليس بالفلتر، فالرقم 9 يحسبه، أما 109 فيتجاهله. وصفوف الفلتر المخفية يتجاهلها الاثنان دائمًا.",
+     "If you hide a row by hand (Hide) instead of using a filter, 9 still counts it but 109 skips it. Rows hidden by a filter are always skipped by both."
+    ],
+    "d": [
+     [
+      "City",
+      "Month",
+      "Cost"
+     ],
+     [
+      "Cairo",
+      "Jan",
+      100
+     ],
+     [
+      "Giza",
+      "Jan",
+      250
+     ],
+     [
+      "Cairo",
+      "Feb",
+      300
+     ],
+     [
+      "Giza",
+      "Feb",
+      150
+     ],
+     [
+      "Cairo",
+      "Mar",
+      200
+     ]
+    ],
+    "h": {},
+    "forms": [
+     [
+      "=SUBTOTAL(9,C2:C6)",
+      [
+       "تحسب الصف المخفي باليد",
+       "Counts a row hidden by hand"
+      ],
+      "1000"
+     ],
+     [
+      "=SUBTOTAL(109,C2:C6)",
+      [
+       "تتجاهل الصف المخفي باليد: هنا أخفينا الصف 4",
+       "Skips a row hidden by hand: here row 4 is hidden"
+      ],
+      "700"
+     ]
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "أخفيت الصف 3 بيدك بدون فلتر، وتريد مجموع الصفوف الظاهرة فقط. ماذا تكتب؟",
+     "You hid row 3 by hand, with no filter, and want the total of visible rows only. What do you write?"
+    ],
+    "o": [
+     "=SUBTOTAL(109,C2:C6)",
+     "=SUBTOTAL(9,C2:C6)",
+     "=SUM(C2:C6)",
+     "=SUBTOTAL(1,C2:C6)"
+    ],
+    "a": 0,
+    "x": [
+     "الرقم 109 يجمع مثل 9 لكنه يتجاهل أيضًا الصفوف المخفية باليد.",
+     "The number 109 sums like 9 but also skips rows hidden by hand."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "أي رقم داخل SUBTOTAL يُرجع أكبر قيمة ظاهرة؟",
+     "Which number inside SUBTOTAL returns the largest visible value?"
+    ],
+    "o": [
+     "4",
+     "5",
+     "9",
+     "1"
+    ],
+    "a": 0,
+    "x": [
+     "الرقم 4 يعني MAX، والرقم 5 يعني MIN.",
+     "The number 4 means MAX, and the number 5 means MIN."
+    ]
+   }
+  ]
+ },
+ {
+  "index": 83,
+  "stage": 4,
+  "icon": "🛡️",
+  "name": {
+   "ar": "AGGREGATE",
+   "en": "AGGREGATE"
+  },
+  "steps": [
+   {
+    "t": "teach",
+    "m": [
+     "خطأ واحد في العمود يكفي لتُرجع SUM خطأ. أما AGGREGATE فتستطيع تجاهل الأخطاء. الرقم 9 للجمع، والرقم 6 لتجاهل الأخطاء، ثم المدى.",
+     "One error in the column is enough to make SUM return an error. AGGREGATE can skip errors. The 9 is for sum, the 6 is for skipping errors, and then comes the range."
+    ],
+    "d": [
+     [
+      "Item",
+      "Price"
+     ],
+     [
+      "Tea",
+      20
+     ],
+     [
+      "Cake",
+      "#DIV/0!"
+     ],
+     [
+      "Juice",
+      30
+     ],
+     [
+      "Water",
+      "#N/A"
+     ],
+     [
+      "Coffee",
+      40
+     ]
+    ],
+    "h": {
+     "B2": "f",
+     "B3": "f",
+     "B4": "f",
+     "B5": "f",
+     "B6": "f"
+    },
+    "c": [
+     "=AGGREGATE(",
+     "9",
+     ",",
+     "6",
+     ",",
+     "B2:B6",
+     ")"
+    ],
+    "r": "90",
+    "more": [
+     {
+      "t": "teach",
+      "m": [
+       "الوسيط الأول هو رقم العملية، وهو نفس الترقيم في SUBTOTAL. غيّره لتغيّر الحساب.",
+       "The first argument is the operation number, using the same numbering as SUBTOTAL. Change it to change the calculation."
+      ],
+      "d": [
+       [
+        "Item",
+        "Price"
+       ],
+       [
+        "Tea",
+        20
+       ],
+       [
+        "Cake",
+        "#DIV/0!"
+       ],
+       [
+        "Juice",
+        30
+       ],
+       [
+        "Water",
+        "#N/A"
+       ],
+       [
+        "Coffee",
+        40
+       ]
+      ],
+      "forms": [
+       [
+        "=AGGREGATE(1,6,B2:B6)",
+        [
+         "الرقم 1 للمتوسط",
+         "1 is for the average"
+        ],
+        "30"
+       ],
+       [
+        "=AGGREGATE(2,6,B2:B6)",
+        [
+         "الرقم 2 لعدّ الأرقام",
+         "2 is for counting numbers"
+        ],
+        "3"
+       ],
+       [
+        "=AGGREGATE(4,6,B2:B6)",
+        [
+         "الرقم 4 لأكبر رقم",
+         "4 is for the largest number"
+        ],
+        "40"
+       ],
+       [
+        "=AGGREGATE(5,6,B2:B6)",
+        [
+         "الرقم 5 لأصغر رقم",
+         "5 is for the smallest number"
+        ],
+        "20"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "ماذا تُرجع =SUM(B2:B6) لهذا الجدول؟",
+     "What does =SUM(B2:B6) return for this table?"
+    ],
+    "o": [
+     "#DIV/0!",
+     "90",
+     "0",
+     "50"
+    ],
+    "a": 0,
+    "x": [
+     "SUM تنقل أول خطأ تقابله في المدى.",
+     "SUM passes on the first error it meets in the range."
+    ],
+    "d": [
+     [
+      "Item",
+      "Price"
+     ],
+     [
+      "Tea",
+      20
+     ],
+     [
+      "Cake",
+      "#DIV/0!"
+     ],
+     [
+      "Juice",
+      30
+     ],
+     [
+      "Water",
+      "#N/A"
+     ],
+     [
+      "Coffee",
+      40
+     ]
+    ]
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة تجمع الساعات في B2:B5 وتتجاهل الخطأ",
+     "Build a formula that adds the hours in B2:B5 and skips the error"
+    ],
+    "d": [
+     [
+      "Task",
+      "Hours"
+     ],
+     [
+      "Design",
+      6
+     ],
+     [
+      "Test",
+      "#VALUE!"
+     ],
+     [
+      "Review",
+      3
+     ],
+     [
+      "Build",
+      9
+     ]
+    ],
+    "b": [
+     ",",
+     "5",
+     "9",
+     ",",
+     "6",
+     "=AGGREGATE(",
+     ")",
+     "B2:B5",
+     "A2:A5",
+     "SUM("
+    ],
+    "a": "=AGGREGATE(9,6,B2:B5)",
+    "fn": "AGGREGATE",
+    "res": 18,
+    "hn": [
+     "تلميح: ستحتاج AGGREGATE",
+     "Hint: you will need AGGREGATE"
+    ],
+    "x": [
+     "جُمعت الأرقام الثلاثة الصحيحة، وبقي الخطأ ظاهرًا في مكانه.",
+     "The three valid numbers were added, and the error stays visible in its place."
+    ]
+   },
+   {
+    "t": "teach",
+    "m": [
+     "الوسيط الثاني يحدد ما تتجاهله الدالة. الرقم 5 يتجاهل الصفوف المخفية، والرقم 6 يتجاهل الأخطاء، والرقم 7 يتجاهل الاثنين.",
+     "The second argument sets what the function skips. 5 skips hidden rows, 6 skips errors, and 7 skips both."
+    ],
+    "d": [
+     [
+      "Item",
+      "Price"
+     ],
+     [
+      "Tea",
+      20
+     ],
+     [
+      "Cake",
+      "#DIV/0!"
+     ],
+     [
+      "Juice",
+      30
+     ],
+     [
+      "Water",
+      "#N/A"
+     ],
+     [
+      "Coffee",
+      40
+     ]
+    ],
+    "h": {},
+    "forms": [
+     [
+      "=AGGREGATE(9,6,B2:B6)",
+      [
+       "تتجاهل الأخطاء فقط",
+       "Skips errors only"
+      ],
+      "90"
+     ],
+     [
+      "=AGGREGATE(9,7,B2:B6)",
+      [
+       "تتجاهل الأخطاء والصفوف المخفية، ولا صف مخفي هنا",
+       "Skips errors and hidden rows, and no row is hidden here"
+      ],
+      "90"
+     ],
+     [
+      "=AGGREGATE(9,5,B2:B6)",
+      [
+       "لا تتجاهل الأخطاء، فيظهر الخطأ",
+       "Does not skip errors, so the error shows"
+      ],
+      "#DIV/0!"
+     ]
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "في التقرير فلتر، وفي العمود أخطاء أيضًا. أي معادلة تجمع الظاهر السليم فقط؟",
+     "The report has a filter and the column has errors too. Which formula adds only the visible valid numbers?"
+    ],
+    "o": [
+     "=AGGREGATE(9,7,B2:B90)",
+     "=AGGREGATE(9,6,B2:B90)",
+     "=SUBTOTAL(9,B2:B90)",
+     "=AGGREGATE(7,9,B2:B90)"
+    ],
+    "a": 0,
+    "x": [
+     "الرقم 7 في الوسيط الثاني يتجاهل المخفي والأخطاء معًا. وSUBTOTAL تتوقف عند الخطأ.",
+     "A 7 as the second argument skips hidden rows and errors together. SUBTOTAL stops at the error."
+    ]
+   },
+   {
+    "t": "teach",
+    "m": [
+     "الرقم 14 يعمل مثل LARGE، والرقم 15 مثل SMALL. وهنا نضيف وسيطًا رابعًا هو الترتيب المطلوب.",
+     "The number 14 works like LARGE and 15 like SMALL. Here a fourth argument gives the position you want."
+    ],
+    "d": [
+     [
+      "Item",
+      "Price"
+     ],
+     [
+      "Tea",
+      20
+     ],
+     [
+      "Cake",
+      "#DIV/0!"
+     ],
+     [
+      "Juice",
+      30
+     ],
+     [
+      "Water",
+      "#N/A"
+     ],
+     [
+      "Coffee",
+      40
+     ]
+    ],
+    "h": {},
+    "forms": [
+     [
+      "=AGGREGATE(14,6,B2:B6,2)",
+      [
+       "ثاني أكبر سعر",
+       "The second largest price"
+      ],
+      "30"
+     ],
+     [
+      "=AGGREGATE(15,6,B2:B6,1)",
+      [
+       "أصغر سعر",
+       "The smallest price"
+      ],
+      "20"
+     ]
+    ]
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة تُرجع ثاني أكبر عدد ساعات في B2:B5 مع تجاهل الخطأ",
+     "Build a formula that returns the second largest hours in B2:B5 and skips the error"
+    ],
+    "d": [
+     [
+      "Task",
+      "Hours"
+     ],
+     [
+      "Design",
+      6
+     ],
+     [
+      "Test",
+      "#VALUE!"
+     ],
+     [
+      "Review",
+      3
+     ],
+     [
+      "Build",
+      9
+     ]
+    ],
+    "b": [
+     "14",
+     ",",
+     ",",
+     "LARGE(",
+     "2",
+     ")",
+     "15",
+     ",",
+     "6",
+     "B2:B5",
+     "=AGGREGATE("
+    ],
+    "a": "=AGGREGATE(14,6,B2:B5,2)",
+    "fn": "AGGREGATE",
+    "res": 6,
+    "hn": [
+     "تلميح: ستحتاج AGGREGATE",
+     "Hint: you will need AGGREGATE"
+    ],
+    "x": [
+     "الأرقام السليمة 9 و6 و3، والثاني بينها 6.",
+     "The valid numbers are 9, 6 and 3, and the second one is 6."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "متى تختار AGGREGATE بدل SUBTOTAL؟",
+     "When do you pick AGGREGATE over SUBTOTAL?"
+    ],
+    "o": [
+     [
+      "عندما تكون في المدى أخطاء",
+      "When the range contains errors"
+     ],
+     [
+      "عندما تريد الجمع فقط",
+      "When you only want a sum"
+     ],
+     [
+      "عندما يكون الجدول صغيرًا",
+      "When the table is small"
+     ],
+     [
+      "عندما لا يوجد فلتر",
+      "When there is no filter"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "SUBTOTAL تتجاهل الصفوف المخفية، لكنها لا تتجاهل الأخطاء.",
+     "SUBTOTAL skips hidden rows, but it does not skip errors."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "أخفت AGGREGATE أثر الأخطاء من المجموع. ما الذي يبقى عليك؟",
+     "AGGREGATE kept the errors out of the total. What is still left for you to do?"
+    ],
+    "o": [
+     [
+      "معرفة سبب الأخطاء، فقد تكون أرقامًا ناقصة",
+      "Find out why they are there, since numbers may be missing"
+     ],
+     [
+      "حذف المجموع",
+      "Delete the total"
+     ],
+     [
+      "إعادة ترتيب العمود",
+      "Sort the column again"
+     ],
+     [
+      "لا شيء، فالمجموع كامل دائمًا",
+      "Nothing, the total is always complete"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "الصفوف التي فيها أخطاء لم تدخل في المجموع، وقد يكون أقل من الحقيقي.",
+     "The rows with errors were left out, so the total may be lower than the real one."
+    ]
+   }
+  ]
+ },
+ {
+  "index": 84,
   "stage": 4,
   "icon": "📅",
   "name": {
@@ -29142,7 +35542,7 @@
   ]
  },
  {
-  "index": 72,
+  "index": 85,
   "stage": 5,
   "icon": "📈",
   "name": {
@@ -29888,7 +36288,7 @@
     ]
    }
   ],
-  "index": 73
+  "index": 86
  },
  {
   "at": 70,
@@ -30289,7 +36689,7 @@
     ]
    }
   ],
-  "index": 74
+  "index": 87
  },
  {
   "at": 71,
@@ -30788,7 +37188,7 @@
     ]
    }
   ],
-  "index": 75
+  "index": 88
  },
  {
   "at": 72,
@@ -31158,7 +37558,7 @@
     ]
    }
   ],
-  "index": 76
+  "index": 89
  },
  {
   "at": 73,
@@ -31499,10 +37899,10 @@
     ]
    }
   ],
-  "index": 77
+  "index": 90
  },
  {
-  "index": 78,
+  "index": 91,
   "stage": 5,
   "icon": "🔎",
   "name": {
@@ -32367,7 +38767,7 @@
   ]
  },
  {
-  "index": 79,
+  "index": 92,
   "stage": 5,
   "icon": "⇅",
   "name": {
@@ -33171,7 +39571,7 @@
   ]
  },
  {
-  "index": 80,
+  "index": 93,
   "stage": 5,
   "icon": "◇",
   "name": {
@@ -33839,7 +40239,482 @@
   ]
  },
  {
-  "index": 81,
+  "index": 94,
+  "stage": 5,
+  "icon": "🔢",
+  "name": {
+   "ar": "SEQUENCE",
+   "en": "SEQUENCE"
+  },
+  "steps": [
+   {
+    "t": "teach",
+    "m": [
+     "SEQUENCE تكتب أرقامًا متتالية في خلايا متعددة بمعادلة واحدة. الرقم 4 هو عدد الصفوف، فظهرت الأرقام من 1 إلى 4.",
+     "SEQUENCE writes a run of numbers into several cells with one formula. The 4 is the number of rows, so the numbers 1 to 4 appear."
+    ],
+    "d": [
+     [
+      "Name",
+      "No."
+     ],
+     [
+      "Sara",
+      ""
+     ],
+     [
+      "Adam",
+      ""
+     ],
+     [
+      "Huda",
+      ""
+     ],
+     [
+      "Omar",
+      ""
+     ]
+    ],
+    "h": {},
+    "c": [
+     "=SEQUENCE(",
+     "4",
+     ")"
+    ],
+    "r": "1\n2\n3\n4",
+    "more": [
+     {
+      "t": "teach",
+      "m": [
+       "الترتيب هو عدد الصفوف، ثم الأعمدة، ثم رقم البداية، ثم الزيادة. وكل ما بعد الصفوف اختياري.",
+       "The order is rows, then columns, then the starting number, then the step. Everything after the rows is optional."
+      ],
+      "d": [
+       [
+        "Name",
+        "No."
+       ],
+       [
+        "Sara",
+        ""
+       ],
+       [
+        "Adam",
+        ""
+       ],
+       [
+        "Huda",
+        ""
+       ],
+       [
+        "Omar",
+        ""
+       ]
+      ],
+      "forms": [
+       [
+        "=SEQUENCE(3)",
+        [
+         "من 1 إلى 3 في عمود",
+         "1 to 3 in a column"
+        ],
+        "3 x 1",
+        [
+         [
+          1
+         ],
+         [
+          2
+         ],
+         [
+          3
+         ]
+        ]
+       ],
+       [
+        "=SEQUENCE(1,5)",
+        [
+         "من 1 إلى 5 في صف واحد",
+         "1 to 5 in a single row"
+        ],
+        "1 x 5",
+        [
+         [
+          1,
+          2,
+          3,
+          4,
+          5
+         ]
+        ]
+       ],
+       [
+        "=SEQUENCE(2,3)",
+        [
+         "من 1 إلى 6 في صفين",
+         "1 to 6 across two rows"
+        ],
+        "2 x 3",
+        [
+         [
+          1,
+          2,
+          3
+         ],
+         [
+          4,
+          5,
+          6
+         ]
+        ]
+       ],
+       [
+        "=SUM(SEQUENCE(10))",
+        [
+         "مجموع الأرقام من 1 إلى 10",
+         "The sum of 1 to 10"
+        ],
+        "55"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "أي معادلة تكتب الأرقام من 1 إلى 12 في صف واحد؟",
+     "Which formula writes the numbers 1 to 12 in a single row?"
+    ],
+    "o": [
+     "=SEQUENCE(1,12)",
+     "=SEQUENCE(12)",
+     "=SEQUENCE(12,1)",
+     "=SEQUENCE(1,1,12)"
+    ],
+    "a": 0,
+    "x": [
+     "الصفوف أولًا وهي 1، ثم الأعمدة وهي 12.",
+     "Rows come first, which is 1, then columns, which is 12."
+    ]
+   },
+   {
+    "t": "teach",
+    "m": [
+     "رقم البداية هو الوسيط الثالث، والزيادة هي الرابع. نبدأ هنا من 10 ونزيد 5 كل مرة.",
+     "The starting number is the third argument and the step is the fourth. Here we start at 10 and add 5 each time."
+    ],
+    "d": [
+     [
+      "Name",
+      "No."
+     ],
+     [
+      "Sara",
+      ""
+     ],
+     [
+      "Adam",
+      ""
+     ],
+     [
+      "Huda",
+      ""
+     ],
+     [
+      "Omar",
+      ""
+     ]
+    ],
+    "h": {},
+    "c": [
+     "=SEQUENCE(",
+     "4",
+     ",",
+     "1",
+     ",",
+     "10",
+     ",",
+     "5",
+     ")"
+    ],
+    "r": "10\n15\n20\n25"
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة تعرض 100 ثم 200 ثم 300 في عمود واحد",
+     "Build a formula that shows 100, then 200, then 300 in one column"
+    ],
+    "d": [
+     [
+      "Name",
+      "No."
+     ],
+     [
+      "Sara",
+      ""
+     ],
+     [
+      "Adam",
+      ""
+     ],
+     [
+      "Huda",
+      ""
+     ],
+     [
+      "Omar",
+      ""
+     ]
+    ],
+    "b": [
+     "100",
+     "=SEQUENCE(",
+     ")",
+     "1",
+     "100",
+     "300",
+     "0",
+     "3",
+     ",",
+     ",",
+     ","
+    ],
+    "a": "=SEQUENCE(3,1,100,100)",
+    "fn": "SEQUENCE",
+    "res": [
+     [
+      100
+     ],
+     [
+      200
+     ],
+     [
+      300
+     ]
+    ],
+    "hn": [
+     "تلميح: ستحتاج SEQUENCE",
+     "Hint: you will need SEQUENCE"
+    ],
+    "x": [
+     "ثلاثة صفوف وعمود واحد، والبداية 100 والزيادة 100.",
+     "Three rows and one column, starting at 100 with a step of 100."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "ما نتيجة =SUM(SEQUENCE(3,1,5,-1))؟",
+     "What does =SUM(SEQUENCE(3,1,5,-1)) return?"
+    ],
+    "o": [
+     "12",
+     "6",
+     "18",
+     "15"
+    ],
+    "a": 0,
+    "x": [
+     "الزيادة سالبة، فالأرقام 5 ثم 4 ثم 3.",
+     "The step is negative, so the numbers are 5, then 4, then 3."
+    ]
+   },
+   {
+    "t": "teach",
+    "m": [
+     "ضع COUNTA مكان عدد الصفوف لترقيم قائمة تكبر مع الوقت. كلما أضفت اسمًا داخل المدى ظهر رقمه وحده.",
+     "Put COUNTA in place of the number of rows to number a list that grows. When you add a name inside the range, its number appears by itself."
+    ],
+    "d": [
+     [
+      "Name",
+      "No."
+     ],
+     [
+      "Sara",
+      ""
+     ],
+     [
+      "Adam",
+      ""
+     ],
+     [
+      "Huda",
+      ""
+     ],
+     [
+      "Omar",
+      ""
+     ]
+    ],
+    "h": {
+     "A2": "f",
+     "A3": "f",
+     "A4": "f",
+     "A5": "f"
+    },
+    "c": [
+     "=SEQUENCE(",
+     "COUNTA(",
+     "A2:A20",
+     ")",
+     ")"
+    ],
+    "r": "1\n2\n3\n4"
+   },
+   {
+    "t": "teach",
+    "m": [
+     "التاريخ في إكسل رقم، ولذلك تستطيع البدء منه. الزيادة 7 تعطي اليوم نفسه من كل أسبوع. إذا ظهرت أرقام كبيرة فنسّق الخلايا كتاريخ.",
+     "A date in Excel is a number, so you can start from one. A step of 7 gives the same day every week. If large numbers appear, format the cells as dates."
+    ],
+    "d": [
+     [
+      "Start",
+      ""
+     ],
+     [
+      "2026-01-04",
+      ""
+     ]
+    ],
+    "h": {
+     "A2": "f"
+    },
+    "c": [
+     "=SEQUENCE(",
+     "3",
+     ",",
+     "1",
+     ",",
+     "A2",
+     ",",
+     "7",
+     ")"
+    ],
+    "r": "2026-01-04\n2026-01-11\n2026-01-18"
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة تعرض 5 أيام متتالية في عمود، بداية من التاريخ في A2",
+     "Build a formula that shows 5 days in a row in one column, starting from the date in A2"
+    ],
+    "d": [
+     [
+      "Start",
+      ""
+     ],
+     [
+      "2026-01-04",
+      ""
+     ]
+    ],
+    "b": [
+     "=SEQUENCE(",
+     ",",
+     ",",
+     "5",
+     "1",
+     "A2",
+     ")",
+     "A1",
+     "7"
+    ],
+    "a": "=SEQUENCE(5,1,A2)",
+    "fn": "SEQUENCE",
+    "res": [
+     [
+      "2026-01-04"
+     ],
+     [
+      "2026-01-05"
+     ],
+     [
+      "2026-01-06"
+     ],
+     [
+      "2026-01-07"
+     ],
+     [
+      "2026-01-08"
+     ]
+    ],
+    "hn": [
+     "تلميح: ستحتاج SEQUENCE",
+     "Hint: you will need SEQUENCE"
+    ],
+    "x": [
+     "لم نكتب الزيادة، فتكون يومًا واحدًا كل مرة.",
+     "No step is written, so it adds one day each time."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "كتبت =SEQUENCE(5) فظهر #SPILL!. ما السبب الأرجح؟",
+     "You wrote =SEQUENCE(5) and got #SPILL!. What is the likely cause?"
+    ],
+    "o": [
+     [
+      "خلية تحتها ليست فارغة",
+      "A cell below it is not empty"
+     ],
+     [
+      "الرقم 5 كبير",
+      "The number 5 is too large"
+     ],
+     [
+      "العمود منسق كتاريخ",
+      "The column is formatted as a date"
+     ],
+     [
+      "المعادلة تحتاج أربعة وسائط",
+      "The formula needs four arguments"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "النتائج تحتاج خلايا فارغة لتنزل فيها. أفرغ المكان وستظهر وحدها.",
+     "The results need empty cells to land in. Clear the space and they appear by themselves."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "ما ميزة =SEQUENCE(100) على كتابة الأرقام بالسحب؟",
+     "What does =SEQUENCE(100) offer over dragging the numbers down?"
+    ],
+    "o": [
+     [
+      "تغيّر رقمًا واحدًا فتتغيّر القائمة كلها",
+      "Change one number and the whole list changes"
+     ],
+     [
+      "تلوّن الصفوف",
+      "It colours the rows"
+     ],
+     [
+      "تعمل بلا إكسل",
+      "It works without Excel"
+     ],
+     [
+      "ترتب الأسماء أبجديًا",
+      "It sorts the names alphabetically"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "القائمة كلها معادلة واحدة في الخلية الأولى.",
+     "The whole list is one formula in the first cell."
+    ]
+   }
+  ]
+ },
+ {
+  "index": 95,
   "stage": 5,
   "icon": "🧩",
   "name": {
@@ -34392,7 +41267,7 @@
   ]
  },
  {
-  "index": 82,
+  "index": 96,
   "stage": 5,
   "icon": "⑂",
   "name": {
@@ -34803,7 +41678,7 @@
   ]
  },
  {
-  "index": 83,
+  "index": 97,
   "stage": 5,
   "icon": "🧭",
   "name": {
@@ -35333,7 +42208,7 @@
   ]
  },
  {
-  "index": 84,
+  "index": 98,
   "stage": 5,
   "icon": "✌️",
   "name": {
@@ -35826,7 +42701,1990 @@
   ]
  },
  {
-  "index": 85,
+  "index": 99,
+  "stage": 5,
+  "icon": "💳",
+  "name": {
+   "ar": "PMT",
+   "en": "PMT"
+  },
+  "steps": [
+   {
+    "t": "teach",
+    "m": [
+     "PMT تحسب القسط الثابت لأي قرض. تكتب نسبة الفائدة، ثم عدد الأقساط، ثم مبلغ القرض. النسبة هنا سنوية والقسط شهري، فقسمنا النسبة على 12 وضربنا السنوات في 12.",
+     "PMT works out the fixed instalment of a loan. Write the interest rate, then the number of payments, then the loan amount. The rate here is yearly and the payment is monthly, so we divide the rate by 12 and multiply the years by 12."
+    ],
+    "d": [
+     [
+      "Loan",
+      "Amount",
+      "Rate",
+      "Years"
+     ],
+     [
+      "Car",
+      100000,
+      "12%",
+      5
+     ],
+     [
+      "Laptop",
+      30000,
+      "12%",
+      1
+     ],
+     [
+      "Phone",
+      24000,
+      "0%",
+      2
+     ]
+    ],
+    "h": {
+     "B2": "f",
+     "C2": "f",
+     "D2": "f"
+    },
+    "c": [
+     "=PMT(",
+     "C2/12",
+     ",",
+     "D2*12",
+     ",",
+     "B2",
+     ")"
+    ],
+    "r": "-2224.44",
+    "more": [
+     {
+      "t": "teach",
+      "m": [
+       "القسط يظهر بالسالب لأنه مال يخرج منك. ضع علامة ناقص قبل الدالة إذا أردته موجبًا.",
+       "The instalment shows as negative because it is money leaving you. Put a minus sign before the function if you want it positive."
+      ],
+      "d": [
+       [
+        "Loan",
+        "Amount",
+        "Rate",
+        "Years"
+       ],
+       [
+        "Car",
+        100000,
+        "12%",
+        5
+       ],
+       [
+        "Laptop",
+        30000,
+        "12%",
+        1
+       ],
+       [
+        "Phone",
+        24000,
+        "0%",
+        2
+       ]
+      ],
+      "forms": [
+       [
+        "=-PMT(C2/12,D2*12,B2)",
+        [
+         "القسط نفسه برقم موجب",
+         "The same instalment as a positive number"
+        ],
+        "2224.44"
+       ],
+       [
+        "=PMT(C4/12,D4*12,B4)",
+        [
+         "نسبة صفر، فالقسط هو المبلغ على عدد الشهور",
+         "A zero rate, so it is the amount over the months"
+        ],
+        "-1000"
+       ],
+       [
+        "=PMT(C2,D2,B2)",
+        [
+         "قسط سنوي، فلا نقسم على 12",
+         "A yearly instalment, so no dividing by 12"
+        ],
+        "-27740.97"
+       ],
+       [
+        "=PMT(C2/12,D2*12,B2-20000)",
+        [
+         "بعد دفع مقدّم 20000",
+         "After a 20000 down payment"
+        ],
+        "-1779.56"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "لماذا يظهر ناتج PMT بالسالب؟",
+     "Why does PMT return a negative number?"
+    ],
+    "o": [
+     [
+      "لأنه مال تدفعه أنت",
+      "Because it is money you pay out"
+     ],
+     [
+      "لأن في المعادلة خطأ",
+      "Because the formula has an error"
+     ],
+     [
+      "لأن النسبة سالبة",
+      "Because the rate is negative"
+     ],
+     [
+      "لأن القرض انتهى",
+      "Because the loan is finished"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "الدوال المالية تكتب ما يدخل إليك موجبًا وما يخرج منك سالبًا.",
+     "Financial functions show money coming in as positive and money going out as negative."
+    ]
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة القسط الشهري لقرض الصف 3",
+     "Build a formula for the monthly instalment of the loan in row 3"
+    ],
+    "d": [
+     [
+      "Loan",
+      "Amount",
+      "Rate",
+      "Years"
+     ],
+     [
+      "Car",
+      100000,
+      "12%",
+      5
+     ],
+     [
+      "Laptop",
+      30000,
+      "12%",
+      1
+     ],
+     [
+      "Phone",
+      24000,
+      "0%",
+      2
+     ]
+    ],
+    "b": [
+     "C3",
+     "D3*12",
+     ",",
+     ")",
+     "=PMT(",
+     "C3/12",
+     ",",
+     "B3",
+     "D3/12"
+    ],
+    "a": "=PMT(C3/12,D3*12,B3)",
+    "fn": "PMT",
+    "res": -2665.46,
+    "hn": [
+     "تلميح: ستحتاج PMT",
+     "Hint: you will need PMT"
+    ],
+    "x": [
+     "النسبة تُقسم على 12 والسنوات تُضرب في 12، حتى يصبح الاثنان بالشهور.",
+     "The rate is divided by 12 and the years are multiplied by 12, so both are in months."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "النسبة سنوية، والدفع كل 3 شهور. ماذا تكتب للنسبة وعدد الأقساط في الصف 2؟",
+     "The rate is yearly and you pay every 3 months. What do you write for the rate and the number of payments in row 2?"
+    ],
+    "o": [
+     "=PMT(C2/4,D2*4,B2)",
+     "=PMT(C2/3,D2*3,B2)",
+     "=PMT(C2/12,D2*12,B2)",
+     "=PMT(C2*4,D2/4,B2)"
+    ],
+    "a": 0,
+    "x": [
+     "السنة فيها أربع فترات من 3 شهور، فالقسمة والضرب في 4.",
+     "A year has four 3-month periods, so you divide and multiply by 4."
+    ],
+    "d": [
+     [
+      "Loan",
+      "Amount",
+      "Rate",
+      "Years"
+     ],
+     [
+      "Car",
+      100000,
+      "12%",
+      5
+     ],
+     [
+      "Laptop",
+      30000,
+      "12%",
+      1
+     ],
+     [
+      "Phone",
+      24000,
+      "0%",
+      2
+     ]
+    ]
+   },
+   {
+    "t": "teach",
+    "m": [
+     "اضرب القسط في عدد الشهور لتعرف كل ما ستدفعه، ثم أضف مبلغ القرض ليبقى ما دفعته زيادة عنه.",
+     "Multiply the instalment by the number of months to see everything you will pay, then add the loan amount to leave what you paid on top of it."
+    ],
+    "d": [
+     [
+      "Loan",
+      "Amount",
+      "Rate",
+      "Years"
+     ],
+     [
+      "Car",
+      100000,
+      "12%",
+      5
+     ],
+     [
+      "Laptop",
+      30000,
+      "12%",
+      1
+     ],
+     [
+      "Phone",
+      24000,
+      "0%",
+      2
+     ]
+    ],
+    "h": {},
+    "forms": [
+     [
+      "=PMT(C2/12,D2*12,B2)*D2*12",
+      [
+       "مجموع الأقساط كلها",
+       "All the instalments together"
+      ],
+      "-133466.69"
+     ],
+     [
+      "=PMT(C2/12,D2*12,B2)*D2*12+B2",
+      [
+       "تكلفة الفائدة وحدها",
+       "The cost of the interest alone"
+      ],
+      "-33466.69"
+     ]
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "قرض بالمبلغ والنسبة نفسيهما، لكن على مدة أطول. ماذا يتغيّر؟",
+     "The same loan amount and rate, but over a longer time. What changes?"
+    ],
+    "o": [
+     [
+      "القسط يقل ومجموع الفائدة يزيد",
+      "The instalment drops and the total interest grows"
+     ],
+     [
+      "القسط والفائدة يقلّان معًا",
+      "The instalment and the interest both drop"
+     ],
+     [
+      "القسط يزيد ومجموع الفائدة يقل",
+      "The instalment grows and the total interest drops"
+     ],
+     [
+      "لا يتغيّر شيء",
+      "Nothing changes"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "المبلغ يتوزع على شهور أكثر، لكن الفائدة تُحسب عليه مدة أطول.",
+     "The amount is spread over more months, but interest is charged on it for longer."
+    ]
+   },
+   {
+    "t": "teach",
+    "m": [
+     "PMT تصلح للادخار أيضًا. اكتب 0 مكان القرض، ثم المبلغ الذي تريد الوصول إليه في الوسيط الرابع.",
+     "PMT works for saving too. Write 0 in place of the loan, then the amount you want to reach as the fourth argument."
+    ],
+    "d": [
+     [
+      "Goal",
+      "Target",
+      "Rate",
+      "Years"
+     ],
+     [
+      "Trip",
+      50000,
+      "12%",
+      2
+     ]
+    ],
+    "h": {},
+    "forms": [
+     [
+      "=PMT(C2/12,D2*12,0,B2)",
+      [
+       "ما تدّخره آخر كل شهر",
+       "What you save at the end of each month"
+      ],
+      "-1853.67"
+     ],
+     [
+      "=PMT(C2/12,D2*12,0,B2,1)",
+      [
+       "الرقم 1 يعني الدفع أول الشهر",
+       "The 1 means paying at the start of the month"
+      ],
+      "-1835.32"
+     ]
+    ]
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة القسط الشهري لقرض الصف 2 بعد تقريبه إلى رقم بلا كسور",
+     "Build a formula for the monthly instalment in row 2, rounded to no decimals"
+    ],
+    "d": [
+     [
+      "Loan",
+      "Amount",
+      "Rate",
+      "Years"
+     ],
+     [
+      "Car",
+      100000,
+      "12%",
+      5
+     ],
+     [
+      "Laptop",
+      30000,
+      "12%",
+      1
+     ],
+     [
+      "Phone",
+      24000,
+      "0%",
+      2
+     ]
+    ],
+    "b": [
+     "C2/12",
+     ",",
+     "2",
+     "0",
+     ")",
+     "PMT(",
+     "B2",
+     "=ROUND(",
+     "D2*12",
+     "SUM(",
+     ",",
+     ",",
+     ")"
+    ],
+    "a": "=ROUND(PMT(C2/12,D2*12,B2),0)",
+    "fn": "PMT",
+    "res": -2224,
+    "hn": [
+     "تلميح: ستحتاج ROUND وبداخلها PMT",
+     "Hint: you will need ROUND with PMT inside it"
+    ],
+    "x": [
+     "PMT في الداخل تحسب القسط أولًا، ثم تحذف ROUND الكسور.",
+     "PMT on the inside works out the instalment first, then ROUND drops the decimals."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "كتبت =PMT(C2,D2*12,B2) لقسط شهري فظهر رقم أكبر بكثير من المتوقع. ما السبب؟",
+     "You wrote =PMT(C2,D2*12,B2) for a monthly instalment and got a far bigger number than expected. Why?"
+    ],
+    "o": [
+     [
+      "النسبة السنوية لم تُقسم على 12",
+      "The yearly rate was not divided by 12"
+     ],
+     [
+      "عدد الشهور قليل",
+      "There are too few months"
+     ],
+     [
+      "مبلغ القرض في غير مكانه",
+      "The loan amount is in the wrong place"
+     ],
+     [
+      "الدالة لا تعمل بالشهور",
+      "The function does not work in months"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "حُسبت نسبة السنة كاملة على كل شهر.",
+     "The whole year's rate was charged every month."
+    ],
+    "d": [
+     [
+      "Loan",
+      "Amount",
+      "Rate",
+      "Years"
+     ],
+     [
+      "Car",
+      100000,
+      "12%",
+      5
+     ],
+     [
+      "Laptop",
+      30000,
+      "12%",
+      1
+     ],
+     [
+      "Phone",
+      24000,
+      "0%",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "index": 100,
+  "stage": 5,
+  "icon": "🌱",
+  "name": {
+   "ar": "FV",
+   "en": "FV"
+  },
+  "steps": [
+   {
+    "t": "teach",
+    "m": [
+     "FV تحسب المبلغ الذي سيتجمّع معك في النهاية إذا ادّخرت مبلغًا ثابتًا كل شهر. كتبنا المبلغ الشهري بالسالب لأنه يخرج منك، فيظهر الناتج موجبًا.",
+     "FV works out how much you will end up with if you save a fixed amount every month. The monthly amount is negative because it leaves you, so the result comes out positive."
+    ],
+    "d": [
+     [
+      "Plan",
+      "Monthly",
+      "Rate",
+      "Years"
+     ],
+     [
+      "Home",
+      1000,
+      "12%",
+      3
+     ],
+     [
+      "School",
+      2000,
+      "12%",
+      5
+     ],
+     [
+      "Trip",
+      500,
+      "6%",
+      1
+     ]
+    ],
+    "h": {
+     "B2": "f",
+     "C2": "f",
+     "D2": "f"
+    },
+    "c": [
+     "=FV(",
+     "C2/12",
+     ",",
+     "D2*12",
+     ",",
+     "-B2",
+     ")"
+    ],
+    "r": "43076.88",
+    "more": [
+     {
+      "t": "teach",
+      "m": [
+       "الوسيط الرابع مبلغ تبدأ به، والخامس يحدد هل تدفع أول الشهر أم آخره.",
+       "The fourth argument is an amount you start with, and the fifth says whether you pay at the start or the end of the month."
+      ],
+      "d": [
+       [
+        "Plan",
+        "Monthly",
+        "Rate",
+        "Years"
+       ],
+       [
+        "Home",
+        1000,
+        "12%",
+        3
+       ],
+       [
+        "School",
+        2000,
+        "12%",
+        5
+       ],
+       [
+        "Trip",
+        500,
+        "6%",
+        1
+       ]
+      ],
+      "forms": [
+       [
+        "=FV(C2/12,D2*12,-B2,-5000)",
+        [
+         "بدأت وفي حسابك 5000",
+         "You started with 5000 in the account"
+        ],
+        "50230.72"
+       ],
+       [
+        "=FV(C2/12,D2*12,-B2,0,1)",
+        [
+         "الدفع أول كل شهر",
+         "Paying at the start of each month"
+        ],
+        "43507.65"
+       ],
+       [
+        "=FV(C2/12,D2*12,B2)",
+        [
+         "بلا علامة ناقص يظهر الناتج سالبًا",
+         "Without the minus sign the result is negative"
+        ],
+        "-43076.88"
+       ],
+       [
+        "=FV(0,D2*12,-B2)",
+        [
+         "نسبة صفر، فهذا مجموع ما دفعته فقط",
+         "A zero rate, so this is only what you paid in"
+        ],
+        "36000"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "ماذا تحسب FV؟",
+     "What does FV work out?"
+    ],
+    "o": [
+     [
+      "المبلغ المتجمّع في نهاية المدة",
+      "The amount you end up with"
+     ],
+     [
+      "القسط الشهري لقرض",
+      "The monthly instalment of a loan"
+     ],
+     [
+      "عدد الشهور المتبقية",
+      "The number of months left"
+     ],
+     [
+      "نسبة الفائدة",
+      "The interest rate"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "اسمها اختصار للقيمة المستقبلية.",
+     "Its name is short for future value."
+    ]
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة المبلغ المتجمّع لخطة الصف 3",
+     "Build a formula for the final amount of the plan in row 3"
+    ],
+    "d": [
+     [
+      "Plan",
+      "Monthly",
+      "Rate",
+      "Years"
+     ],
+     [
+      "Home",
+      1000,
+      "12%",
+      3
+     ],
+     [
+      "School",
+      2000,
+      "12%",
+      5
+     ],
+     [
+      "Trip",
+      500,
+      "6%",
+      1
+     ]
+    ],
+    "b": [
+     "=FV(",
+     ",",
+     "-B3",
+     "D3*12",
+     "B3",
+     "C3/12",
+     ")",
+     ",",
+     "C3"
+    ],
+    "a": "=FV(C3/12,D3*12,-B3)",
+    "fn": "FV",
+    "res": 163339.34,
+    "hn": [
+     "تلميح: ستحتاج FV",
+     "Hint: you will need FV"
+    ],
+    "x": [
+     "النسبة وعدد المرات بالشهور، والمبلغ الشهري بالسالب لأنه يخرج منك.",
+     "The rate and the number of payments are in months, and the monthly amount is negative because it leaves you."
+    ]
+   },
+   {
+    "t": "teach",
+    "m": [
+     "اطرح ما دفعته بنفسك من الناتج لتعرف ما أضافته الفائدة.",
+     "Subtract what you paid in yourself to see what the interest added."
+    ],
+    "d": [
+     [
+      "Plan",
+      "Monthly",
+      "Rate",
+      "Years"
+     ],
+     [
+      "Home",
+      1000,
+      "12%",
+      3
+     ],
+     [
+      "School",
+      2000,
+      "12%",
+      5
+     ],
+     [
+      "Trip",
+      500,
+      "6%",
+      1
+     ]
+    ],
+    "h": {},
+    "forms": [
+     [
+      "=B2*D2*12",
+      [
+       "ما دفعته في 3 سنوات",
+       "What you paid in over 3 years"
+      ],
+      "36000"
+     ],
+     [
+      "=FV(C2/12,D2*12,-B2)-B2*D2*12",
+      [
+       "ما أضافته الفائدة",
+       "What the interest added"
+      ],
+      "7076.88"
+     ]
+    ]
+   },
+   {
+    "t": "teach",
+    "m": [
+     "إذا وضعت مبلغًا مرة واحدة ولم تضف إليه شيئًا، اكتب 0 مكان المبلغ الشهري وضع المبلغ في الوسيط الرابع. والنسبة هنا سنوية والمدة بالسنوات، فلا نحتاج إلى 12.",
+     "If you put money in once and add nothing later, write 0 for the monthly amount and put the money in the fourth argument. Here the rate is yearly and the time is in years, so no 12 is needed."
+    ],
+    "d": [
+     [
+      "Deposit",
+      "Amount",
+      "Rate",
+      "Years"
+     ],
+     [
+      "First",
+      10000,
+      "10%",
+      2
+     ],
+     [
+      "Second",
+      20000,
+      "10%",
+      3
+     ]
+    ],
+    "h": {
+     "B2": "f",
+     "C2": "f",
+     "D2": "f"
+    },
+    "c": [
+     "=FV(",
+     "C2",
+     ",",
+     "D2",
+     ",",
+     "0",
+     ",",
+     "-B2",
+     ")"
+    ],
+    "r": "12100"
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة قيمة إيداع الصف 3 في نهاية مدته، والنسبة تُضاف مرة كل سنة",
+     "Build a formula for what the deposit in row 3 is worth at the end, with the rate added once a year"
+    ],
+    "d": [
+     [
+      "Deposit",
+      "Amount",
+      "Rate",
+      "Years"
+     ],
+     [
+      "First",
+      10000,
+      "10%",
+      2
+     ],
+     [
+      "Second",
+      20000,
+      "10%",
+      3
+     ]
+    ],
+    "b": [
+     "C3",
+     "0",
+     "D3*12",
+     "=FV(",
+     ",",
+     "D3",
+     "B3",
+     "-B3",
+     ",",
+     ")",
+     ","
+    ],
+    "a": "=FV(C3,D3,0,-B3)",
+    "fn": "FV",
+    "res": 26620,
+    "hn": [
+     "تلميح: ستحتاج FV",
+     "Hint: you will need FV"
+    ],
+    "x": [
+     "لا توجد دفعات شهرية، فالوسيط الثالث صفر والمبلغ في الوسيط الرابع.",
+     "There are no monthly payments, so the third argument is zero and the money goes in the fourth."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "أودعت مبلغًا في B2 مرة واحدة. لماذا لا تصلح =FV(C2,D2,-B2)؟",
+     "You deposited the amount in B2 once. Why is =FV(C2,D2,-B2) wrong?"
+    ],
+    "o": [
+     [
+      "لأنها تحسبه مدفوعًا كل سنة",
+      "Because it counts it as paid every year"
+     ],
+     [
+      "لأن الناتج سيكون صفرًا",
+      "Because the result will be zero"
+     ],
+     [
+      "لأن FV تحتاج خمسة وسائط",
+      "Because FV needs five arguments"
+     ],
+     [
+      "لأن النسبة يجب أن تكون سالبة",
+      "Because the rate must be negative"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "الوسيط الثالث للدفعات المتكررة، أما المبلغ الذي يوضع مرة واحدة فمكانه الرابع.",
+     "The third argument is for repeated payments, while money put in once belongs in the fourth."
+    ],
+    "d": [
+     [
+      "Deposit",
+      "Amount",
+      "Rate",
+      "Years"
+     ],
+     [
+      "First",
+      10000,
+      "10%",
+      2
+     ],
+     [
+      "Second",
+      20000,
+      "10%",
+      3
+     ]
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "تعرف المبلغ الذي تريد الوصول إليه، وتريد أن تعرف كم تدّخر كل شهر. أي دالة تختار؟",
+     "You know the amount you want to reach and need to know how much to save each month. Which function do you pick?"
+    ],
+    "o": [
+     "PMT",
+     "FV",
+     "SUM",
+     "ROUND"
+    ],
+    "a": 0,
+    "x": [
+     "FV تبدأ من المبلغ الشهري وتعطي النهاية، وPMT تبدأ من النهاية وتعطي المبلغ الشهري.",
+     "FV starts from the monthly amount and gives the end, PMT starts from the end and gives the monthly amount."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "خطتان بالمبلغ والنسبة والمدة نفسها، الأولى تدفع أول الشهر والثانية آخره. أيهما تجمع أكثر؟",
+     "Two plans share the same amount, rate and time. One pays at the start of the month, the other at the end. Which ends up with more?"
+    ],
+    "o": [
+     [
+      "التي تدفع أول الشهر",
+      "The one paying at the start"
+     ],
+     [
+      "التي تدفع آخر الشهر",
+      "The one paying at the end"
+     ],
+     [
+      "المبلغ واحد",
+      "Both are the same"
+     ],
+     [
+      "لا يمكن حسابها",
+      "It cannot be worked out"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "كل دفعة تبقى في الحساب شهرًا إضافيًا، فتزيد فائدتها.",
+     "Every payment stays in the account one extra month, so it earns more."
+    ]
+   }
+  ]
+ },
+ {
+  "index": 101,
+  "stage": 5,
+  "icon": "⏳",
+  "name": {
+   "ar": "NPV",
+   "en": "NPV"
+  },
+  "steps": [
+   {
+    "t": "teach",
+    "m": [
+     "المال الذي تستلمه بعد سنة أقل قيمة من المبلغ نفسه اليوم. NPV تحوّل أموال السنوات القادمة إلى قيمتها اليوم، حسب نسبة سنوية تحددها أنت.",
+     "Money you receive a year from now is worth less than the same amount today. NPV turns the money of future years into its value today, using a yearly rate you choose."
+    ],
+    "d": [
+     [
+      "Year",
+      "Shop",
+      "Cafe",
+      "Rate"
+     ],
+     [
+      0,
+      -10000,
+      -10000,
+      "10%"
+     ],
+     [
+      1,
+      3000,
+      6000,
+      ""
+     ],
+     [
+      2,
+      4200,
+      3000,
+      ""
+     ],
+     [
+      3,
+      6800,
+      2000,
+      ""
+     ]
+    ],
+    "h": {
+     "D2": "f",
+     "B3": "f",
+     "B4": "f",
+     "B5": "f"
+    },
+    "c": [
+     "=NPV(",
+     "D2",
+     ",",
+     "B3:B5",
+     ")"
+    ],
+    "r": "11307.29",
+    "more": [
+     {
+      "t": "teach",
+      "m": [
+       "أضف تكلفة البداية خارج الدالة لتعرف صافي المشروع. التكلفة مكتوبة بالسالب، ولذلك نجمعها.",
+       "Add the starting cost outside the function to get the net value of the project. The cost is already negative, so we add it."
+      ],
+      "d": [
+       [
+        "Year",
+        "Shop",
+        "Cafe",
+        "Rate"
+       ],
+       [
+        0,
+        -10000,
+        -10000,
+        "10%"
+       ],
+       [
+        1,
+        3000,
+        6000,
+        ""
+       ],
+       [
+        2,
+        4200,
+        3000,
+        ""
+       ],
+       [
+        3,
+        6800,
+        2000,
+        ""
+       ]
+      ],
+      "forms": [
+       [
+        "=NPV(D2,B3:B5)+B2",
+        [
+         "صافي مشروع Shop",
+         "The net value of Shop"
+        ],
+        "1307.29"
+       ],
+       [
+        "=NPV(D2,C3:C5)+C2",
+        [
+         "صافي مشروع Cafe",
+         "The net value of Cafe"
+        ],
+        "-563.49"
+       ],
+       [
+        "=NPV(0.2,B3:B5)+B2",
+        [
+         "مشروع Shop بنسبة أعلى",
+         "Shop with a higher rate"
+        ],
+        "-648.15"
+       ],
+       [
+        "=NPV(0,B3:B5)",
+        [
+         "نسبة صفر، فهذا جمع عادي",
+         "A zero rate, so this is a plain sum"
+        ],
+        "14000"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "صافي القيمة الحالية لمشروع موجب. ماذا يعني ذلك؟",
+     "The net present value of a project is positive. What does that mean?"
+    ],
+    "o": [
+     [
+      "العائد أعلى من النسبة التي حددتها",
+      "It returns more than the rate you set"
+     ],
+     [
+      "المشروع بلا مخاطرة",
+      "The project has no risk"
+     ],
+     [
+      "المشروع لا يحتاج إلى مال",
+      "The project needs no money"
+     ],
+     [
+      "العائد يساوي التكلفة تمامًا",
+      "The return equals the cost exactly"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "الناتج مبني على أرقام متوقعة، فإذا تغيّرت الأرقام تغيّر الناتج.",
+     "The result rests on expected figures, so when they change, it changes too."
+    ]
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة صافي القيمة الحالية لمشروع Cafe في العمود C",
+     "Build a formula for the net present value of Cafe in column C"
+    ],
+    "d": [
+     [
+      "Year",
+      "Shop",
+      "Cafe",
+      "Rate"
+     ],
+     [
+      0,
+      -10000,
+      -10000,
+      "10%"
+     ],
+     [
+      1,
+      3000,
+      6000,
+      ""
+     ],
+     [
+      2,
+      4200,
+      3000,
+      ""
+     ],
+     [
+      3,
+      6800,
+      2000,
+      ""
+     ]
+    ],
+    "b": [
+     "C2:C5",
+     "D2",
+     "+C2",
+     "=NPV(",
+     "C3:C5",
+     ",",
+     "-C2",
+     ")"
+    ],
+    "a": "=NPV(D2,C3:C5)+C2",
+    "fn": "NPV",
+    "res": -563.49,
+    "hn": [
+     "تلميح: ستحتاج NPV",
+     "Hint: you will need NPV"
+    ],
+    "x": [
+     "السنوات القادمة داخل الدالة، وتكلفة اليوم خارجها. دخل المشروع 11000 مقابل 10000، ومع ذلك جاء الصافي سالبًا بسبب الانتظار.",
+     "The coming years go inside the function and today's cost stays outside. The project brings in 11000 against 10000, yet the net is negative because of the wait."
+    ]
+   },
+   {
+    "t": "teach",
+    "m": [
+     "أشهر خطأ هو وضع تكلفة البداية داخل النطاق. NPV تعتبر أول رقم مدفوعًا بعد سنة، فتخفّض التكلفة أيضًا ويتغيّر الناتج.",
+     "The most common mistake is putting the starting cost inside the range. NPV treats the first number as paid a year from now, so it discounts the cost too and the result changes."
+    ],
+    "d": [
+     [
+      "Year",
+      "Shop",
+      "Cafe",
+      "Rate"
+     ],
+     [
+      0,
+      -10000,
+      -10000,
+      "10%"
+     ],
+     [
+      1,
+      3000,
+      6000,
+      ""
+     ],
+     [
+      2,
+      4200,
+      3000,
+      ""
+     ],
+     [
+      3,
+      6800,
+      2000,
+      ""
+     ]
+    ],
+    "h": {},
+    "forms": [
+     [
+      "=NPV(D2,B3:B5)+B2",
+      [
+       "صحيح: التكلفة خارج الدالة",
+       "Right: the cost is outside"
+      ],
+      "1307.29"
+     ],
+     [
+      "=NPV(D2,B2:B5)",
+      [
+       "خطأ: التكلفة داخل النطاق",
+       "Wrong: the cost is inside the range"
+      ],
+      "1188.44"
+     ]
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "أي معادلة تحسب صافي مشروع دُفعت تكلفته اليوم في B2؟",
+     "Which formula gives the net value of a project whose cost in B2 is paid today?"
+    ],
+    "o": [
+     "=NPV(D2,B3:B5)+B2",
+     "=NPV(D2,B2:B5)",
+     "=NPV(B3:B5,D2)+B2",
+     "=NPV(D2,B3:B5)-B2"
+    ],
+    "a": 0,
+    "x": [
+     "ما يُدفع اليوم قيمته هي نفسها، فلا يدخل في الدالة. وهو مكتوب بالسالب، فنجمعه.",
+     "Money paid today is already at today's value, so it stays outside. It is written as a negative, so we add it."
+    ],
+    "d": [
+     [
+      "Year",
+      "Shop",
+      "Cafe",
+      "Rate"
+     ],
+     [
+      0,
+      -10000,
+      -10000,
+      "10%"
+     ],
+     [
+      1,
+      3000,
+      6000,
+      ""
+     ],
+     [
+      2,
+      4200,
+      3000,
+      ""
+     ],
+     [
+      3,
+      6800,
+      2000,
+      ""
+     ]
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "رفعت النسبة في D2 وبقيت الأرقام كما هي. ماذا يحدث لناتج =NPV(D2,B3:B5)؟",
+     "You raise the rate in D2 and keep the figures. What happens to =NPV(D2,B3:B5)?"
+    ],
+    "o": [
+     [
+      "يقل",
+      "It goes down"
+     ],
+     [
+      "يزيد",
+      "It goes up"
+     ],
+     [
+      "لا يتغيّر",
+      "It stays the same"
+     ],
+     [
+      "يصبح خطأ",
+      "It becomes an error"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "كلما ارتفعت النسبة قلّت قيمة المال المتأخر اليوم.",
+     "The higher the rate, the less future money is worth today."
+    ],
+    "d": [
+     [
+      "Year",
+      "Shop",
+      "Cafe",
+      "Rate"
+     ],
+     [
+      0,
+      -10000,
+      -10000,
+      "10%"
+     ],
+     [
+      1,
+      3000,
+      6000,
+      ""
+     ],
+     [
+      2,
+      4200,
+      3000,
+      ""
+     ],
+     [
+      3,
+      6800,
+      2000,
+      ""
+     ]
+    ]
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة تُرجع Yes إذا كان صافي مشروع Shop موجبًا، وإلا تُرجع No",
+     "Build a formula that returns Yes when the net value of Shop is positive, and No otherwise"
+    ],
+    "d": [
+     [
+      "Year",
+      "Shop",
+      "Cafe",
+      "Rate"
+     ],
+     [
+      0,
+      -10000,
+      -10000,
+      "10%"
+     ],
+     [
+      1,
+      3000,
+      6000,
+      ""
+     ],
+     [
+      2,
+      4200,
+      3000,
+      ""
+     ],
+     [
+      3,
+      6800,
+      2000,
+      ""
+     ]
+    ],
+    "b": [
+     "\"No\"",
+     ")",
+     ",",
+     "NPV(",
+     "\"Yes\"",
+     "B3:B5",
+     "D2",
+     "-B2",
+     ">0",
+     "<0",
+     ",",
+     "+B2",
+     ")",
+     "=IF(",
+     ","
+    ],
+    "a": "=IF(NPV(D2,B3:B5)+B2>0,\"Yes\",\"No\")",
+    "fn": "NPV",
+    "res": "Yes",
+    "hn": [
+     "تلميح: ستحتاج IF وبداخلها NPV",
+     "Hint: you will need IF with NPV inside it"
+    ],
+    "x": [
+     "الصافي 1307.29 أكبر من صفر، فتحقق الشرط.",
+     "The net value of 1307.29 is above zero, so the condition is met."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "لا يوجد دخل في السنة الثانية، فتركت خليتها فارغة. لماذا هذا خطأ مع NPV؟",
+     "There is no income in year two, so you left its cell empty. Why is that a mistake with NPV?"
+    ],
+    "o": [
+     [
+      "لأنها تتجاهل الفارغة وتقدّم السنة الثالثة مكانها",
+      "It skips the empty cell and moves year three into its place"
+     ],
+     [
+      "لأنها تُرجع #DIV/0!",
+      "It returns #DIV/0!"
+     ],
+     [
+      "لأنها تحسبها 1",
+      "It counts it as 1"
+     ],
+     [
+      "لأنها تتوقف عندها",
+      "It stops there"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "اكتب 0 في السنة التي لا دخل فيها حتى يبقى الترتيب صحيحًا.",
+     "Write 0 for a year with no income so the order stays right."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "مجموع دخل مشروعين واحد، والأول يستلم أكثره في السنة الأولى. أيهما أعلى في NPV؟",
+     "Two projects bring in the same total, and the first gets most of it in year one. Which has the higher NPV?"
+    ],
+    "o": [
+     [
+      "الأول",
+      "The first"
+     ],
+     [
+      "الثاني",
+      "The second"
+     ],
+     [
+      "متساويان",
+      "They are equal"
+     ],
+     [
+      "الأطول مدة",
+      "The longer one"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "المال المبكر يفقد جزءًا أقل من قيمته.",
+     "Early money loses less of its value."
+    ]
+   }
+  ]
+ },
+ {
+  "index": 102,
+  "stage": 5,
+  "icon": "📈",
+  "name": {
+   "ar": "IRR",
+   "en": "IRR"
+  },
+  "steps": [
+   {
+    "t": "teach",
+    "m": [
+     "IRR تحسب نسبة العائد السنوي لمشروع من أرقامه مباشرة. حدد العمود كله، ومعه تكلفة البداية بالسالب.",
+     "IRR works out the yearly return of a project straight from its figures. Select the whole column, including the starting cost as a negative."
+    ],
+    "d": [
+     [
+      "Year",
+      "Shop",
+      "Cafe",
+      "Target"
+     ],
+     [
+      0,
+      -10000,
+      -10000,
+      "15%"
+     ],
+     [
+      1,
+      2000,
+      1000,
+      ""
+     ],
+     [
+      2,
+      2000,
+      1000,
+      ""
+     ],
+     [
+      3,
+      12000,
+      11000,
+      ""
+     ]
+    ],
+    "h": {
+     "B2": "f",
+     "B3": "f",
+     "B4": "f",
+     "B5": "f"
+    },
+    "c": [
+     "=IRR(",
+     "B2:B5",
+     ")"
+    ],
+    "r": "20%",
+    "more": [
+     {
+      "t": "teach",
+      "m": [
+       "تحتاج IRR إلى رقم سالب ورقم موجب على الأقل، وإلا ظهر خطأ.",
+       "IRR needs at least one negative and one positive number, or it shows an error."
+      ],
+      "d": [
+       [
+        "Year",
+        "Shop",
+        "Cafe",
+        "Target"
+       ],
+       [
+        0,
+        -10000,
+        -10000,
+        "15%"
+       ],
+       [
+        1,
+        2000,
+        1000,
+        ""
+       ],
+       [
+        2,
+        2000,
+        1000,
+        ""
+       ],
+       [
+        3,
+        12000,
+        11000,
+        ""
+       ]
+      ],
+      "forms": [
+       [
+        "=IRR(C2:C5)",
+        [
+         "عائد مشروع Cafe",
+         "The return of Cafe"
+        ],
+        "10%"
+       ],
+       [
+        "=IRR(B2:B4)",
+        [
+         "بعد سنتين فقط لم تعد التكلفة بعد",
+         "After only two years the cost is not back yet"
+        ],
+        "-44%"
+       ],
+       [
+        "=IRR(B2:B5,0.1)",
+        [
+         "الوسيط الثاني تخمين اختياري تبدأ منه الدالة",
+         "The second argument is an optional guess to start from"
+        ],
+        "20%"
+       ],
+       [
+        "=IRR(B3:B5)",
+        [
+         "كل الأرقام موجبة",
+         "All the numbers are positive"
+        ],
+        "#NUM!"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "ما الذي تحدده داخل IRR؟",
+     "What do you select inside IRR?"
+    ],
+    "o": [
+     [
+      "التكلفة والدخل معًا",
+      "The cost and the income together"
+     ],
+     [
+      "الدخل فقط",
+      "The income only"
+     ],
+     [
+      "التكلفة فقط",
+      "The cost only"
+     ],
+     [
+      "النسبة ثم الدخل",
+      "The rate, then the income"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "هذا عكس NPV التي تبقى فيها تكلفة البداية خارج الدالة.",
+     "This is the opposite of NPV, where the starting cost stays outside."
+    ]
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة نسبة عائد مشروع Cafe في العمود C",
+     "Build a formula for the return of Cafe in column C"
+    ],
+    "d": [
+     [
+      "Year",
+      "Shop",
+      "Cafe",
+      "Target"
+     ],
+     [
+      0,
+      -10000,
+      -10000,
+      "15%"
+     ],
+     [
+      1,
+      2000,
+      1000,
+      ""
+     ],
+     [
+      2,
+      2000,
+      1000,
+      ""
+     ],
+     [
+      3,
+      12000,
+      11000,
+      ""
+     ]
+    ],
+    "b": [
+     "=IRR(",
+     "NPV(",
+     ")",
+     "C2:C5",
+     "C3:C5",
+     "D2,"
+    ],
+    "a": "=IRR(C2:C5)",
+    "fn": "IRR",
+    "res": "10%",
+    "hn": [
+     "تلميح: ستحتاج IRR",
+     "Hint: you will need IRR"
+    ],
+    "x": [
+     "النطاق يبدأ من التكلفة في الصف 2. إذا ظهر الناتج 0.1 فنسّق الخلية كنسبة مئوية.",
+     "The range starts at the cost in row 2. If the result shows as 0.1, format the cell as a percentage."
+    ]
+   },
+   {
+    "t": "teach",
+    "m": [
+     "IRR هي النسبة التي تجعل صافي القيمة الحالية صفرًا. ضعها داخل NPV لتتأكد.",
+     "IRR is the rate that makes the net present value zero. Put it inside NPV to check."
+    ],
+    "d": [
+     [
+      "Year",
+      "Shop",
+      "Cafe",
+      "Target"
+     ],
+     [
+      0,
+      -10000,
+      -10000,
+      "15%"
+     ],
+     [
+      1,
+      2000,
+      1000,
+      ""
+     ],
+     [
+      2,
+      2000,
+      1000,
+      ""
+     ],
+     [
+      3,
+      12000,
+      11000,
+      ""
+     ]
+    ],
+    "h": {},
+    "forms": [
+     [
+      "=IRR(C2:C5)",
+      [
+       "عائد مشروع Cafe",
+       "The return of Cafe"
+      ],
+      "10%"
+     ],
+     [
+      "=NPV(IRR(C2:C5),C3:C5)+C2",
+      [
+       "الصافي عند هذه النسبة",
+       "The net value at that rate"
+      ],
+      "0"
+     ]
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "ما نتيجة =NPV(IRR(B2:B5),B3:B5)+B2؟",
+     "What does =NPV(IRR(B2:B5),B3:B5)+B2 return?"
+    ],
+    "o": [
+     "0",
+     "20%",
+     "16000",
+     "#NUM!"
+    ],
+    "a": 0,
+    "x": [
+     "هذا هو تعريف IRR، فعند هذه النسبة يتساوى الدخل مع التكلفة بقيمة اليوم.",
+     "That is what IRR means, since at this rate the income equals the cost in today's money."
+    ],
+    "d": [
+     [
+      "Year",
+      "Shop",
+      "Cafe",
+      "Target"
+     ],
+     [
+      0,
+      -10000,
+      -10000,
+      "15%"
+     ],
+     [
+      1,
+      2000,
+      1000,
+      ""
+     ],
+     [
+      2,
+      2000,
+      1000,
+      ""
+     ],
+     [
+      3,
+      12000,
+      11000,
+      ""
+     ]
+    ]
+   },
+   {
+    "t": "build",
+    "q": [
+     "اكتب معادلة تُرجع Yes إذا كان عائد Cafe أعلى من النسبة المطلوبة في D2، وإلا تُرجع No",
+     "Build a formula that returns Yes when the return of Cafe is above the target in D2, and No otherwise"
+    ],
+    "d": [
+     [
+      "Year",
+      "Shop",
+      "Cafe",
+      "Target"
+     ],
+     [
+      0,
+      -10000,
+      -10000,
+      "15%"
+     ],
+     [
+      1,
+      2000,
+      1000,
+      ""
+     ],
+     [
+      2,
+      2000,
+      1000,
+      ""
+     ],
+     [
+      3,
+      12000,
+      11000,
+      ""
+     ]
+    ],
+    "b": [
+     ",",
+     "\"Yes\"",
+     "IRR(",
+     "\"No\"",
+     "<D2",
+     "=IF(",
+     "C2:C5",
+     ",",
+     ")",
+     "B2:B5",
+     ")",
+     ">D2"
+    ],
+    "a": "=IF(IRR(C2:C5)>D2,\"Yes\",\"No\")",
+    "fn": "IRR",
+    "res": "No",
+    "hn": [
+     "تلميح: ستحتاج IF وبداخلها IRR",
+     "Hint: you will need IF with IRR inside it"
+    ],
+    "x": [
+     "العائد 10% والمطلوب 15%، فلم يتحقق الشرط.",
+     "The return is 10% and the target is 15%, so the condition fails."
+    ]
+   },
+   {
+    "t": "teach",
+    "m": [
+     "النسبة التي تُرجعها IRR تخص الفترة بين كل صف والذي يليه. إذا كانت الصفوف شهورًا فالنسبة شهرية، واضربها في 12 لتقارنها بنسبة سنوية. والجدول هنا قرض استلمته ثم سددته.",
+     "The rate IRR returns covers the gap between one row and the next. If the rows are months the rate is monthly, so multiply it by 12 to compare it with a yearly one. This table is a loan you received and then paid back."
+    ],
+    "d": [
+     [
+      "Month",
+      "Cash"
+     ],
+     [
+      0,
+      10000
+     ],
+     [
+      1,
+      -3400.22
+     ],
+     [
+      2,
+      -3400.22
+     ],
+     [
+      3,
+      -3400.22
+     ]
+    ],
+    "h": {},
+    "forms": [
+     [
+      "=IRR(B2:B5)",
+      [
+       "النسبة في الشهر",
+       "The rate per month"
+      ],
+      "1%"
+     ],
+     [
+      "=IRR(B2:B5)*12",
+      [
+       "النسبة السنوية للقرض",
+       "The yearly rate of the loan"
+      ],
+      "12%"
+     ]
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "أرجعت IRR الخطأ #NUM! لعمود مشروع. ما أول ما تراجعه؟",
+     "IRR returned #NUM! for a project column. What do you check first?"
+    ],
+    "o": [
+     [
+      "هل تكلفة البداية مكتوبة بالسالب",
+      "Whether the starting cost is negative"
+     ],
+     [
+      "هل الخلية منسقة كنسبة",
+      "Whether the cell is formatted as a percentage"
+     ],
+     [
+      "هل العمود مرتب من الأكبر",
+      "Whether the column is sorted from the largest"
+     ],
+     [
+      "هل للجدول عنوان",
+      "Whether the table has a title"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "إذا كانت كل الأرقام موجبة فلا توجد تكلفة يُقاس عليها العائد.",
+     "If every number is positive there is no cost to measure the return against."
+    ]
+   },
+   {
+    "t": "mcq",
+    "q": [
+     "مشروع صغير عائده 40%، ومشروع كبير عائده 25%. كيف تعرف أيهما يضيف مالًا أكثر؟",
+     "A small project returns 40% and a large one 25%. How do you tell which adds more money?"
+    ],
+    "o": [
+     [
+      "تقارن NPV للمشروعين",
+      "Compare the NPV of both"
+     ],
+     [
+      "تختار النسبة الأعلى دائمًا",
+      "Always take the higher rate"
+     ],
+     [
+      "تجمع النسبتين",
+      "Add the two rates"
+     ],
+     [
+      "تطرح النسبتين",
+      "Subtract the two rates"
+     ]
+    ],
+    "a": 0,
+    "x": [
+     "IRR نسبة ولا تعرف حجم المشروع، أما NPV فناتجها مبلغ من المال.",
+     "IRR is a rate and does not know the size of a project, while NPV gives an amount of money."
+    ]
+   }
+  ]
+ },
+ {
+  "index": 103,
   "stage": 5,
   "icon": "📌",
   "name": {
@@ -36208,7 +45066,7 @@
   ]
  },
  {
-  "index": 86,
+  "index": 104,
   "stage": 5,
   "icon": "λ",
   "name": {
@@ -36574,7 +45432,7 @@
   ]
  },
  {
-  "index": 87,
+  "index": 105,
   "stage": 5,
   "icon": "🐢",
   "name": {
@@ -36902,7 +45760,7 @@
   ]
  },
  {
-  "index": 88,
+  "index": 106,
   "stage": 5,
   "icon": "📉",
   "name": {
@@ -37300,7 +46158,7 @@
   ]
  },
  {
-  "index": 89,
+  "index": 107,
   "stage": 5,
   "icon": "📦",
   "name": {
@@ -37785,7 +46643,7 @@
   ]
  },
  {
-  "index": 90,
+  "index": 108,
   "stage": 6,
   "icon": "📆",
   "name": {
@@ -38507,10 +47365,10 @@
     ]
    }
   ],
-  "index": 91
+  "index": 109
  },
  {
-  "index": 92,
+  "index": 110,
   "stage": 6,
   "icon": "🎯",
   "name": {
@@ -39007,7 +47865,7 @@
   ]
  },
  {
-  "index": 93,
+  "index": 111,
   "stage": 6,
   "icon": "🔀",
   "name": {
@@ -39716,7 +48574,7 @@
   ]
  },
  {
-  "index": 94,
+  "index": 112,
   "stage": 6,
   "icon": "📥",
   "name": {
@@ -40313,7 +49171,7 @@
   ]
  },
  {
-  "index": 95,
+  "index": 113,
   "stage": 6,
   "icon": "🗑",
   "name": {
@@ -40922,7 +49780,7 @@
   ]
  },
  {
-  "index": 96,
+  "index": 114,
   "stage": 6,
   "icon": "🔤",
   "name": {
@@ -41687,7 +50545,7 @@
     ]
    }
   ],
-  "index": 97
+  "index": 115
  },
  {
   "at": 85,
@@ -41995,7 +50853,7 @@
     ]
    }
   ],
-  "index": 98
+  "index": 116
  },
  {
   "at": 86,
@@ -42318,7 +51176,7 @@
     ]
    }
   ],
-  "index": 99
+  "index": 117
  },
  {
   "at": 95,
@@ -42863,7 +51721,7 @@
     ]
    }
   ],
-  "index": 100
+  "index": 118
  },
  {
   "at": 96,
@@ -43311,7 +52169,7 @@
     ]
    }
   ],
-  "index": 101
+  "index": 119
  },
  {
   "at": 97,
@@ -43786,7 +52644,7 @@
     ]
    }
   ],
-  "index": 102
+  "index": 120
  },
  {
   "at": 98,
@@ -44207,7 +53065,7 @@
     ]
    }
   ],
-  "index": 103
+  "index": 121
  },
  {
   "at": 99,
@@ -44750,7 +53608,7 @@
     ]
    }
   ],
-  "index": 104
+  "index": 122
  },
  {
   "at": 100,
@@ -45148,10 +54006,10 @@
     ]
    }
   ],
-  "index": 105
+  "index": 123
  },
  {
-  "index": 106,
+  "index": 124,
   "at": 101,
   "stage": 6,
   "icon": "✅",
@@ -45478,7 +54336,7 @@
   ]
  },
  {
-  "index": 107,
+  "index": 125,
   "at": 102,
   "stage": 6,
   "icon": "⊕",
@@ -45823,7 +54681,7 @@
   ]
  },
  {
-  "index": 108,
+  "index": 126,
   "at": 103,
   "stage": 6,
   "icon": "🔁",
@@ -46233,7 +55091,7 @@
   ]
  },
  {
-  "index": 109,
+  "index": 127,
   "at": 104,
   "stage": 6,
   "icon": "🧮",
@@ -46646,7 +55504,7 @@
   ]
  },
  {
-  "index": 110,
+  "index": 128,
   "at": 105,
   "stage": 6,
   "icon": "📊",
@@ -47088,7 +55946,7 @@
   ]
  },
  {
-  "index": 111,
+  "index": 129,
   "at": 106,
   "stage": 6,
   "icon": "🧱",
@@ -47488,7 +56346,7 @@
   ]
  },
  {
-  "index": 112,
+  "index": 130,
   "stage": 6,
   "icon": "📊",
   "name": {
@@ -47956,7 +56814,7 @@
   ]
  },
  {
-  "index": 113,
+  "index": 131,
   "stage": 7,
   "icon": "🤖",
   "name": {
@@ -48402,7 +57260,7 @@
   "saved": 40
  },
  {
-  "index": 114,
+  "index": 132,
   "stage": 7,
   "icon": "📋",
   "name": {
@@ -48879,7 +57737,7 @@
   "saved": 10
  },
  {
-  "index": 115,
+  "index": 133,
   "stage": 7,
   "icon": "🔽",
   "name": {
@@ -49241,7 +58099,7 @@
   "saved": 15
  },
  {
-  "index": 116,
+  "index": 134,
   "stage": 7,
   "icon": "♻️",
   "name": {
@@ -49598,7 +58456,7 @@
   "saved": 10
  },
  {
-  "index": 117,
+  "index": 135,
   "stage": 7,
   "icon": "🌈",
   "name": {
@@ -49976,7 +58834,7 @@
   "saved": 5
  },
  {
-  "index": 118,
+  "index": 136,
   "stage": 7,
   "icon": "📥",
   "name": {
@@ -50345,7 +59203,7 @@
   "saved": 10
  },
  {
-  "index": 119,
+  "index": 137,
   "stage": 7,
   "icon": "🧹",
   "name": {
@@ -50846,7 +59704,7 @@
   "saved": 20
  },
  {
-  "index": 120,
+  "index": 138,
   "stage": 7,
   "icon": "🔃",
   "name": {
@@ -51118,7 +59976,7 @@
   "saved": 15
  },
  {
-  "index": 121,
+  "index": 139,
   "stage": 7,
   "icon": "🔗",
   "name": {
@@ -51473,7 +60331,7 @@
   "saved": 15
  },
  {
-  "index": 122,
+  "index": 140,
   "stage": 7,
   "icon": "➕",
   "name": {
@@ -51920,7 +60778,7 @@
   "saved": 20
  },
  {
-  "index": 123,
+  "index": 141,
   "stage": 7,
   "icon": "🧮",
   "name": {
@@ -52865,7 +61723,7 @@
   "saved": 15
  },
  {
-  "index": 124,
+  "index": 142,
   "stage": 7,
   "icon": "🔄",
   "name": {
@@ -53633,7 +62491,7 @@
   "saved": 30
  },
  {
-  "index": 125,
+  "index": 143,
   "stage": 7,
   "icon": "🧮",
   "name": {
@@ -55603,7 +64461,7 @@
   "saved": 10
  },
  {
-  "index": 126,
+  "index": 144,
   "stage": 7,
   "icon": "🗂️",
   "name": {
@@ -57514,7 +66372,7 @@
   "saved": 10
  },
  {
-  "index": 127,
+  "index": 145,
   "stage": 7,
   "icon": "📊",
   "name": {
@@ -59160,7 +68018,7 @@
   "saved": 10
  },
  {
-  "index": 128,
+  "index": 146,
   "stage": 7,
   "icon": "🎚️",
   "name": {
@@ -59850,7 +68708,7 @@
   "saved": 10
  },
  {
-  "index": 129,
+  "index": 147,
   "stage": 7,
   "icon": "🎨",
   "name": {
@@ -61805,7 +70663,7 @@
   "saved": 10
  },
  {
-  "index": 130,
+  "index": 148,
   "stage": 7,
   "icon": "🍦",
   "name": {
@@ -63894,7 +72752,7 @@
   "saved": 60
  },
  {
-  "index": 131,
+  "index": 149,
   "stage": 7,
   "icon": "⏺️",
   "name": {
@@ -64163,7 +73021,7 @@
   "saved": 10
  },
  {
-  "index": 132,
+  "index": 150,
   "stage": 7,
   "icon": "🔘",
   "name": {
@@ -64419,7 +73277,7 @@
   "saved": 10
  },
  {
-  "index": 133,
+  "index": 151,
   "stage": 7,
   "icon": "⚡",
   "name": {
@@ -64834,7 +73692,7 @@
   "saved": 10
  },
  {
-  "index": 134,
+  "index": 152,
   "stage": 7,
   "icon": "📞",
   "name": {

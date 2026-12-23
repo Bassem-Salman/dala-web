@@ -3,7 +3,7 @@
  "workshops": [
   {
    "id": "leila",
-   "story": 134,
+   "story": 152,
    "icon": "📞",
    "sim": true,
    "allFree": true,
@@ -1373,7 +1373,7 @@
  "interviews": [
   {
    "id": "E6",
-   "story": 134,
+   "story": 152,
    "icon": "🎓",
    "sim": true,
    "time": 480,
